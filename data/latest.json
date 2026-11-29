@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-11-28T18:49:11Z",
- "generated_ts": 1795891751,
+ "generated_at": "2026-11-29T00:26:41Z",
+ "generated_ts": 1795912001,
  "prices": {
   "BTC": {
-   "p": 59437.5,
-   "o": 59863.8,
+   "p": 59171.0,
+   "o": 59323.2,
    "h": 60203.9,
    "l": 58890.0,
-   "v": 2783.07327187
+   "v": 2339.44723971
   },
   "ETH": {
-   "p": 1647.85,
-   "o": 1660.91,
-   "h": 1673.76,
+   "p": 1639.65,
+   "o": 1646.06,
+   "h": 1671.0,
    "l": 1633.41,
-   "v": 16538.27890399
+   "v": 15859.21419417
   },
   "SOL": {
-   "p": 70.5,
-   "o": 71.6,
-   "h": 72.41,
+   "p": 70.24,
+   "o": 70.48,
+   "h": 72.2,
    "l": 70.02,
-   "v": 151202.05301259
+   "v": 136898.42354876
   }
  },
  "change_7d": {
-  "BTC": -0.010412334447384096,
-  "ETH": -0.021117198666031466,
-  "SOL": -0.0035460992907801418
+  "BTC": -0.012817461638318435,
+  "ETH": -0.02166676573738337,
+  "SOL": 0.0045610034207526715
  },
  "sentiment": {
-  "score": 32.0,
+  "score": 29.7,
   "label": "Fear",
   "components": {
-   "fng": 10.0,
-   "momentum": 47.396916388153976,
-   "news_tone": 35.9,
-   "crowding": 58.759416
+   "fng": 11.0,
+   "momentum": 46.79563459042039,
+   "crowding": 50.317039
   },
   "weights": {
    "fng": 0.35,
@@ -47,29 +46,29 @@
   }
  },
  "fear_greed": {
-  "value": 10,
+  "value": 11,
   "label": "Extreme Fear",
-  "ts": 1795824000
+  "ts": 1795910400
  },
- "news_tone_24h": -0.846,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 5.916e-06,
-   "oi_usd": 2068443073.2294,
-   "premium": -0.0004942555
+   "funding_h": -1.60672e-05,
+   "oi_usd": 2177102506.15494,
+   "premium": -0.0006416209
   },
   "ETH": {
-   "funding_h": 1.1467e-05,
-   "oi_usd": 1030975928.7017198,
-   "premium": -0.0004790521
+   "funding_h": 4.4358e-06,
+   "oi_usd": 1027351811.4557997,
+   "premium": -0.0004569409
   },
   "SOL": {
-   "funding_h": 6.6154e-06,
-   "oi_usd": 288385206.49619997,
-   "premium": -0.000445053
+   "funding_h": 1.25e-05,
+   "oi_usd": 295023151.0021799,
+   "premium": -0.0002845072
   }
  },
- "items_24h": 134,
+ "items_24h": 139,
  "top_items": [
   {
    "id": "5f4c0e9814c53f39",
@@ -86,6 +85,22 @@
    ],
    "author": "Donald Trump",
    "score": 11869
+  },
+  {
+   "id": "14bfbc30b60412ce",
+   "ts": 1795892580,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, \"Artificial,\" over and over again. Can someone please explain to her that it's Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be m",
+   "url": "https://truthsocial.com/@realDonaldTrump/117695616171059915",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 11778
   },
   {
    "id": "20d7175a386ff599",
@@ -223,30 +238,17 @@
    "tags": [
     "institution"
    ]
-  },
-  {
-   "id": "96729faf6883750d",
-   "ts": 1795854600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "ON THE MOVE : PIMCO Eden Simmer Launches UpLevel Impact Ventures ; State Street Appoints Jane Kizhner",
-   "url": "https://www.tradersmagazine.com/xtra/on-the-move-pimcos-eden-simmer-launches-uplevel-impact-ventures-state-street-appoints-jane-kizhner/",
-   "domain": "tradersmagazine.com",
-   "tags": [
-    "institution"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 19
+   "n": 4
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 40
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -254,7 +256,7 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 9
+   "n": 0
   },
   "White House": {
    "ok": true,
@@ -315,7 +317,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
