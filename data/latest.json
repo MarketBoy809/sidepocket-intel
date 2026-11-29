@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-11-29T08:36:32Z",
- "generated_ts": 1795941392,
+ "generated_at": "2026-11-29T17:39:42Z",
+ "generated_ts": 1795973982,
  "prices": {
   "BTC": {
-   "p": 58717.8,
+   "p": 59852.3,
    "o": 59323.2,
-   "h": 59650.0,
-   "l": 58420.8,
-   "v": 1932.80225729
+   "h": 60156.6,
+   "l": 58200.0,
+   "v": 2605.38873162
   },
   "ETH": {
-   "p": 1626.88,
+   "p": 1651.38,
    "o": 1646.06,
-   "h": 1655.84,
-   "l": 1609.07,
-   "v": 14603.164487
+   "h": 1670.0,
+   "l": 1602.4,
+   "v": 26707.55699667
   },
   "SOL": {
-   "p": 69.93,
+   "p": 71.76,
    "o": 70.48,
-   "h": 71.14,
-   "l": 69.09,
-   "v": 152002.84378722
+   "h": 72.24,
+   "l": 69.05,
+   "v": 187872.50855784
   }
  },
  "change_7d": {
-  "BTC": 0.004440612836068619,
-  "ETH": -0.009590120071910896,
-  "SOL": 0.02345786272806262
+  "BTC": -0.018443730160066524,
+  "ETH": -0.033361037330651974,
+  "SOL": 0.02210257863417402
  },
  "sentiment": {
-  "score": 30.9,
+  "score": 29.5,
   "label": "Fear",
   "components": {
    "fng": 11.0,
-   "momentum": 51.110153209017156,
-   "crowding": 50.3146665
+   "momentum": 45.389067459983366,
+   "news_tone": 17.066666666666666,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -50,42 +51,26 @@
   "label": "Extreme Fear",
   "ts": 1795910400
  },
- "news_tone_24h": null,
+ "news_tone_24h": -1.976,
  "derivatives": {
   "BTC": {
-   "funding_h": -3.8188e-06,
-   "oi_usd": 2170338434.51544,
-   "premium": -0.0004953183
+   "funding_h": 1.25e-05,
+   "oi_usd": 2354639060.3025603,
+   "premium": -0.0001819375
   },
   "ETH": {
-   "funding_h": 1.7092e-06,
-   "oi_usd": 1029082532.9399999,
-   "premium": -0.0003562041
+   "funding_h": 1.25e-05,
+   "oi_usd": 1025552231.9959997,
+   "premium": -0.0003750484
   },
   "SOL": {
-   "funding_h": 2.9717e-06,
-   "oi_usd": 289630703.2045,
-   "premium": -0.0004856935
+   "funding_h": 1.25e-05,
+   "oi_usd": 296507198.629212,
+   "premium": -0.0004245841
   }
  },
- "items_24h": 151,
+ "items_24h": 166,
  "top_items": [
-  {
-   "id": "5f4c0e9814c53f39",
-   "ts": 1795875798,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Trash Island has been completely destroyed by the Storm! It is totally WIPED OUT, including the already eroding seawalls, which have collapsed along the Potomac, and the road, which has largely followed this wall — Almost everything is submerged and obliterated by the tides. God ",
-   "url": "https://truthsocial.com/@realDonaldTrump/117694516326406752",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 11869
-  },
   {
    "id": "14bfbc30b60412ce",
    "ts": 1795892580,
@@ -101,6 +86,86 @@
    ],
    "author": "Donald Trump",
    "score": 11778
+  },
+  {
+   "id": "3fd763ff4537ae26",
+   "ts": 1795970700,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Kevin OLeary has a new take on Jordan cards , stocks and Bitcoin",
+   "url": "https://www.aol.com/articles/kevin-oleary-jordan-cards-stocks-130700000.html",
+   "domain": "aol.com",
+   "tags": [
+    "crypto",
+    "BTC",
+    "institution"
+   ]
+  },
+  {
+   "id": "7ac70fe64609fd22",
+   "ts": 1795970700,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "The S & P 500 Just Had Its First Correction Since 2025 . History Says Dont Panic .",
+   "url": "https://www.aol.com/articles/p-500-just-had-first-160901000.html",
+   "domain": "aol.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "dd6c2b20c1222ea6",
+   "ts": 1795970700,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "SocGen says stocks wont see a sustained rally until March , and shares 2 smart trades to make in the meantime",
+   "url": "https://www.aol.com/articles/socgen-says-stocks-won-t-151001000.html",
+   "domain": "aol.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "62cb4ee5bac9ae45",
+   "ts": 1795968900,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "The S & P 500 Just Had Its First Correction Since 2025 . History Says Dont Panic .",
+   "url": "https://www.fool.com/investing/2026/11/29/the-s-and-p-500-just-had-its-first-correction-since-2025-history-says-don-t-panic/",
+   "domain": "fool.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "c44ca6591b0b12c9",
+   "ts": 1795968900,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Why SocGen Says Stocks Wont See a Sustained Rally Until March",
+   "url": "https://www.businessinsider.com/stock-market-rally-fed-rate-hikes-inflation-sp500-outlook-socgen-2026-11",
+   "domain": "businessinsider.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "08435d754ebdc76c",
+   "ts": 1795963500,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Defensive stocks analysts like as the AI trade falters",
+   "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+   "domain": "cnbc.com",
+   "tags": [
+    "institution"
+   ]
   },
   {
    "id": "779490b27117ecb3",
@@ -169,74 +234,6 @@
    "tags": [
     "institution"
    ]
-  },
-  {
-   "id": "063c3050c716e8eb",
-   "ts": 1795889700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Does the S & P 500 Really Deserve Its December Reputation ?",
-   "url": "https://www.fool.com/investing/2026/11/28/does-the-s-and-p-500-really-deserve-its-december-reputation/",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "a8e6c2c8581d1c3c",
-   "ts": 1795887000,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Crypto News Today : Bitcoin Price Risks a $55K Breakdown , Ethereum Faces RSI Extremes , and XRP Defends $0 . 93 Support",
-   "url": "https://bravenewcoin.com/insights/crypto-news-today-bitcoin-price-risks-a-55k-breakdown-ethereum-faces-rsi-extremes-and-xrp-defends-0-93-support",
-   "domain": "bravenewcoin.com",
-   "tags": [
-    "crypto",
-    "BTC",
-    "ETH",
-    "institution"
-   ]
-  },
-  {
-   "id": "15553189859a5361",
-   "ts": 1795887000,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Billionaire Rob Citrone Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
-   "url": "https://247wallst.com/investing/2026/11/28/billionaire-rob-citrones-discovery-capital-more-than-doubled-its-amazon-stake-to-114-million/",
-   "domain": "247wallst.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "e6dbac789fa963e4",
-   "ts": 1795887000,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "After Losing 65 %, Leopold Aschenbrenner Pens 167 - Page Letter Predicting Worthless Nvidia , Asteroid Gold And $1 Trillion In AI Revenue ... By Next Year",
-   "url": "http://www.zerohedge.com/markets/after-losing-65-leopold-aschenbrenner-pens-167-page-letter-predicting-worthless-nvidia",
-   "domain": "zerohedge.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "3d0f24d9f3c9bf6a",
-   "ts": 1795884300,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "History Says the Smartest Investing Move Is Also the Easiest . Here Why .",
-   "url": "https://www.fool.com/investing/2026/11/28/history-says-the-smartest-investing-move-is-also-the-easiest-heres-why/",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -255,7 +252,7 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 2
+   "n": 6
   },
   "White House": {
    "ok": true,
@@ -316,7 +313,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 12
+   "n": 10
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
