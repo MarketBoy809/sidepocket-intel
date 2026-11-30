@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-11-29T17:39:42Z",
- "generated_ts": 1795973982,
+ "generated_at": "2026-11-29T23:57:40Z",
+ "generated_ts": 1795996660,
  "prices": {
   "BTC": {
-   "p": 59852.3,
+   "p": 59968.0,
    "o": 59323.2,
-   "h": 60156.6,
+   "h": 60933.1,
    "l": 58200.0,
-   "v": 2605.38873162
+   "v": 3967.06353367
   },
   "ETH": {
-   "p": 1651.38,
+   "p": 1655.32,
    "o": 1646.06,
-   "h": 1670.0,
+   "h": 1679.44,
    "l": 1602.4,
-   "v": 26707.55699667
+   "v": 33211.15207231
   },
   "SOL": {
-   "p": 71.76,
+   "p": 71.37,
    "o": 70.48,
-   "h": 72.24,
+   "h": 72.8,
    "l": 69.05,
-   "v": 187872.50855784
+   "v": 247730.08859392
   }
  },
  "change_7d": {
-  "BTC": -0.018443730160066524,
-  "ETH": -0.033361037330651974,
-  "SOL": 0.02210257863417402
+  "BTC": -0.027544114286501116,
+  "ETH": -0.04592463977532931,
+  "SOL": 0.0031330105383081583
  },
  "sentiment": {
-  "score": 29.5,
+  "score": 27.9,
   "label": "Fear",
   "components": {
    "fng": 11.0,
-   "momentum": 45.389067459983366,
-   "news_tone": 17.066666666666666,
-   "crowding": 63.6875
+   "momentum": 43.11397142837472,
+   "news_tone": 17.68333333333333,
+   "crowding": 57.28394
   },
   "weights": {
    "fng": 0.35,
@@ -51,41 +51,71 @@
   "label": "Extreme Fear",
   "ts": 1795910400
  },
- "news_tone_24h": -1.976,
+ "news_tone_24h": -1.939,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2354639060.3025603,
-   "premium": -0.0001819375
+   "oi_usd": 2148296960.7668,
+   "premium": -0.0002215437
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1025552231.9959997,
-   "premium": -0.0003750484
+   "funding_h": 1.03373e-05,
+   "oi_usd": 1021608659.1454,
+   "premium": -0.0004525569
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 296507198.629212,
-   "premium": -0.0004245841
+   "funding_h": -2.8813e-06,
+   "oi_usd": 287502724.0699399,
+   "premium": -0.0003779131
   }
  },
- "items_24h": 166,
+ "items_24h": 138,
  "top_items": [
   {
-   "id": "14bfbc30b60412ce",
-   "ts": 1795892580,
+   "id": "b18b64eee5e7bdc1",
+   "ts": 1795993716,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, \"Artificial,\" over and over again. Can someone please explain to her that it's Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be m",
-   "url": "https://truthsocial.com/@realDonaldTrump/117695616171059915",
+   "title": "Judge rules Trump's defamation case against New York Times, Penguin Random House may proceed: https://thehill.com/media/6231675-trump-ny-times-lawsuit-proceeds/",
+   "url": "https://truthsocial.com/@realDonaldTrump/117702244174982571",
    "domain": "truthsocial.com",
    "tags": [
     "regulation"
    ],
    "author": "Donald Trump",
-   "score": 11778
+   "score": 3175
+  },
+  {
+   "id": "0b36e6a7029ef6d6",
+   "ts": 1795987118,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are working!!! It takes time to undo all the damage done by the fools' deals Presidents Obama and Biden made over many years!!! The fear now is ",
+   "url": "https://truthsocial.com/@realDonaldTrump/117701811795631185",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 3
+  },
+  {
+   "id": "29d704def969eb95",
+   "ts": 1795986900,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "If the S & P 500 Sinks by 20 %, Im Not Selling Anything . Here Why .",
+   "url": "https://www.fool.com/investing/2026/11/29/if-the-sp-500-sinks-by-20-im-not-selling-anything-heres-why/",
+   "domain": "fool.com",
+   "tags": [
+    "institution"
+   ]
   },
   {
    "id": "3fd763ff4537ae26",
@@ -194,57 +224,27 @@
    ]
   },
   {
-   "id": "20d7175a386ff599",
-   "ts": 1795890600,
+   "id": "3e9d78dbac10af13",
+   "ts": 1795993847,
    "source": "news",
-   "group": "institution",
+   "group": "news",
    "kind": "news",
-   "title": "Peter Schiff warns BTC and ETH investors to sell : Peter Schiff says Bitcoin and Ethereum are breaking down again , warns crypto investors have lots of reasons to sell as December risks mount",
-   "url": "https://economictimes.indiatimes.com/world/us/peter-schiff-says-bitcoin-and-ethereum-are-breaking-down-again-warns-crypto-investors-have-lots-of-reasons-to-sell-as-december-risks-mount/articleshow/136252117.cms",
-   "domain": "economictimes.indiatimes.com",
-   "tags": [
-    "crypto",
-    "BTC",
-    "ETH",
-    "institution"
-   ]
-  },
-  {
-   "id": "60489556ea2dea68",
-   "ts": 1795889700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "4 ETFs Im Holding for the Next 20 Years -- Even If the Market Crashes",
-   "url": "https://www.aol.com/articles/4-etfs-im-holding-next-173502000.html",
-   "domain": "aol.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "a2a1b06e7af6990c",
-   "ts": 1795889700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Does the S & P 500 Really Deserve Its December Reputation ?",
-   "url": "https://www.aol.com/articles/does-p-500-really-deserve-164702000.html",
-   "domain": "aol.com",
-   "tags": [
-    "institution"
-   ]
+   "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 14
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 40
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -252,7 +252,7 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 6
+   "n": 1
   },
   "White House": {
    "ok": true,
@@ -313,7 +313,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 10
+   "n": 11
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
