@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-11-30T07:54:58Z",
- "generated_ts": 1796025298,
+ "generated_at": "2026-11-30T21:12:44Z",
+ "generated_ts": 1796073164,
  "prices": {
   "BTC": {
-   "p": 59576.0,
+   "p": 58755.6,
    "o": 59954.0,
-   "h": 60933.1,
-   "l": 58200.0,
-   "v": 4741.09082934
+   "h": 60567.2,
+   "l": 57756.5,
+   "v": 6448.4734337
   },
   "ETH": {
-   "p": 1661.7,
+   "p": 1639.67,
    "o": 1654.54,
    "h": 1689.0,
-   "l": 1602.4,
-   "v": 38716.79938956
+   "l": 1615.83,
+   "v": 36202.91549843
   },
   "SOL": {
-   "p": 71.6,
+   "p": 71.1,
    "o": 71.32,
-   "h": 72.8,
-   "l": 69.05,
-   "v": 276677.47333249
+   "h": 72.24,
+   "l": 69.62,
+   "v": 227430.23710036
   }
  },
  "change_7d": {
-  "BTC": -0.02261868975085268,
-  "ETH": -0.02933746798836256,
-  "SOL": 0.0009734390209985731
+  "BTC": -0.04810607398223101,
+  "ETH": -0.054963293967443365,
+  "SOL": -0.029007423700852346
  },
  "sentiment": {
-  "score": 34.5,
+  "score": 36.3,
   "label": "Fear",
   "components": {
    "fng": 19.0,
-   "momentum": 44.345327562286826,
-   "crowding": 57.512758500000004
+   "momentum": 37.97348150444225,
+   "news_tone": 47.05,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -50,26 +51,42 @@
   "label": "Extreme Fear",
   "ts": 1795996800
  },
- "news_tone_24h": null,
+ "news_tone_24h": -0.177,
  "derivatives": {
   "BTC": {
-   "funding_h": -4.4171e-06,
-   "oi_usd": 2265538049.73412,
-   "premium": -0.0005868348
+   "funding_h": 1.25e-05,
+   "oi_usd": 2235960400.48128,
+   "premium": -0.0002090688
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1065847129.69304,
-   "premium": -0.0002824706
+   "oi_usd": 1099754109.9809399,
+   "premium": -0.0001949413
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 286895843.204732,
-   "premium": -0.000276203
+   "oi_usd": 287171923.60560006,
+   "premium": -0.0003511483
   }
  },
- "items_24h": 164,
+ "items_24h": 148,
  "top_items": [
+  {
+   "id": "611bd603223904ec",
+   "ts": 1796051722,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/middle-east/a-silent-war-grips-iran-as-its-economy-strains-under-u-s-blockade-36bfa5d4",
+   "url": "https://truthsocial.com/@realDonaldTrump/117706045684725927",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 8761
+  },
   {
    "id": "b18b64eee5e7bdc1",
    "ts": 1795993716,
@@ -104,138 +121,127 @@
    "score": 3
   },
   {
-   "id": "d5ddd5d2d27bcafe",
-   "ts": 1796021100,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Astrobase raises $75 million in Series A to scale rocket manufacturing ; Peak XV leads round",
-   "url": "https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html",
-   "domain": "livemint.com",
+   "id": "49e3f7ad1ba3aa09",
+   "ts": 1796070463,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
-    "institution"
+    "regulation"
    ]
   },
   {
-   "id": "18892610b2ccaba9",
-   "ts": 1796017500,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Fidelity Adds Three Tokens to U . S . Retail Crypto Offering",
-   "url": "https://econotimes.com/Fidelity-Adds-Three-Tokens-to-U-S-Retail-Crypto-Offering-1781600",
-   "domain": "econotimes.com",
+   "id": "ba0c85898c885c72",
+   "ts": 1796063620,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data",
+   "url": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "80b465107fa40351",
+   "ts": 1796060059,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
-    "crypto",
-    "institution"
+    "regulation"
    ]
   },
   {
-   "id": "c9080ba617ce6714",
-   "ts": 1796004000,
+   "id": "cab1d3303d1671d8",
+   "ts": 1796049000,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "Payment and Settlement Statistics (Oct.)",
-   "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
+   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
    "tags": [
     "macro"
    ]
   },
   {
-   "id": "b72f59c453e87b83",
-   "ts": 1796000700,
+   "id": "3d41a291ba79443c",
+   "ts": 1796047200,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "6597ebd5b27f25dd",
+   "ts": 1796043614,
+   "source": "institution",
+   "group": "institution",
+   "kind": "official",
+   "title": "8-K - Current report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940-index.htm",
+   "domain": "Strategy (MSTR) filings",
+   "org": "Strategy (MSTR) filings",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "2bbfa26bc9b5bd69",
+   "ts": 1796032800,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-   "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
+   "title": "Piero Cipollone: Interview with The Asian Banker",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
    "tags": [
     "macro"
    ]
   },
   {
-   "id": "29d704def969eb95",
-   "ts": 1795986900,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "If the S & P 500 Sinks by 20 %, Im Not Selling Anything . Here Why .",
-   "url": "https://www.fool.com/investing/2026/11/29/if-the-sp-500-sinks-by-20-im-not-selling-anything-heres-why/",
-   "domain": "fool.com",
+   "id": "f9b9a71647be1b0c",
+   "ts": 1796031000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Bank of England statement: Bank Sepah International Plc",
+   "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+   "domain": "Bank of England",
+   "org": "Bank of England",
    "tags": [
-    "institution"
+    "macro"
    ]
   },
   {
-   "id": "3fd763ff4537ae26",
-   "ts": 1795970700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Kevin OLeary has a new take on Jordan cards , stocks and Bitcoin",
-   "url": "https://www.aol.com/articles/kevin-oleary-jordan-cards-stocks-130700000.html",
-   "domain": "aol.com",
+   "id": "101a20b6084ca608",
+   "ts": 1796025600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
+   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
    "tags": [
-    "crypto",
-    "BTC",
-    "institution"
-   ]
-  },
-  {
-   "id": "7ac70fe64609fd22",
-   "ts": 1795970700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The S & P 500 Just Had Its First Correction Since 2025 . History Says Dont Panic .",
-   "url": "https://www.aol.com/articles/p-500-just-had-first-160901000.html",
-   "domain": "aol.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "dd6c2b20c1222ea6",
-   "ts": 1795970700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "SocGen says stocks wont see a sustained rally until March , and shares 2 smart trades to make in the meantime",
-   "url": "https://www.aol.com/articles/socgen-says-stocks-won-t-151001000.html",
-   "domain": "aol.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "62cb4ee5bac9ae45",
-   "ts": 1795968900,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The S & P 500 Just Had Its First Correction Since 2025 . History Says Dont Panic .",
-   "url": "https://www.fool.com/investing/2026/11/29/the-s-and-p-500-just-had-its-first-correction-since-2025-history-says-don-t-panic/",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "c44ca6591b0b12c9",
-   "ts": 1795968900,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Why SocGen Says Stocks Wont See a Sustained Rally Until March",
-   "url": "https://www.businessinsider.com/stock-market-rally-fed-rate-hikes-inflation-sp500-outlook-socgen-2026-11",
-   "domain": "businessinsider.com",
-   "tags": [
-    "institution"
+    "macro"
    ]
   }
  ],
@@ -243,11 +249,11 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 10
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 40
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -255,11 +261,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 2
+   "n": 0
   },
   "White House": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -272,7 +278,7 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "Federal Reserve": {
    "ok": true,
@@ -288,7 +294,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "BIS": {
    "ok": true,
@@ -316,7 +322,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
