@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-11-30T21:12:44Z",
- "generated_ts": 1796073164,
+ "generated_at": "2026-12-01T10:40:36Z",
+ "generated_ts": 1796121636,
  "prices": {
   "BTC": {
-   "p": 58755.6,
-   "o": 59954.0,
-   "h": 60567.2,
+   "p": 61209.1,
+   "o": 59538.0,
+   "h": 61220.0,
    "l": 57756.5,
-   "v": 6448.4734337
+   "v": 6777.45356405
   },
   "ETH": {
-   "p": 1639.67,
-   "o": 1654.54,
-   "h": 1689.0,
+   "p": 1708.58,
+   "o": 1663.48,
+   "h": 1715.83,
    "l": 1615.83,
-   "v": 36202.91549843
+   "v": 47356.24960556
   },
   "SOL": {
-   "p": 71.1,
-   "o": 71.32,
-   "h": 72.24,
-   "l": 69.62,
-   "v": 227430.23710036
+   "p": 73.43,
+   "o": 72.49,
+   "h": 73.97,
+   "l": 70.09,
+   "v": 308945.93465463
   }
  },
  "change_7d": {
-  "BTC": -0.04810607398223101,
-  "ETH": -0.054963293967443365,
-  "SOL": -0.029007423700852346
+  "BTC": 0.01639933411819651,
+  "ETH": 0.011826684663364688,
+  "SOL": 0.03849419756580808
  },
  "sentiment": {
-  "score": 36.3,
+  "score": 35.4,
   "label": "Fear",
   "components": {
-   "fng": 19.0,
-   "momentum": 37.97348150444225,
-   "news_tone": 47.05,
+   "fng": 12.0,
+   "momentum": 54.09983352954913,
+   "news_tone": 36.55,
    "crowding": 63.6875
   },
   "weights": {
@@ -47,29 +47,29 @@
   }
  },
  "fear_greed": {
-  "value": 19,
+  "value": 12,
   "label": "Extreme Fear",
-  "ts": 1795996800
+  "ts": 1796083200
  },
- "news_tone_24h": -0.177,
+ "news_tone_24h": -0.807,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2235960400.48128,
-   "premium": -0.0002090688
+   "oi_usd": 2397844119.760506,
+   "premium": 2.61108e-05
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1099754109.9809399,
-   "premium": -0.0001949413
+   "oi_usd": 1074901501.4185078,
+   "premium": 0.0
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 287171923.60560006,
-   "premium": -0.0003511483
+   "oi_usd": 290158836.59802,
+   "premium": -2.9925e-05
   }
  },
- "items_24h": 148,
+ "items_24h": 65,
  "top_items": [
   {
    "id": "611bd603223904ec",
@@ -88,37 +88,88 @@
    "score": 8761
   },
   {
-   "id": "b18b64eee5e7bdc1",
-   "ts": 1795993716,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Judge rules Trump's defamation case against New York Times, Penguin Random House may proceed: https://thehill.com/media/6231675-trump-ny-times-lawsuit-proceeds/",
-   "url": "https://truthsocial.com/@realDonaldTrump/117702244174982571",
-   "domain": "truthsocial.com",
+   "id": "d8e25340424e7ada",
+   "ts": 1796112000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Piero Cipollone: Interview with The Banker",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
    "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 3175
+    "macro"
+   ]
   },
   {
-   "id": "0b36e6a7029ef6d6",
-   "ts": 1795987118,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are working!!! It takes time to undo all the damage done by the fools' deals Presidents Obama and Biden made over many years!!! The fear now is ",
-   "url": "https://truthsocial.com/@realDonaldTrump/117701811795631185",
-   "domain": "truthsocial.com",
+   "id": "5bc6905306e97bf7",
+   "ts": 1796108400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Bond Market Survey (November 2026)",
+   "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
    "tags": [
-    "macro",
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 3
+    "macro"
+   ]
+  },
+  {
+   "id": "1679a94a48f0964a",
+   "ts": 1796101200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
+   "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "704239c5cf7be4ce",
+   "ts": 1796097600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "c34981a7975d9f54",
+   "ts": 1796090008,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "daaf1c9148e95ea1",
+   "ts": 1796075193,
+   "source": "institution",
+   "group": "institution",
+   "kind": "official",
+   "title": "8-K - Current report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm",
+   "domain": "Coinbase filings",
+   "org": "Coinbase filings",
+   "tags": [
+    "institution"
+   ]
   },
   {
    "id": "49e3f7ad1ba3aa09",
@@ -187,62 +238,6 @@
    "tags": [
     "regulation"
    ]
-  },
-  {
-   "id": "6597ebd5b27f25dd",
-   "ts": 1796043614,
-   "source": "institution",
-   "group": "institution",
-   "kind": "official",
-   "title": "8-K - Current report",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940-index.htm",
-   "domain": "Strategy (MSTR) filings",
-   "org": "Strategy (MSTR) filings",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "2bbfa26bc9b5bd69",
-   "ts": 1796032800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Piero Cipollone: Interview with The Asian Banker",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "f9b9a71647be1b0c",
-   "ts": 1796031000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Bank of England statement: Bank Sepah International Plc",
-   "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "101a20b6084ca608",
-   "ts": 1796025600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
-   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -265,7 +260,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 13
+   "n": 10
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -278,7 +273,7 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "Federal Reserve": {
    "ok": true,
@@ -286,7 +281,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 9
+   "n": 10
   },
   "Bank of England": {
    "ok": true,
@@ -294,7 +289,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "BIS": {
    "ok": true,
@@ -306,7 +301,7 @@
   },
   "Coinbase filings": {
    "ok": true,
-   "n": 0
+   "n": 1
   },
   "CoinDesk": {
    "ok": true,
@@ -318,7 +313,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 36
+   "n": 37
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
