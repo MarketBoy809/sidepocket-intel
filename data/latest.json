@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-01T10:40:36Z",
- "generated_ts": 1796121636,
+ "generated_at": "2026-12-02T08:45:50Z",
+ "generated_ts": 1796201150,
  "prices": {
   "BTC": {
-   "p": 61209.1,
-   "o": 59538.0,
-   "h": 61220.0,
-   "l": 57756.5,
-   "v": 6777.45356405
+   "p": 60148.2,
+   "o": 59636.3,
+   "h": 61457.4,
+   "l": 59452.7,
+   "v": 4254.97349
   },
   "ETH": {
-   "p": 1708.58,
-   "o": 1663.48,
-   "h": 1715.83,
-   "l": 1615.83,
-   "v": 47356.24960556
+   "p": 1682.12,
+   "o": 1661.65,
+   "h": 1724.84,
+   "l": 1648.12,
+   "v": 40284.64162075
   },
   "SOL": {
-   "p": 73.43,
-   "o": 72.49,
-   "h": 73.97,
-   "l": 70.09,
-   "v": 308945.93465463
+   "p": 72.98,
+   "o": 72.41,
+   "h": 74.17,
+   "l": 71.86,
+   "v": 193929.14853936
   }
  },
  "change_7d": {
-  "BTC": 0.01639933411819651,
-  "ETH": 0.011826684663364688,
-  "SOL": 0.03849419756580808
+  "BTC": 0.024912159324887134,
+  "ETH": 0.02236041522998157,
+  "SOL": 0.07399202481169702
  },
  "sentiment": {
-  "score": 35.4,
+  "score": 35.7,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 54.09983352954913,
-   "news_tone": 36.55,
-   "crowding": 63.6875
+   "momentum": 56.228039831221786,
+   "crowding": 63.657716
   },
   "weights": {
    "fng": 0.35,
@@ -49,52 +48,69 @@
  "fear_greed": {
   "value": 12,
   "label": "Extreme Fear",
-  "ts": 1796083200
+  "ts": 1796169600
  },
- "news_tone_24h": -0.807,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2397844119.760506,
-   "premium": 2.61108e-05
+   "oi_usd": 2087735110.9026802,
+   "premium": -0.0002823076
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1074901501.4185078,
-   "premium": 0.0
+   "oi_usd": 1108130245.7406998,
+   "premium": -0.000213764
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 290158836.59802,
-   "premium": -2.9925e-05
+   "funding_h": 1.24184e-05,
+   "oi_usd": 283706220.051,
+   "premium": -0.0004378463
   }
  },
- "items_24h": 65,
+ "items_24h": 111,
  "top_items": [
   {
-   "id": "611bd603223904ec",
-   "ts": 1796051722,
+   "id": "fb5853b93598af07",
+   "ts": 1796167027,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "A 'Silent War' Grips Iran as Its Economy Strains Under U.S. Blockade: https://www.wsj.com/world/middle-east/a-silent-war-grips-iran-as-its-economy-strains-under-u-s-blockade-36bfa5d4",
-   "url": "https://truthsocial.com/@realDonaldTrump/117706045684725927",
+   "title": "Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. \"Permitting Reform\" is a Big Deal, and so good for our Country. Investment will pour in and, literally, millions of High Level Jobs ",
+   "url": "https://truthsocial.com/@realDonaldTrump/117713602284926155",
    "domain": "truthsocial.com",
    "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 16878
+  },
+  {
+   "id": "cab8f6800f3af7c2",
+   "ts": 1796187067,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don't want to pay the Tariffs that I imposed on them. They",
+   "url": "https://truthsocial.com/@realDonaldTrump/117714915643228448",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
     "geo"
    ],
    "author": "Donald Trump",
-   "score": 8761
+   "score": 772
   },
   {
-   "id": "d8e25340424e7ada",
-   "ts": 1796112000,
+   "id": "2c2ab2c4f1e0926b",
+   "ts": 1796200800,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "Piero Cipollone: Interview with The Banker",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
    "domain": "European Central Bank",
    "org": "European Central Bank",
    "tags": [
@@ -102,13 +118,13 @@
    ]
   },
   {
-   "id": "5bc6905306e97bf7",
-   "ts": 1796108400,
+   "id": "b089847ac8ea80f2",
+   "ts": 1796198400,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "Bond Market Survey (November 2026)",
-   "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+   "title": "Japanese Government Bonds Held by the Bank of Japan",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
    "domain": "Bank of Japan",
    "org": "Bank of Japan",
    "tags": [
@@ -116,13 +132,13 @@
    ]
   },
   {
-   "id": "1679a94a48f0964a",
-   "ts": 1796101200,
+   "id": "07b0c4a0f9a51d57",
+   "ts": 1796198400,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-   "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+   "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
    "domain": "Bank of Japan",
    "org": "Bank of Japan",
    "tags": [
@@ -130,27 +146,13 @@
    ]
   },
   {
-   "id": "704239c5cf7be4ce",
-   "ts": 1796097600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "c34981a7975d9f54",
-   "ts": 1796090008,
+   "id": "89d218c072515e40",
+   "ts": 1796185708,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "Nominations Sent to the Senate",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+   "title": "“Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President Trump’s Desk",
+   "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
    "domain": "White House",
    "org": "White House",
    "tags": [
@@ -158,97 +160,98 @@
    ]
   },
   {
-   "id": "daaf1c9148e95ea1",
-   "ts": 1796075193,
-   "source": "institution",
-   "group": "institution",
+   "id": "00d4fb2409ca8f4d",
+   "ts": 1796173200,
+   "source": "central_bank",
+   "group": "central_bank",
    "kind": "official",
-   "title": "8-K - Current report",
-   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm",
-   "domain": "Coinbase filings",
-   "org": "Coinbase filings",
+   "title": "Bank of Japan Accounts (November 30)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
    "tags": [
-    "institution"
+    "macro"
    ]
   },
   {
-   "id": "49e3f7ad1ba3aa09",
-   "ts": 1796070463,
-   "source": "government",
-   "group": "government",
+   "id": "4d9f3b5821bc6f65",
+   "ts": 1796169000,
+   "source": "central_bank",
+   "group": "central_bank",
    "kind": "official",
-   "title": "Nominations Sent to the Senate",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
-   "domain": "White House",
-   "org": "White House",
+   "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
    "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "ed07aa0fee8dcc24",
+   "ts": 1796169000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Monetary Base (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "c13e3cc7aeff6c42",
+   "ts": 1796158852,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "institution",
     "regulation"
    ]
   },
   {
-   "id": "ba0c85898c885c72",
-   "ts": 1796063620,
+   "id": "cbcaa1ffd1177ac5",
+   "ts": 1796158800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "domain": "Federal Reserve",
+   "org": "Federal Reserve",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "970184efec76ef7a",
+   "ts": 1796144944,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data",
-   "url": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/",
+   "title": "President Trump’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/",
    "domain": "White House",
    "org": "White House",
    "tags": []
-  },
-  {
-   "id": "80b465107fa40351",
-   "ts": 1796060059,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "cab1d3303d1671d8",
-   "ts": 1796049000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "3d41a291ba79443c",
-   "ts": 1796047200,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 3
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 40
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -260,7 +263,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 10
+   "n": 12
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -269,11 +272,11 @@
   },
   "SEC": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "CFTC": {
    "ok": true,
-   "n": 0
+   "n": 1
   },
   "Federal Reserve": {
    "ok": true,
@@ -293,7 +296,7 @@
   },
   "BIS": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "Strategy (MSTR) filings": {
    "ok": true,
@@ -317,7 +320,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
