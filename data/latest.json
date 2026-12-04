@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-03T11:17:37Z",
- "generated_ts": 1796296657,
+ "generated_at": "2026-12-04T07:45:36Z",
+ "generated_ts": 1796370336,
  "prices": {
   "BTC": {
-   "p": 52788.0,
-   "o": 58865.9,
-   "h": 60112.0,
-   "l": 52500.0,
-   "v": 10307.35565888
+   "p": 51025.1,
+   "o": 52760.7,
+   "h": 56359.0,
+   "l": 50731.9,
+   "v": 21029.98188388
   },
   "ETH": {
-   "p": 1520.91,
-   "o": 1645.37,
-   "h": 1685.27,
-   "l": 1503.0,
-   "v": 63929.05727652
+   "p": 1546.13,
+   "o": 1611.6,
+   "h": 1661.5,
+   "l": 1475.48,
+   "v": 107373.14792243
   },
   "SOL": {
-   "p": 64.38,
-   "o": 70.48,
-   "h": 72.8,
-   "l": 64.01,
-   "v": 616262.74127779
+   "p": 67.08,
+   "o": 68.68,
+   "h": 70.77,
+   "l": 62.35,
+   "v": 1210329.02398744
   }
  },
  "change_7d": {
-  "BTC": -0.12640573252960374,
-  "ETH": -0.10287958888331024,
-  "SOL": -0.08569807037457443
+  "BTC": -0.16619661854211248,
+  "ETH": -0.10341562003753424,
+  "SOL": -0.07306374228923918
  },
  "sentiment": {
-  "score": 20.9,
+  "score": 21.1,
   "label": "Extreme fear",
   "components": {
-   "fng": 13.0,
-   "momentum": 18.398566867599065,
-   "news_tone": 11.249999999999998,
-   "crowding": 52.3059605
+   "fng": 6.0,
+   "momentum": 8.450845364471881,
+   "news_tone": 30.333333333333336,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -47,123 +47,122 @@
   }
  },
  "fear_greed": {
-  "value": 13,
+  "value": 6,
   "label": "Extreme Fear",
-  "ts": 1796256000
+  "ts": 1796342400
  },
- "news_tone_24h": -2.325,
+ "news_tone_24h": -1.18,
  "derivatives": {
   "BTC": {
-   "funding_h": -1.12308e-05,
-   "oi_usd": 2182468249.8719997,
-   "premium": -0.0011283162
+   "funding_h": 1.25e-05,
+   "oi_usd": 2345696190.7125597,
+   "premium": -0.0006786131
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1191089522.558099,
-   "premium": -0.0008529064
+   "oi_usd": 1172833888.3310394,
+   "premium": -0.0003228306
   },
   "SOL": {
-   "funding_h": 5.0485e-06,
-   "oi_usd": 291857219.29980034,
-   "premium": -0.0008215144
+   "funding_h": 1.25e-05,
+   "oi_usd": 280413989.58816004,
+   "premium": -0.0002484272
   }
  },
- "items_24h": 68,
+ "items_24h": 84,
  "top_items": [
   {
-   "id": "c9a2ef7e7dd7742c",
-   "ts": 1796225427,
+   "id": "8c580201abd83caf",
+   "ts": 1796303323,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "By a vote of 3 to 2, Orange County, California, has unfairly decided to strip the name of the Great John Wayne from its airport. The Federal Government is 100% against this move, and will act accordingly. Thank you for your attention to this matter! President DONALD J. TRUMP",
-   "url": "https://truthsocial.com/@realDonaldTrump/117717429641526072",
+   "title": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a \"Bad Ass,\" but actually, for the position of Secretary of War, that is exactly what ",
+   "url": "https://truthsocial.com/@realDonaldTrump/117722534629698996",
    "domain": "truthsocial.com",
    "tags": [
-    "regulation"
+    "geo"
    ],
    "author": "Donald Trump",
-   "score": 40598
+   "score": 42944
   },
   {
-   "id": "d99349a5334a444b",
-   "ts": 1796240054,
+   "id": "20ca55697163200b",
+   "ts": 1796315038,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. This will keep us safe and sound! Without",
-   "url": "https://truthsocial.com/@realDonaldTrump/117718388201619979",
+   "title": "Elizabeth \"Pocahontas\" Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really \"grilling\" Jensen Huan",
+   "url": "https://truthsocial.com/@realDonaldTrump/117723302346950955",
    "domain": "truthsocial.com",
    "tags": [
     "macro",
+    "geo",
     "regulation"
    ],
    "author": "Donald Trump",
-   "score": 18239
+   "score": 31657
   },
   {
-   "id": "3cac1e185d48b8b4",
-   "ts": 1796258966,
-   "source": "government",
+   "id": "e4bc028995ec349c",
+   "ts": 1796302013,
+   "source": "truth",
    "group": "government",
-   "kind": "official",
-   "title": "TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings",
-   "url": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The Nobel Prize \"Head\" Has Just Been Ousted by Norway's Lawmakers & Politicians, proving conclusively that, despite long-time statements to the contrary, the Nobel Committee is highly political and politically controlled. Sources say that this is the reason your favorite Presiden",
+   "url": "https://truthsocial.com/@realDonaldTrump/117722448781336010",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo",
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 18648
   },
   {
-   "id": "0c068dd4026d50b3",
-   "ts": 1796256832,
-   "source": "government",
+   "id": "adac2bc1befb2536",
+   "ts": 1796322879,
+   "source": "truth",
    "group": "government",
-   "kind": "official",
-   "title": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The man who tried to run over his then wife with his car, almost succeeding, Raphael Warnock, the Senator from Georgia, a State I won BIG, is making all forms of false and libelous statements before the Senate Banking Committee. It's amazing how these people can say anything they",
+   "url": "https://truthsocial.com/@realDonaldTrump/117723816229184111",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo",
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 18332
   },
   {
-   "id": "c2856d0ac3639445",
-   "ts": 1796256630,
-   "source": "government",
+   "id": "7b37b64544719b10",
+   "ts": 1796342284,
+   "source": "truth",
    "group": "government",
-   "kind": "official",
-   "title": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
-   "domain": "White House",
-   "org": "White House",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or t",
+   "url": "https://truthsocial.com/@realDonaldTrump/117725087987048250",
+   "domain": "truthsocial.com",
    "tags": [
     "regulation"
-   ]
+   ],
+   "author": "Donald Trump",
+   "score": 12329
   },
   {
-   "id": "8725f3fb9137ad08",
-   "ts": 1796256498,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "73466210cfbfc088",
-   "ts": 1796255400,
+   "id": "5e05a5b1054cef26",
+   "ts": 1796367600,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+   "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
    "domain": "Bank of Japan",
    "org": "Bank of Japan",
    "tags": [
@@ -171,71 +170,83 @@
    ]
   },
   {
-   "id": "295fb5e790c5644c",
-   "ts": 1796235300,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "26242aca09391d85",
-   "ts": 1796232600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "431a091bbce5a346",
-   "ts": 1796231743,
+   "id": "bdca06a1d04940e8",
+   "ts": 1796348355,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
+   "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
    "domain": "White House",
    "org": "White House",
    "tags": []
   },
   {
-   "id": "1b80a6c8cbaeeb00",
-   "ts": 1796227200,
-   "source": "central_bank",
-   "group": "central_bank",
+   "id": "6916d8990dbe2e6b",
+   "ts": 1796337913,
+   "source": "government",
+   "group": "government",
    "kind": "official",
-   "title": "Philip R. Lane: Interview with Die Zeit",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
+   "title": "Presidential Message on National Impaired Driving Prevention Month",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "35adb19802ce1fd9",
+   "ts": 1796329440,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
-    "macro"
+    "regulation"
    ]
   },
   {
-   "id": "a8235a0b31c0ddc4",
-   "ts": 1796223600,
-   "source": "central_bank",
-   "group": "central_bank",
+   "id": "02c90cf479aa109b",
+   "ts": 1796329050,
+   "source": "government",
+   "group": "government",
    "kind": "official",
-   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
+   "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
-    "macro"
+    "regulation"
+   ]
+  },
+  {
+   "id": "5189c4b9f0ea988f",
+   "ts": 1796328541,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Congressional Bill H.R. 2347 Signed into Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "3e8b9ceb2c4505ec",
+   "ts": 1796306238,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+   "domain": "CFTC",
+   "org": "CFTC",
+   "tags": [
+    "regulation"
    ]
   }
  ],
@@ -259,7 +270,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 13
+   "n": 18
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -272,7 +283,7 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "Federal Reserve": {
    "ok": true,
@@ -280,11 +291,11 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "Bank of England": {
    "ok": true,
-   "n": 4
+   "n": 2
   },
   "Bank of Japan": {
    "ok": true,
@@ -292,7 +303,7 @@
   },
   "BIS": {
    "ok": true,
-   "n": 0
+   "n": 1
   },
   "Strategy (MSTR) filings": {
    "ok": true,
