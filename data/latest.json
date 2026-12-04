@@ -1,41 +1,40 @@
 {
- "generated_at": "2026-12-04T07:45:36Z",
- "generated_ts": 1796370336,
+ "generated_at": "2026-12-04T16:52:09Z",
+ "generated_ts": 1796403129,
  "prices": {
   "BTC": {
-   "p": 51025.1,
+   "p": 50640.8,
    "o": 52760.7,
-   "h": 56359.0,
-   "l": 50731.9,
-   "v": 21029.98188388
+   "h": 54741.6,
+   "l": 50019.2,
+   "v": 13950.25424874
   },
   "ETH": {
-   "p": 1546.13,
+   "p": 1553.19,
    "o": 1611.6,
    "h": 1661.5,
-   "l": 1475.48,
-   "v": 107373.14792243
+   "l": 1531.61,
+   "v": 86519.12256104
   },
   "SOL": {
-   "p": 67.08,
+   "p": 64.19,
    "o": 68.68,
    "h": 70.77,
-   "l": 62.35,
-   "v": 1210329.02398744
+   "l": 63.93,
+   "v": 882818.39705726
   }
  },
  "change_7d": {
-  "BTC": -0.16619661854211248,
-  "ETH": -0.10341562003753424,
-  "SOL": -0.07306374228923918
+  "BTC": -0.14981938217280233,
+  "ETH": -0.06905262149753677,
+  "SOL": -0.10916909418782084
  },
  "sentiment": {
-  "score": 21.1,
+  "score": 20.2,
   "label": "Extreme fear",
   "components": {
    "fng": 6.0,
-   "momentum": 8.450845364471881,
-   "news_tone": 30.333333333333336,
+   "momentum": 12.545154456799416,
    "crowding": 63.6875
   },
   "weights": {
@@ -51,77 +50,26 @@
   "label": "Extreme Fear",
   "ts": 1796342400
  },
- "news_tone_24h": -1.18,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2345696190.7125597,
-   "premium": -0.0006786131
+   "oi_usd": 2307757299.3221254,
+   "premium": -7.88892e-05
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1172833888.3310394,
-   "premium": -0.0003228306
+   "oi_usd": 1268755519.1219993,
+   "premium": -0.0003216882
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 280413989.58816004,
-   "premium": -0.0002484272
+   "oi_usd": 284988824.8081199,
+   "premium": 0.0
   }
  },
- "items_24h": 84,
+ "items_24h": 83,
  "top_items": [
-  {
-   "id": "8c580201abd83caf",
-   "ts": 1796303323,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a \"Bad Ass,\" but actually, for the position of Secretary of War, that is exactly what ",
-   "url": "https://truthsocial.com/@realDonaldTrump/117722534629698996",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 42944
-  },
-  {
-   "id": "20ca55697163200b",
-   "ts": 1796315038,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Elizabeth \"Pocahontas\" Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really \"grilling\" Jensen Huan",
-   "url": "https://truthsocial.com/@realDonaldTrump/117723302346950955",
-   "domain": "truthsocial.com",
-   "tags": [
-    "macro",
-    "geo",
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 31657
-  },
-  {
-   "id": "e4bc028995ec349c",
-   "ts": 1796302013,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The Nobel Prize \"Head\" Has Just Been Ousted by Norway's Lawmakers & Politicians, proving conclusively that, despite long-time statements to the contrary, the Nobel Committee is highly political and politically controlled. Sources say that this is the reason your favorite Presiden",
-   "url": "https://truthsocial.com/@realDonaldTrump/117722448781336010",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo",
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 18648
-  },
   {
    "id": "adac2bc1befb2536",
    "ts": 1796322879,
@@ -140,6 +88,22 @@
    "score": 18332
   },
   {
+   "id": "66c59f3201ccac02",
+   "ts": 1796383389,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "A quote from the great Bill O'Reilly: \"The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of I",
+   "url": "https://truthsocial.com/@realDonaldTrump/117727781789223548",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 15893
+  },
+  {
    "id": "7b37b64544719b10",
    "ts": 1796342284,
    "source": "truth",
@@ -154,6 +118,106 @@
    ],
    "author": "Donald Trump",
    "score": 12329
+  },
+  {
+   "id": "3ab3519eed60f1e2",
+   "ts": 1796384008,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "RT @realDonaldTrumpA quote from the great Bill O'Reilly: \"The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the ",
+   "url": "https://truthsocial.com/@realDonaldTrump/117727822354142681",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 6
+  },
+  {
+   "id": "4804c10bd59c472b",
+   "ts": 1796396823,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+   "domain": "CFTC",
+   "org": "CFTC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "af8357d81de8bbd0",
+   "ts": 1796392500,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "107afbc3ab7a37f1",
+   "ts": 1796389200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "f9c151ac1f8632b3",
+   "ts": 1796385600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "9db9eafff63dc9b1",
+   "ts": 1796384822,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "056bd101c536d665",
+   "ts": 1796372100,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
   },
   {
    "id": "5e05a5b1054cef26",
@@ -180,74 +244,6 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
-  },
-  {
-   "id": "6916d8990dbe2e6b",
-   "ts": 1796337913,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Presidential Message on National Impaired Driving Prevention Month",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "35adb19802ce1fd9",
-   "ts": 1796329440,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Nominations Sent to the Senate",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "02c90cf479aa109b",
-   "ts": 1796329050,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "5189c4b9f0ea988f",
-   "ts": 1796328541,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Congressional Bill H.R. 2347 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "3e8b9ceb2c4505ec",
-   "ts": 1796306238,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
-   "domain": "CFTC",
-   "org": "CFTC",
-   "tags": [
-    "regulation"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -279,11 +275,11 @@
   },
   "SEC": {
    "ok": true,
-   "n": 2
+   "n": 4
   },
   "CFTC": {
    "ok": true,
-   "n": 2
+   "n": 3
   },
   "Federal Reserve": {
    "ok": true,
@@ -295,7 +291,7 @@
   },
   "Bank of England": {
    "ok": true,
-   "n": 2
+   "n": 3
   },
   "Bank of Japan": {
    "ok": true,
@@ -323,11 +319,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 37
+   "n": 38
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 14
+   "n": 16
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
