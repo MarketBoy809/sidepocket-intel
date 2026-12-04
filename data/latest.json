@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-04T16:52:09Z",
- "generated_ts": 1796403129,
+ "generated_at": "2026-12-04T23:47:36Z",
+ "generated_ts": 1796428056,
  "prices": {
   "BTC": {
-   "p": 50640.8,
+   "p": 45601.2,
    "o": 52760.7,
-   "h": 54741.6,
-   "l": 50019.2,
-   "v": 13950.25424874
+   "h": 53518.3,
+   "l": 42500.0,
+   "v": 20873.18748378
   },
   "ETH": {
-   "p": 1553.19,
+   "p": 1429.89,
    "o": 1611.6,
-   "h": 1661.5,
-   "l": 1531.61,
-   "v": 86519.12256104
+   "h": 1624.09,
+   "l": 1317.29,
+   "v": 173679.61011111
   },
   "SOL": {
-   "p": 64.19,
+   "p": 58.07,
    "o": 68.68,
-   "h": 70.77,
-   "l": 63.93,
-   "v": 882818.39705726
+   "h": 69.74,
+   "l": 53.0,
+   "v": 1384615.71421023
   }
  },
  "change_7d": {
-  "BTC": -0.14981938217280233,
-  "ETH": -0.06905262149753677,
-  "SOL": -0.10916909418782084
+  "BTC": -0.23009157123981042,
+  "ETH": -0.15048883947454286,
+  "SOL": -0.21007697690692798
  },
  "sentiment": {
-  "score": 20.2,
+  "score": 12.6,
   "label": "Extreme fear",
   "components": {
    "fng": 6.0,
-   "momentum": 12.545154456799416,
-   "crowding": 63.6875
+   "momentum": 0.0,
+   "crowding": 44.8963145
   },
   "weights": {
    "fng": 0.35,
@@ -54,38 +54,37 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2307757299.3221254,
-   "premium": -7.88892e-05
+   "oi_usd": 2204534415.6080003,
+   "premium": -0.0004863941
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1268755519.1219993,
-   "premium": -0.0003216882
+   "oi_usd": 1103256785.3667789,
+   "premium": -0.0002724434
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 284988824.8081199,
-   "premium": 0.0
+   "funding_h": -3.89827e-05,
+   "oi_usd": 228471439.73839995,
+   "premium": -0.0006368879
   }
  },
- "items_24h": 83,
+ "items_24h": 86,
  "top_items": [
   {
-   "id": "adac2bc1befb2536",
-   "ts": 1796322879,
+   "id": "b6268e12a0a37ea8",
+   "ts": 1796409679,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "The man who tried to run over his then wife with his car, almost succeeding, Raphael Warnock, the Senator from Georgia, a State I won BIG, is making all forms of false and libelous statements before the Senate Banking Committee. It's amazing how these people can say anything they",
-   "url": "https://truthsocial.com/@realDonaldTrump/117723816229184111",
+   "title": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don't, this is what should h",
+   "url": "https://truthsocial.com/@realDonaldTrump/117729504743355303",
    "domain": "truthsocial.com",
    "tags": [
-    "geo",
-    "regulation"
+    "macro"
    ],
    "author": "Donald Trump",
-   "score": 18332
+   "score": 37654
   },
   {
    "id": "66c59f3201ccac02",
@@ -120,6 +119,39 @@
    "score": 12329
   },
   {
+   "id": "3b1adf9b7d65a31a",
+   "ts": 1796413055,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
+   "url": "https://truthsocial.com/@realDonaldTrump/117729725990745132",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro"
+   ],
+   "author": "Donald Trump",
+   "score": 11011
+  },
+  {
+   "id": "15bcf444dd437c41",
+   "ts": 1796408790,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 Billion Dollar Investment into the Unite",
+   "url": "https://truthsocial.com/@realDonaldTrump/117729446464084522",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 10905
+  },
+  {
    "id": "3ab3519eed60f1e2",
    "ts": 1796384008,
    "source": "truth",
@@ -134,6 +166,44 @@
    ],
    "author": "Donald Trump",
    "score": 6
+  },
+  {
+   "id": "5c685d9e5389a86e",
+   "ts": 1796419800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "domain": "Federal Reserve",
+   "org": "Federal Reserve",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "e07eb4efb8c4d4a3",
+   "ts": 1796414400,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Presidential Message on Hanukkah",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "6fe200713e822013",
+   "ts": 1796413778,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
+   "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
   },
   {
    "id": "4804c10bd59c472b",
@@ -176,74 +246,6 @@
    "tags": [
     "macro"
    ]
-  },
-  {
-   "id": "f9c151ac1f8632b3",
-   "ts": 1796385600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "9db9eafff63dc9b1",
-   "ts": 1796384822,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "056bd101c536d665",
-   "ts": 1796372100,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "5e05a5b1054cef26",
-   "ts": 1796367600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "bdca06a1d04940e8",
-   "ts": 1796348355,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -266,7 +268,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 18
+   "n": 20
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -283,7 +285,7 @@
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "European Central Bank": {
    "ok": true,
@@ -323,7 +325,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 16
+   "n": 19
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
