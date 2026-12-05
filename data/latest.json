@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-04T23:47:36Z",
- "generated_ts": 1796428056,
+ "generated_at": "2026-12-05T07:26:51Z",
+ "generated_ts": 1796455611,
  "prices": {
   "BTC": {
-   "p": 45601.2,
-   "o": 52760.7,
-   "h": 53518.3,
+   "p": 44973.2,
+   "o": 45432.7,
+   "h": 52618.4,
    "l": 42500.0,
-   "v": 20873.18748378
+   "v": 25124.51146078
   },
   "ETH": {
-   "p": 1429.89,
-   "o": 1611.6,
-   "h": 1624.09,
+   "p": 1406.68,
+   "o": 1412.77,
+   "h": 1595.27,
    "l": 1317.29,
-   "v": 173679.61011111
+   "v": 183536.02915476
   },
   "SOL": {
-   "p": 58.07,
-   "o": 68.68,
-   "h": 69.74,
+   "p": 57.72,
+   "o": 57.6,
+   "h": 68.36,
    "l": 53.0,
-   "v": 1384615.71421023
+   "v": 1645288.19407644
   }
  },
  "change_7d": {
-  "BTC": -0.23009157123981042,
-  "ETH": -0.15048883947454286,
-  "SOL": -0.21007697690692798
+  "BTC": -0.24808803011768304,
+  "ETH": -0.15181661683428463,
+  "SOL": -0.19481429572529774
  },
  "sentiment": {
-  "score": 12.6,
+  "score": 17.3,
   "label": "Extreme fear",
   "components": {
-   "fng": 6.0,
+   "fng": 9.0,
    "momentum": 0.0,
-   "crowding": 44.8963145
+   "crowding": 59.779737
   },
   "weights": {
    "fng": 0.35,
@@ -46,29 +46,29 @@
   }
  },
  "fear_greed": {
-  "value": 6,
+  "value": 9,
   "label": "Extreme Fear",
-  "ts": 1796342400
+  "ts": 1796428800
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2204534415.6080003,
-   "premium": -0.0004863941
+   "oi_usd": 2303932961.7198,
+   "premium": -0.0001354439
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1103256785.3667789,
-   "premium": -0.0002724434
+   "oi_usd": 1060052782.6458006,
+   "premium": -0.0004329895
   },
   "SOL": {
-   "funding_h": -3.89827e-05,
-   "oi_usd": 228471439.73839995,
-   "premium": -0.0006368879
+   "funding_h": 1.7938e-06,
+   "oi_usd": 228845619.16050008,
+   "premium": -0.0006020761
   }
  },
- "items_24h": 86,
+ "items_24h": 64,
  "top_items": [
   {
    "id": "b6268e12a0a37ea8",
@@ -101,22 +101,6 @@
    ],
    "author": "Donald Trump",
    "score": 15893
-  },
-  {
-   "id": "7b37b64544719b10",
-   "ts": 1796342284,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or t",
-   "url": "https://truthsocial.com/@realDonaldTrump/117725087987048250",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 12329
   },
   {
    "id": "3b1adf9b7d65a31a",
@@ -152,6 +136,39 @@
    "score": 10905
   },
   {
+   "id": "f12feaad59276d03",
+   "ts": 1796442396,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "James Carville, one of the dumbest and most unhinged Lunatics in Politics, and a total embarrassment to the Democrat Party and, indeed, the U.S.A., itself, should be called out for his consistently dangerous and abusive language. It is Morons like him that cause people to act irr",
+   "url": "https://truthsocial.com/@realDonaldTrump/117731648885154683",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 4566
+  },
+  {
+   "id": "206f0d2384b7f20c",
+   "ts": 1796444203,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one yea",
+   "url": "https://truthsocial.com/@realDonaldTrump/117731767306603958",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 3663
+  },
+  {
    "id": "3ab3519eed60f1e2",
    "ts": 1796384008,
    "source": "truth",
@@ -166,6 +183,42 @@
    ],
    "author": "Donald Trump",
    "score": 6
+  },
+  {
+   "id": "a9c054aa0b1750c3",
+   "ts": 1796436778,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "5cab018409f1e2db",
+   "ts": 1796434831,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "7e12f143580f428a",
+   "ts": 1796433848,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
   },
   {
    "id": "5c685d9e5389a86e",
@@ -192,60 +245,6 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
-  },
-  {
-   "id": "6fe200713e822013",
-   "ts": 1796413778,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
-   "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "4804c10bd59c472b",
-   "ts": 1796396823,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
-   "domain": "CFTC",
-   "org": "CFTC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "af8357d81de8bbd0",
-   "ts": 1796392500,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "107afbc3ab7a37f1",
-   "ts": 1796389200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -268,7 +267,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 20
+   "n": 23
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -309,7 +308,7 @@
   },
   "Coinbase filings": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "CoinDesk": {
    "ok": true,
@@ -321,11 +320,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 38
+   "n": 37
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 19
+   "n": 21
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
