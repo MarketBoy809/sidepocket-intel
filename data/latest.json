@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-05T17:01:48Z",
- "generated_ts": 1796490108,
+ "generated_at": "2026-12-05T23:03:02Z",
+ "generated_ts": 1796511782,
  "prices": {
   "BTC": {
-   "p": 43334.7,
+   "p": 42730.1,
    "o": 45432.7,
-   "h": 50772.1,
+   "h": 46172.3,
    "l": 40702.6,
-   "v": 29813.73665285
+   "v": 24416.43163416
   },
   "ETH": {
-   "p": 1312.35,
+   "p": 1312.93,
    "o": 1412.77,
-   "h": 1562.65,
+   "h": 1435.07,
    "l": 1240.01,
-   "v": 219756.99773071
+   "v": 166299.21723576
   },
   "SOL": {
-   "p": 55.58,
+   "p": 55.89,
    "o": 57.6,
-   "h": 64.64,
+   "h": 61.36,
    "l": 52.99,
-   "v": 1886031.43582181
+   "v": 1675441.69322391
   }
  },
  "change_7d": {
-  "BTC": -0.2727837890863841,
-  "ETH": -0.20586971389835437,
-  "SOL": -0.21323529411764705
+  "BTC": -0.27844115029541383,
+  "ETH": -0.19847625065312227,
+  "SOL": -0.20461952671106692
  },
  "sentiment": {
-  "score": 18.1,
+  "score": 14.6,
   "label": "Extreme fear",
   "components": {
    "fng": 9.0,
    "momentum": 0.0,
-   "crowding": 63.6875
+   "crowding": 47.1428165
   },
   "weights": {
    "fng": 0.35,
@@ -54,70 +54,37 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2229618212.569444,
-   "premium": -0.0002512742
+   "oi_usd": 2183715598.0238156,
+   "premium": 2.33727e-05
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1039515653.331819,
-   "premium": -0.0006848794
+   "funding_h": -1.89801e-05,
+   "oi_usd": 988180884.6982415,
+   "premium": -0.0004336678
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 232538386.78940004,
-   "premium": -0.000754717
+   "funding_h": -1.3478e-06,
+   "oi_usd": 244181171.4934399,
+   "premium": -0.0005093151
   }
  },
- "items_24h": 43,
+ "items_24h": 58,
  "top_items": [
   {
-   "id": "b6268e12a0a37ea8",
-   "ts": 1796409679,
+   "id": "412b640e48038dd9",
+   "ts": 1796504001,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don't, this is what should h",
-   "url": "https://truthsocial.com/@realDonaldTrump/117729504743355303",
+   "title": "Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort Hood massacre, was executed by firing squad at Fort Hood, Texas. This was an Act of Justice for the 13 beautiful souls who Hasan murdered, including a pregnant woman and her baby,",
+   "url": "https://truthsocial.com/@realDonaldTrump/117735686269185590",
    "domain": "truthsocial.com",
    "tags": [
-    "macro"
+    "regulation"
    ],
    "author": "Donald Trump",
-   "score": 37654
-  },
-  {
-   "id": "3b1adf9b7d65a31a",
-   "ts": 1796413055,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
-   "url": "https://truthsocial.com/@realDonaldTrump/117729725990745132",
-   "domain": "truthsocial.com",
-   "tags": [
-    "macro"
-   ],
-   "author": "Donald Trump",
-   "score": 11011
-  },
-  {
-   "id": "15bcf444dd437c41",
-   "ts": 1796408790,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 Billion Dollar Investment into the Unite",
-   "url": "https://truthsocial.com/@realDonaldTrump/117729446464084522",
-   "domain": "truthsocial.com",
-   "tags": [
-    "macro",
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 10905
+   "score": 11047
   },
   {
    "id": "f12feaad59276d03",
@@ -189,65 +156,98 @@
    "tags": []
   },
   {
-   "id": "5c685d9e5389a86e",
-   "ts": 1796419800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "domain": "Federal Reserve",
-   "org": "Federal Reserve",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "e07eb4efb8c4d4a3",
-   "ts": 1796414400,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Presidential Message on Hanukkah",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "6fe200713e822013",
-   "ts": 1796413778,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
-   "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "8c6c897f6bbf1e61",
-   "ts": 1796490062,
+   "id": "5d44538ab1edddbc",
+   "ts": 1796506200,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": []
+   "title": "Big Short Michael Burry echoes Warren Buffett amid Bitcoin crash",
+   "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
+   "domain": "aol.com",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
+   "id": "1e4655df126126ac",
+   "ts": 1796506200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "NYC subway beating victim Jie Cai Liang GoFundMe nears $2 million as Bill Ackman donates",
+   "url": "https://nypost.com/2026/12/05/world-news/nyc-subway-beating-victim-jie-cai-liangs-gofundme-nears-2-million-as-bill-ackman-donates/",
+   "domain": "nypost.com",
+   "tags": [
+    "regulation",
+    "crypto"
+   ]
+  },
+  {
+   "id": "5d44538ab1edddbc",
+   "ts": 1796506200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Big Short Michael Burry echoes Warren Buffett amid Bitcoin crash",
+   "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
+   "domain": "aol.com",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
+   "id": "1e4655df126126ac",
+   "ts": 1796506200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "NYC subway beating victim Jie Cai Liang GoFundMe nears $2 million as Bill Ackman donates",
+   "url": "https://nypost.com/2026/12/05/world-news/nyc-subway-beating-victim-jie-cai-liangs-gofundme-nears-2-million-as-bill-ackman-donates/",
+   "domain": "nypost.com",
+   "tags": [
+    "regulation",
+    "crypto"
+   ]
+  },
+  {
+   "id": "a67dad6857767357",
+   "ts": 1796506200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "India hikes rates sharply as inflation risks mount",
+   "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+   "domain": "thedailystar.net",
+   "tags": [
+    "macro",
+    "geo"
+   ]
+  },
+  {
+   "id": "3b0ef44599975eef",
+   "ts": 1796506200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Trump Appears to Mix Up 2024 Election and 2026 Midterm Dates : What Past Speeches Reveal",
+   "url": "https://www.newsweek.com/trump-election-dates-mix-up-reagan-library-past-speeches-12797445",
+   "domain": "newsweek.com",
+   "tags": [
+    "geo"
+   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 2
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 32
   },
   "News: governments (GDELT)": {
    "ok": true,
