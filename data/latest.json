@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-05T07:26:51Z",
- "generated_ts": 1796455611,
+ "generated_at": "2026-12-05T17:01:48Z",
+ "generated_ts": 1796490108,
  "prices": {
   "BTC": {
-   "p": 44973.2,
+   "p": 43334.7,
    "o": 45432.7,
-   "h": 52618.4,
-   "l": 42500.0,
-   "v": 25124.51146078
+   "h": 50772.1,
+   "l": 40702.6,
+   "v": 29813.73665285
   },
   "ETH": {
-   "p": 1406.68,
+   "p": 1312.35,
    "o": 1412.77,
-   "h": 1595.27,
-   "l": 1317.29,
-   "v": 183536.02915476
+   "h": 1562.65,
+   "l": 1240.01,
+   "v": 219756.99773071
   },
   "SOL": {
-   "p": 57.72,
+   "p": 55.58,
    "o": 57.6,
-   "h": 68.36,
-   "l": 53.0,
-   "v": 1645288.19407644
+   "h": 64.64,
+   "l": 52.99,
+   "v": 1886031.43582181
   }
  },
  "change_7d": {
-  "BTC": -0.24808803011768304,
-  "ETH": -0.15181661683428463,
-  "SOL": -0.19481429572529774
+  "BTC": -0.2727837890863841,
+  "ETH": -0.20586971389835437,
+  "SOL": -0.21323529411764705
  },
  "sentiment": {
-  "score": 17.3,
+  "score": 18.1,
   "label": "Extreme fear",
   "components": {
    "fng": 9.0,
    "momentum": 0.0,
-   "crowding": 59.779737
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -54,21 +54,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2303932961.7198,
-   "premium": -0.0001354439
+   "oi_usd": 2229618212.569444,
+   "premium": -0.0002512742
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1060052782.6458006,
-   "premium": -0.0004329895
+   "oi_usd": 1039515653.331819,
+   "premium": -0.0006848794
   },
   "SOL": {
-   "funding_h": 1.7938e-06,
-   "oi_usd": 228845619.16050008,
-   "premium": -0.0006020761
+   "funding_h": 1.25e-05,
+   "oi_usd": 232538386.78940004,
+   "premium": -0.000754717
   }
  },
- "items_24h": 64,
+ "items_24h": 43,
  "top_items": [
   {
    "id": "b6268e12a0a37ea8",
@@ -85,22 +85,6 @@
    ],
    "author": "Donald Trump",
    "score": 37654
-  },
-  {
-   "id": "66c59f3201ccac02",
-   "ts": 1796383389,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "A quote from the great Bill O'Reilly: \"The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of I",
-   "url": "https://truthsocial.com/@realDonaldTrump/117727781789223548",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 15893
   },
   {
    "id": "3b1adf9b7d65a31a",
@@ -169,22 +153,6 @@
    "score": 3663
   },
   {
-   "id": "3ab3519eed60f1e2",
-   "ts": 1796384008,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "RT @realDonaldTrumpA quote from the great Bill O'Reilly: \"The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the ",
-   "url": "https://truthsocial.com/@realDonaldTrump/117727822354142681",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 6
-  },
-  {
    "id": "a9c054aa0b1750c3",
    "ts": 1796436778,
    "source": "government",
@@ -245,6 +213,30 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
+  },
+  {
+   "id": "6fe200713e822013",
+   "ts": 1796413778,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
+   "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "8c6c897f6bbf1e61",
+   "ts": 1796490062,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -288,7 +280,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 11
+   "n": 10
   },
   "Bank of England": {
    "ok": true,
@@ -308,7 +300,7 @@
   },
   "Coinbase filings": {
    "ok": true,
-   "n": 0
+   "n": 1
   },
   "CoinDesk": {
    "ok": true,
@@ -324,7 +316,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 21
+   "n": 20
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
