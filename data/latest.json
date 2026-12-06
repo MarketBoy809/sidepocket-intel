@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-06T03:51:10Z",
- "generated_ts": 1796529070,
+ "generated_at": "2026-12-06T13:14:03Z",
+ "generated_ts": 1796562843,
  "prices": {
   "BTC": {
-   "p": 44112.2,
+   "p": 46667.2,
    "o": 43027.8,
-   "h": 45362.7,
-   "l": 40702.6,
-   "v": 19258.21833763
+   "h": 47288.8,
+   "l": 41107.2,
+   "v": 16232.13894488
   },
   "ETH": {
-   "p": 1392.34,
+   "p": 1433.23,
    "o": 1327.89,
-   "h": 1421.85,
-   "l": 1240.01,
-   "v": 137092.91847817
+   "h": 1452.46,
+   "l": 1267.84,
+   "v": 121767.78510902
   },
   "SOL": {
-   "p": 59.15,
+   "p": 61.49,
    "o": 56.55,
-   "h": 59.73,
-   "l": 52.99,
-   "v": 1522475.81749704
+   "h": 62.07,
+   "l": 53.47,
+   "v": 1445715.98206185
   }
  },
  "change_7d": {
-  "BTC": -0.26304571921631914,
-  "ETH": -0.16795299870454508,
-  "SOL": -0.16174382277762
+  "BTC": -0.21143945097535818,
+  "ETH": -0.1220375519002535,
+  "SOL": -0.12941176470588228
  },
  "sentiment": {
-  "score": 16.4,
+  "score": 17.6,
   "label": "Extreme fear",
   "components": {
    "fng": 8.0,
    "momentum": 0.0,
-   "crowding": 57.865093
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -54,21 +54,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2331280178.2508397,
-   "premium": 0.0003395586
+   "oi_usd": 2404149694.68684,
+   "premium": -7.06366e-05
   },
   "ETH": {
-   "funding_h": 1.22001e-05,
-   "oi_usd": 1066568509.6529999,
-   "premium": -0.0003514586
+   "funding_h": 1.25e-05,
+   "oi_usd": 1116853997.5446398,
+   "premium": -0.000418235
   },
   "SOL": {
-   "funding_h": -3.1519e-06,
-   "oi_usd": 258409125.30484012,
-   "premium": -0.0006079541
+   "funding_h": 1.25e-05,
+   "oi_usd": 271961201.90028,
+   "premium": -0.0003737103
   }
  },
- "items_24h": 50,
+ "items_24h": 49,
  "top_items": [
   {
    "id": "412b640e48038dd9",
@@ -87,21 +87,20 @@
    "score": 11047
   },
   {
-   "id": "206f0d2384b7f20c",
-   "ts": 1796444203,
+   "id": "b9bb8ae77a007f0c",
+   "ts": 1796559328,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one yea",
-   "url": "https://truthsocial.com/@realDonaldTrump/117731767306603958",
+   "title": "Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
+   "url": "https://truthsocial.com/@realDonaldTrump/117739312180960606",
    "domain": "truthsocial.com",
    "tags": [
-    "macro",
-    "regulation"
+    "geo"
    ],
    "author": "Donald Trump",
-   "score": 3663
+   "score": 2828
   },
   {
    "id": "2a2dd950c3152e72",
@@ -114,6 +113,48 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
+  },
+  {
+   "id": "c76f82cf29ba145d",
+   "ts": 1796557078,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "953d3a1fe8e9bf3c",
+   "ts": 1796553600,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "d520d2dd387aa27a",
+   "ts": 1796542800,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto"
+   ]
   },
   {
    "id": "5d44538ab1edddbc",
@@ -197,46 +238,6 @@
    "tags": [
     "geo"
    ]
-  },
-  {
-   "id": "6538660cb723c691",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "At 64 With $900 , 000 in a 401 ( k ), Shell Drain $100 , 000 to Buy I Bonds . Treasury Will Sell Her Only $10 , 000 a Year , and the IRS Will Tax All $100 , 000",
-   "url": "https://www.aol.com/articles/64-900-000-401-k-200329000.html",
-   "domain": "aol.com",
-   "tags": [
-    "macro",
-    "geo"
-   ]
-  },
-  {
-   "id": "fb411278672345ba",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
-   "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html",
-   "domain": "goskagit.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "56fa92eee0795748",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
-   "url": "http://www.rockymounttelegram.com/news/national/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_0362f6a0-b7d2-5878-9243-1c910c9de604.html",
-   "domain": "rockymounttelegram.com",
-   "tags": [
-    "geo"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -316,7 +317,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 20
+   "n": 21
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
