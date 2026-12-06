@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-06T13:14:03Z",
- "generated_ts": 1796562843,
+ "generated_at": "2026-12-06T21:45:45Z",
+ "generated_ts": 1796593545,
  "prices": {
   "BTC": {
-   "p": 46667.2,
+   "p": 46585.7,
    "o": 43027.8,
    "h": 47288.8,
-   "l": 41107.2,
-   "v": 16232.13894488
+   "l": 41750.5,
+   "v": 11642.0334993
   },
   "ETH": {
-   "p": 1433.23,
+   "p": 1441.86,
    "o": 1327.89,
-   "h": 1452.46,
-   "l": 1267.84,
-   "v": 121767.78510902
+   "h": 1463.65,
+   "l": 1310.55,
+   "v": 94522.85584566
   },
   "SOL": {
-   "p": 61.49,
+   "p": 61.84,
    "o": 56.55,
-   "h": 62.07,
-   "l": 53.47,
-   "v": 1445715.98206185
+   "h": 62.96,
+   "l": 55.8,
+   "v": 1183351.20315207
   }
  },
  "change_7d": {
-  "BTC": -0.21143945097535818,
-  "ETH": -0.1220375519002535,
-  "SOL": -0.12941176470588228
+  "BTC": -0.22291080645635813,
+  "ETH": -0.127811774889693,
+  "SOL": -0.13452977184195875
  },
  "sentiment": {
-  "score": 17.6,
+  "score": 13.1,
   "label": "Extreme fear",
   "components": {
    "fng": 8.0,
    "momentum": 0.0,
-   "crowding": 63.6875
+   "crowding": 42.622474000000004
   },
   "weights": {
    "fng": 0.35,
@@ -54,37 +54,38 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2404149694.68684,
-   "premium": -7.06366e-05
+   "oi_usd": 2351963298.01128,
+   "premium": -0.0001887327
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1116853997.5446398,
-   "premium": -0.000418235
+   "funding_h": -2.07668e-05,
+   "oi_usd": 1136867876.67232,
+   "premium": -0.0005681739
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 271961201.90028,
-   "premium": -0.0003737103
+   "funding_h": -1.19456e-05,
+   "oi_usd": 275971430.3391201,
+   "premium": -0.0005817242
   }
  },
- "items_24h": 49,
+ "items_24h": 14,
  "top_items": [
   {
-   "id": "412b640e48038dd9",
-   "ts": 1796504001,
+   "id": "2beb7db8cde81cc4",
+   "ts": 1796570103,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort Hood massacre, was executed by firing squad at Fort Hood, Texas. This was an Act of Justice for the 13 beautiful souls who Hasan murdered, including a pregnant woman and her baby,",
-   "url": "https://truthsocial.com/@realDonaldTrump/117735686269185590",
+   "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS \"DEAD\" BECAUSE OF THE FED, WITH OTHER INDUSTR",
+   "url": "https://truthsocial.com/@realDonaldTrump/117740018274005457",
    "domain": "truthsocial.com",
    "tags": [
+    "macro",
     "regulation"
    ],
    "author": "Donald Trump",
-   "score": 11047
+   "score": 17554
   },
   {
    "id": "b9bb8ae77a007f0c",
@@ -103,6 +104,22 @@
    "score": 2828
   },
   {
+   "id": "327c58c49ac10d01",
+   "ts": 1796592448,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Iran's Top Security Official Warns of Dire Economic Crisis:https://www.nytimes.com/2026/10/04/world/middleeast/iran-economy-rial.html",
+   "url": "https://truthsocial.com/@realDonaldTrump/117741482683789719",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 1344
+  },
+  {
    "id": "2a2dd950c3152e72",
    "ts": 1796522130,
    "source": "government",
@@ -113,6 +130,103 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
+  },
+  {
+   "id": "44bd47aa35855fb6",
+   "ts": 1796585400,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "c1ee9d2678832541",
+   "ts": 1796574683,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
+   "id": "90899eb27b8da9c1",
+   "ts": 1796572863,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
+   "id": "043549a482c6e670",
+   "ts": 1796570300,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto",
+    "ETH"
+   ]
+  },
+  {
+   "id": "fdc25b04f9f2c5ca",
+   "ts": 1796566080,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Payward wins conditional OCC approval for US national trust bank",
+   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
+  },
+  {
+   "id": "7e210d205e568ff2",
+   "ts": 1796565662,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+   "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": []
+  },
+  {
+   "id": "41e5a048147fbac9",
+   "ts": 1796565600,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "France’s DeFi liability proposal could leave platforms paying",
+   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto"
+   ]
   },
   {
    "id": "c76f82cf29ba145d",
@@ -126,117 +240,6 @@
    "org": "Decrypt",
    "tags": [
     "crypto"
-   ]
-  },
-  {
-   "id": "953d3a1fe8e9bf3c",
-   "ts": 1796553600,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "d520d2dd387aa27a",
-   "ts": 1796542800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "5d44538ab1edddbc",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Big Short Michael Burry echoes Warren Buffett amid Bitcoin crash",
-   "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
-   "domain": "aol.com",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "1e4655df126126ac",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "NYC subway beating victim Jie Cai Liang GoFundMe nears $2 million as Bill Ackman donates",
-   "url": "https://nypost.com/2026/12/05/world-news/nyc-subway-beating-victim-jie-cai-liangs-gofundme-nears-2-million-as-bill-ackman-donates/",
-   "domain": "nypost.com",
-   "tags": [
-    "regulation",
-    "crypto"
-   ]
-  },
-  {
-   "id": "5d44538ab1edddbc",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Big Short Michael Burry echoes Warren Buffett amid Bitcoin crash",
-   "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
-   "domain": "aol.com",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "1e4655df126126ac",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "NYC subway beating victim Jie Cai Liang GoFundMe nears $2 million as Bill Ackman donates",
-   "url": "https://nypost.com/2026/12/05/world-news/nyc-subway-beating-victim-jie-cai-liangs-gofundme-nears-2-million-as-bill-ackman-donates/",
-   "domain": "nypost.com",
-   "tags": [
-    "regulation",
-    "crypto"
-   ]
-  },
-  {
-   "id": "a67dad6857767357",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "India hikes rates sharply as inflation risks mount",
-   "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
-   "domain": "thedailystar.net",
-   "tags": [
-    "macro",
-    "geo"
-   ]
-  },
-  {
-   "id": "3b0ef44599975eef",
-   "ts": 1796506200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Trump Appears to Mix Up 2024 Election and 2026 Midterm Dates : What Past Speeches Reveal",
-   "url": "https://www.newsweek.com/trump-election-dates-mix-up-reagan-library-past-speeches-12797445",
-   "domain": "newsweek.com",
-   "tags": [
-    "geo"
    ]
   }
  ],
@@ -317,7 +320,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 21
+   "n": 22
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
