@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-05T23:03:02Z",
- "generated_ts": 1796511782,
+ "generated_at": "2026-12-06T03:51:10Z",
+ "generated_ts": 1796529070,
  "prices": {
   "BTC": {
-   "p": 42730.1,
-   "o": 45432.7,
-   "h": 46172.3,
+   "p": 44112.2,
+   "o": 43027.8,
+   "h": 45362.7,
    "l": 40702.6,
-   "v": 24416.43163416
+   "v": 19258.21833763
   },
   "ETH": {
-   "p": 1312.93,
-   "o": 1412.77,
-   "h": 1435.07,
+   "p": 1392.34,
+   "o": 1327.89,
+   "h": 1421.85,
    "l": 1240.01,
-   "v": 166299.21723576
+   "v": 137092.91847817
   },
   "SOL": {
-   "p": 55.89,
-   "o": 57.6,
-   "h": 61.36,
+   "p": 59.15,
+   "o": 56.55,
+   "h": 59.73,
    "l": 52.99,
-   "v": 1675441.69322391
+   "v": 1522475.81749704
   }
  },
  "change_7d": {
-  "BTC": -0.27844115029541383,
-  "ETH": -0.19847625065312227,
-  "SOL": -0.20461952671106692
+  "BTC": -0.26304571921631914,
+  "ETH": -0.16795299870454508,
+  "SOL": -0.16174382277762
  },
  "sentiment": {
-  "score": 14.6,
+  "score": 16.4,
   "label": "Extreme fear",
   "components": {
-   "fng": 9.0,
+   "fng": 8.0,
    "momentum": 0.0,
-   "crowding": 47.1428165
+   "crowding": 57.865093
   },
   "weights": {
    "fng": 0.35,
@@ -46,29 +46,29 @@
   }
  },
  "fear_greed": {
-  "value": 9,
+  "value": 8,
   "label": "Extreme Fear",
-  "ts": 1796428800
+  "ts": 1796515200
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2183715598.0238156,
-   "premium": 2.33727e-05
+   "oi_usd": 2331280178.2508397,
+   "premium": 0.0003395586
   },
   "ETH": {
-   "funding_h": -1.89801e-05,
-   "oi_usd": 988180884.6982415,
-   "premium": -0.0004336678
+   "funding_h": 1.22001e-05,
+   "oi_usd": 1066568509.6529999,
+   "premium": -0.0003514586
   },
   "SOL": {
-   "funding_h": -1.3478e-06,
-   "oi_usd": 244181171.4934399,
-   "premium": -0.0005093151
+   "funding_h": -3.1519e-06,
+   "oi_usd": 258409125.30484012,
+   "premium": -0.0006079541
   }
  },
- "items_24h": 58,
+ "items_24h": 50,
  "top_items": [
   {
    "id": "412b640e48038dd9",
@@ -85,22 +85,6 @@
    ],
    "author": "Donald Trump",
    "score": 11047
-  },
-  {
-   "id": "f12feaad59276d03",
-   "ts": 1796442396,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "James Carville, one of the dumbest and most unhinged Lunatics in Politics, and a total embarrassment to the Democrat Party and, indeed, the U.S.A., itself, should be called out for his consistently dangerous and abusive language. It is Morons like him that cause people to act irr",
-   "url": "https://truthsocial.com/@realDonaldTrump/117731648885154683",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 4566
   },
   {
    "id": "206f0d2384b7f20c",
@@ -120,37 +104,13 @@
    "score": 3663
   },
   {
-   "id": "a9c054aa0b1750c3",
-   "ts": 1796436778,
+   "id": "2a2dd950c3152e72",
+   "ts": 1796522130,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "5cab018409f1e2db",
-   "ts": 1796434831,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "7e12f143580f428a",
-   "ts": 1796433848,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
+   "title": "President Trump Delivers Historic Investment in American Technological Dominance",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
    "domain": "White House",
    "org": "White House",
    "tags": []
@@ -237,17 +197,57 @@
    "tags": [
     "geo"
    ]
+  },
+  {
+   "id": "6538660cb723c691",
+   "ts": 1796506200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "At 64 With $900 , 000 in a 401 ( k ), Shell Drain $100 , 000 to Buy I Bonds . Treasury Will Sell Her Only $10 , 000 a Year , and the IRS Will Tax All $100 , 000",
+   "url": "https://www.aol.com/articles/64-900-000-401-k-200329000.html",
+   "domain": "aol.com",
+   "tags": [
+    "macro",
+    "geo"
+   ]
+  },
+  {
+   "id": "fb411278672345ba",
+   "ts": 1796506200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
+   "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html",
+   "domain": "goskagit.com",
+   "tags": [
+    "geo"
+   ]
+  },
+  {
+   "id": "56fa92eee0795748",
+   "ts": 1796506200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
+   "url": "http://www.rockymounttelegram.com/news/national/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_0362f6a0-b7d2-5878-9243-1c910c9de604.html",
+   "domain": "rockymounttelegram.com",
+   "tags": [
+    "geo"
+   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 2
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 32
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -259,7 +259,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 23
+   "n": 24
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
