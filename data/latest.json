@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-07T03:17:03Z",
- "generated_ts": 1796613423,
+ "generated_at": "2026-12-07T15:00:52Z",
+ "generated_ts": 1796655652,
  "prices": {
   "BTC": {
-   "p": 47019.4,
+   "p": 46631.0,
    "o": 46385.8,
-   "h": 47500.0,
-   "l": 42500.1,
-   "v": 10972.84382865
+   "h": 48736.6,
+   "l": 45508.3,
+   "v": 10285.07520334
   },
   "ETH": {
-   "p": 1465.49,
+   "p": 1452.03,
    "o": 1430.7,
-   "h": 1478.07,
-   "l": 1377.83,
-   "v": 82980.51967727
+   "h": 1516.96,
+   "l": 1411.6,
+   "v": 61475.99380171
   },
   "SOL": {
-   "p": 61.48,
+   "p": 61.01,
    "o": 61.15,
    "h": 62.96,
-   "l": 58.29,
-   "v": 1097409.86223042
+   "l": 60.06,
+   "v": 909619.79845676
   }
  },
  "change_7d": {
-  "BTC": -0.21754501446498445,
-  "ETH": -0.12035994827090715,
-  "SOL": -0.1405879894106172
+  "BTC": -0.21204735086955023,
+  "ETH": -0.11412924023738005,
+  "SOL": -0.13966638394119305
  },
  "sentiment": {
-  "score": 15.4,
+  "score": 15.9,
   "label": "Extreme fear",
   "components": {
    "fng": 6.0,
    "momentum": 0.0,
-   "crowding": 57.895169
+   "crowding": 60.283218000000005
   },
   "weights": {
    "fng": 0.35,
@@ -54,21 +54,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2361288855.22246,
-   "premium": -0.0004462483
+   "oi_usd": 2170338918.97242,
+   "premium": -0.0003793505
   },
   "ETH": {
-   "funding_h": -1.6625e-06,
-   "oi_usd": 1131772509.6156917,
-   "premium": -0.0006266091
+   "funding_h": 3.1732e-06,
+   "oi_usd": 1079941599.2666879,
+   "premium": -0.0005918544
   },
   "SOL": {
-   "funding_h": 1.07931e-05,
-   "oi_usd": 267351624.00544006,
-   "premium": -0.0006337857
+   "funding_h": 1.25e-05,
+   "oi_usd": 254767478.48280004,
+   "premium": -9.66576e-05
   }
  },
- "items_24h": 24,
+ "items_24h": 50,
  "top_items": [
   {
    "id": "2beb7db8cde81cc4",
@@ -120,6 +120,22 @@
    "score": 9898
   },
   {
+   "id": "83437f2acbe39170",
+   "ts": 1796614707,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Europe copies Trump's baby-investor playbook, seeing babies as future investors, not just taxpayers: https://justthenews.com/government/white-house/trump-accounts-go-global-europe-copies-trumps-baby-investor-playbook",
+   "url": "https://truthsocial.com/@realDonaldTrump/117742941484219457",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 6850
+  },
+  {
    "id": "54f4114219797044",
    "ts": 1796608249,
    "source": "truth",
@@ -152,22 +168,6 @@
    "score": 4696
   },
   {
-   "id": "b9bb8ae77a007f0c",
-   "ts": 1796559328,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
-   "url": "https://truthsocial.com/@realDonaldTrump/117739312180960606",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 2828
-  },
-  {
    "id": "327c58c49ac10d01",
    "ts": 1796592448,
    "source": "truth",
@@ -184,71 +184,81 @@
    "score": 1344
   },
   {
-   "id": "d97743e76da400fc",
-   "ts": 1796601000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "3cd9d258d5426d74",
-   "ts": 1796601000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Bank of Japan's Transactions with the Government (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "ab7c201775f95b78",
-   "ts": 1796601000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Market Operations by the Bank of Japan (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "4be836117e0b4554",
-   "ts": 1796600510,
-   "source": "government",
+   "id": "bfab234416571ab5",
+   "ts": 1796617744,
+   "source": "truth",
    "group": "government",
-   "kind": "official",
-   "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
-   "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "RT @realDonaldTrumpBombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
+   "url": "https://truthsocial.com/@realDonaldTrump/117743140535422555",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 3
   },
   {
-   "id": "4f319ff81246f48d",
-   "ts": 1796605020,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "id": "f4682d8baf642a20",
+   "ts": 1796617811,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "RT @realDonaldTrumpI am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have d",
+   "url": "https://truthsocial.com/@realDonaldTrump/117743144889210074",
+   "domain": "truthsocial.com",
    "tags": [
-    "crypto"
+    "macro",
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 1
+  },
+  {
+   "id": "31e7785a5037a6ea",
+   "ts": 1796617692,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "RT @realDonaldTrumpU.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS \"DEAD\" BECAUSE OF THE FED,",
+   "url": "https://truthsocial.com/@realDonaldTrump/117743137110228804",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 1
+  },
+  {
+   "id": "bb2107b870ecf757",
+   "ts": 1796648416,
+   "source": "institution",
+   "group": "institution",
+   "kind": "official",
+   "title": "8-K - Current report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929-index.htm",
+   "domain": "Strategy (MSTR) filings",
+   "org": "Strategy (MSTR) filings",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "28e507c0eb59bdbd",
+   "ts": 1796632200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
    ]
   }
  ],
@@ -272,7 +282,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 25
+   "n": 24
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -293,7 +303,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 10
+   "n": 8
   },
   "Bank of England": {
    "ok": true,
@@ -301,7 +311,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "BIS": {
    "ok": true,
@@ -329,7 +339,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 25
+   "n": 29
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
