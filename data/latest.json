@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-06T21:45:45Z",
- "generated_ts": 1796593545,
+ "generated_at": "2026-12-07T03:17:03Z",
+ "generated_ts": 1796613423,
  "prices": {
   "BTC": {
-   "p": 46585.7,
-   "o": 43027.8,
-   "h": 47288.8,
-   "l": 41750.5,
-   "v": 11642.0334993
+   "p": 47019.4,
+   "o": 46385.8,
+   "h": 47500.0,
+   "l": 42500.1,
+   "v": 10972.84382865
   },
   "ETH": {
-   "p": 1441.86,
-   "o": 1327.89,
-   "h": 1463.65,
-   "l": 1310.55,
-   "v": 94522.85584566
+   "p": 1465.49,
+   "o": 1430.7,
+   "h": 1478.07,
+   "l": 1377.83,
+   "v": 82980.51967727
   },
   "SOL": {
-   "p": 61.84,
-   "o": 56.55,
+   "p": 61.48,
+   "o": 61.15,
    "h": 62.96,
-   "l": 55.8,
-   "v": 1183351.20315207
+   "l": 58.29,
+   "v": 1097409.86223042
   }
  },
  "change_7d": {
-  "BTC": -0.22291080645635813,
-  "ETH": -0.127811774889693,
-  "SOL": -0.13452977184195875
+  "BTC": -0.21754501446498445,
+  "ETH": -0.12035994827090715,
+  "SOL": -0.1405879894106172
  },
  "sentiment": {
-  "score": 13.1,
+  "score": 15.4,
   "label": "Extreme fear",
   "components": {
-   "fng": 8.0,
+   "fng": 6.0,
    "momentum": 0.0,
-   "crowding": 42.622474000000004
+   "crowding": 57.895169
   },
   "weights": {
    "fng": 0.35,
@@ -46,29 +46,29 @@
   }
  },
  "fear_greed": {
-  "value": 8,
+  "value": 6,
   "label": "Extreme Fear",
-  "ts": 1796515200
+  "ts": 1796601600
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2351963298.01128,
-   "premium": -0.0001887327
+   "oi_usd": 2361288855.22246,
+   "premium": -0.0004462483
   },
   "ETH": {
-   "funding_h": -2.07668e-05,
-   "oi_usd": 1136867876.67232,
-   "premium": -0.0005681739
+   "funding_h": -1.6625e-06,
+   "oi_usd": 1131772509.6156917,
+   "premium": -0.0006266091
   },
   "SOL": {
-   "funding_h": -1.19456e-05,
-   "oi_usd": 275971430.3391201,
-   "premium": -0.0005817242
+   "funding_h": 1.07931e-05,
+   "oi_usd": 267351624.00544006,
+   "premium": -0.0006337857
   }
  },
- "items_24h": 14,
+ "items_24h": 24,
  "top_items": [
   {
    "id": "2beb7db8cde81cc4",
@@ -86,6 +86,70 @@
    ],
    "author": "Donald Trump",
    "score": 17554
+  },
+  {
+   "id": "3cef83ce2b05bb2b",
+   "ts": 1796600401,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The United States Government stands ready, willing, and able to help New York City, its once vaunted Subway System, and every other aspect of Culture in that Great Metropolis, GET RID OF CRIME! It will disappear, almost overnight. If Mayor Mamdani would call, we will act, IMMEDIA",
+   "url": "https://truthsocial.com/@realDonaldTrump/117742003906964537",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 12439
+  },
+  {
+   "id": "33e5dbb9ed8bfb48",
+   "ts": 1796601927,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "James Carville, one of the dumbest and most unhinged Lunatics in Politics, and a total embarrassment to the Democrat Party and, indeed, the U.S.A., itself, should be called out for his consistently dangerous and abusive language. It is Morons like him that cause people to act irr",
+   "url": "https://truthsocial.com/@realDonaldTrump/117742103945835454",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 9898
+  },
+  {
+   "id": "54f4114219797044",
+   "ts": 1796608249,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742511828851594The columns are starting to rise on the Magnificent Ballroom/Military Complex at our beautiful, and now fully renovated, White House. It is the Number One picture being taken in all of Washington, D.C. H",
+   "url": "https://truthsocial.com/@realDonaldTrump/117742518256650983",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 5751
+  },
+  {
+   "id": "7a05ba13d2569126",
+   "ts": 1796610998,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record. Congratulations to ALL! President DJT",
+   "url": "https://truthsocial.com/@realDonaldTrump/117742698372771293",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro"
+   ],
+   "author": "Donald Trump",
+   "score": 4696
   },
   {
    "id": "b9bb8ae77a007f0c",
@@ -120,124 +184,69 @@
    "score": 1344
   },
   {
-   "id": "2a2dd950c3152e72",
-   "ts": 1796522130,
+   "id": "d97743e76da400fc",
+   "ts": 1796601000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "3cd9d258d5426d74",
+   "ts": 1796601000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Bank of Japan's Transactions with the Government (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "ab7c201775f95b78",
+   "ts": 1796601000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Market Operations by the Bank of Japan (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "4be836117e0b4554",
+   "ts": 1796600510,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "President Trump Delivers Historic Investment in American Technological Dominance",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+   "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+   "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
    "domain": "White House",
    "org": "White House",
    "tags": []
   },
   {
-   "id": "44bd47aa35855fb6",
-   "ts": 1796585400,
+   "id": "4f319ff81246f48d",
+   "ts": 1796605020,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "c1ee9d2678832541",
-   "ts": 1796574683,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "90899eb27b8da9c1",
-   "ts": 1796572863,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "043549a482c6e670",
-   "ts": 1796570300,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": [
-    "crypto",
-    "ETH"
-   ]
-  },
-  {
-   "id": "fdc25b04f9f2c5ca",
-   "ts": 1796566080,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Payward wins conditional OCC approval for US national trust bank",
-   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "domain": "Cointelegraph",
    "org": "Cointelegraph",
-   "tags": []
-  },
-  {
-   "id": "7e210d205e568ff2",
-   "ts": 1796565662,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-   "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": []
-  },
-  {
-   "id": "41e5a048147fbac9",
-   "ts": 1796565600,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "France’s DeFi liability proposal could leave platforms paying",
-   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "c76f82cf29ba145d",
-   "ts": 1796557078,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "domain": "Decrypt",
-   "org": "Decrypt",
    "tags": [
     "crypto"
    ]
@@ -263,7 +272,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 24
+   "n": 25
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -292,7 +301,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 12
+   "n": 14
   },
   "BIS": {
    "ok": true,
@@ -320,7 +329,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 22
+   "n": 25
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
