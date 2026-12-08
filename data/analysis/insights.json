@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T03:23:13Z",
- "generated_ts": 1796613793,
- "items_analysed": 19901,
+ "generated_at": "2026-12-08T04:18:47Z",
+ "generated_ts": 1796703527,
+ "items_analysed": 19971,
  "insights": [
   "BTC: 30 sharp dips in the stored history; buying at the trigger got +1.5% back within 14 days in 90.0% of cases (median 5 h), 83.3% within 24 h. Typical extra drop after the trigger: -0.5%.",
   "BTC dips during fear: recovered 92.0% of the time (n=25).",
@@ -11,12 +11,12 @@
   "SOL: 128 sharp dips in the stored history; buying at the trigger got +1.5% back within 14 days in 93.8% of cases (median 3.0 h), 83.6% within 24 h. Typical extra drop after the trigger: -0.4%.",
   "SOL dips during fear: recovered 94.4% of the time (n=72).",
   "SOL dips during greed: recovered 94.7% of the time (n=38).",
-  "Precursor: combo 'Donald Trump (Truth Social) · inflation/CPI' was followed by a BTC dip within 6h 4.2% of the time vs 1.0% by chance (lift 4.11x, n=71, held in both halves of the data).",
+  "Precursor: combo 'Donald Trump (Truth Social) · inflation/CPI' was followed by a BTC dip within 6h 4.2% of the time vs 1.0% by chance (lift 4.06x, n=72, held in both halves of the data).",
   "Precursor: combo 'Donald Trump (Truth Social) · china' was followed by a BTC dip within 6h 3.8% of the time vs 1.0% by chance (lift 3.65x, n=80, held in both halves of the data).",
-  "After Donald Trump (Truth Social) items (n=4734): BTC median move -0.0% in 4h, big (2%+) moves 4.8% of the time.",
-  "After Cointelegraph items (n=1224): BTC median move -0.05% in 4h, big (2%+) moves 8.3% of the time.",
-  "After CoinDesk items (n=1144): BTC median move -0.1% in 4h, big (2%+) moves 10.3% of the time.",
-  "After Decrypt items (n=934): BTC median move -0.05% in 4h, big (2%+) moves 8.4% of the time.",
-  "Today's market state most resembles 2018-11-23, 2018-03-30, 2022-05-09; 30 days after those days BTC's median move was 5.4% (up in 70.0% of them)."
+  "After Donald Trump (Truth Social) items (n=4740): BTC median move 0.0% in 4h, big (2%+) moves 4.8% of the time.",
+  "After Cointelegraph items (n=1231): BTC median move -0.05% in 4h, big (2%+) moves 8.6% of the time.",
+  "After CoinDesk items (n=1146): BTC median move -0.1% in 4h, big (2%+) moves 10.3% of the time.",
+  "After Decrypt items (n=938): BTC median move -0.05% in 4h, big (2%+) moves 8.3% of the time.",
+  "Today's market state most resembles 2018-11-23, 2022-05-09, 2018-03-30; 30 days after those days BTC's median move was 5.1% (up in 70.0% of them)."
  ]
 }
