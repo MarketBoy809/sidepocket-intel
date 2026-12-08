@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-08T04:13:45Z",
- "generated_ts": 1796703225,
+ "generated_at": "2026-12-08T16:31:15Z",
+ "generated_ts": 1796747475,
  "prices": {
   "BTC": {
-   "p": 47007.1,
+   "p": 46319.2,
    "o": 47400.0,
-   "h": 48736.6,
-   "l": 46034.4,
-   "v": 11113.15292156
+   "h": 48249.7,
+   "l": 46180.0,
+   "v": 8034.63109617
   },
   "ETH": {
-   "p": 1437.8,
+   "p": 1411.09,
    "o": 1442.02,
-   "h": 1516.96,
-   "l": 1422.33,
-   "v": 62106.27594465
+   "h": 1475.29,
+   "l": 1405.44,
+   "v": 48907.92517885
   },
   "SOL": {
-   "p": 59.32,
+   "p": 58.93,
    "o": 59.1,
-   "h": 62.94,
-   "l": 58.63,
-   "v": 772904.66156128
+   "h": 61.02,
+   "l": 58.55,
+   "v": 540469.19236147
   }
  },
  "change_7d": {
-  "BTC": -0.22251241163217161,
-  "ETH": -0.15639523966010985,
-  "SOL": -0.19704767063922
+  "BTC": -0.24001765454368312,
+  "ETH": -0.16886200030632556,
+  "SOL": -0.1996456800218043
  },
  "sentiment": {
-  "score": 15.8,
+  "score": 16.1,
   "label": "Extreme fear",
   "components": {
    "fng": 7.0,
    "momentum": 0.0,
-   "crowding": 57.313724
+   "crowding": 58.904722500000005
   },
   "weights": {
    "fng": 0.35,
@@ -54,21 +54,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2200933030.09902,
-   "premium": -0.0001509001
+   "oi_usd": 2190984630.4192,
+   "premium": -0.0001294247
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1072856153.7761596,
-   "premium": -0.0001389854
+   "oi_usd": 1067005958.5392196,
+   "premium": -0.0003398278
   },
   "SOL": {
-   "funding_h": -4.9624e-06,
-   "oi_usd": 253577949.11046004,
-   "premium": -0.0004532053
+   "funding_h": -6.035e-07,
+   "oi_usd": 248071688.88108,
+   "premium": -0.0004748177
   }
  },
- "items_24h": 71,
+ "items_24h": 77,
  "top_items": [
   {
    "id": "3bf48b392f53436e",
@@ -104,54 +104,127 @@
    "score": 29625
   },
   {
-   "id": "bfab234416571ab5",
-   "ts": 1796617744,
+   "id": "3d842357165c750b",
+   "ts": 1796731498,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "RT @realDonaldTrumpBombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
-   "url": "https://truthsocial.com/@realDonaldTrump/117743140535422555",
+   "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or t",
+   "url": "https://truthsocial.com/@realDonaldTrump/117750595489259961",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 15220
+  },
+  {
+   "id": "dc85d4e41923df80",
+   "ts": 1796730049,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The Senate must get All of my Judges approved, IMMEDIATELY. They are great, will be there for many years, and this is our last chance! President DJT",
+   "url": "https://truthsocial.com/@realDonaldTrump/117750500509776297",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 13883
+  },
+  {
+   "id": "8420fcc81d3f5296",
+   "ts": 1796731473,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
+   "url": "https://truthsocial.com/@realDonaldTrump/117750593870113515",
    "domain": "truthsocial.com",
    "tags": [
     "geo"
    ],
    "author": "Donald Trump",
-   "score": 3
+   "score": 11482
   },
   {
-   "id": "f4682d8baf642a20",
-   "ts": 1796617811,
+   "id": "0a8ccf36be4779b3",
+   "ts": 1796727097,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "RT @realDonaldTrumpI am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have d",
-   "url": "https://truthsocial.com/@realDonaldTrump/117743144889210074",
+   "title": "Obama huddled with top aides over 'Crossfire Hurricane' effort to tie Trump to Russia: https://www.washingtontimes.com/news/2026/dec/7/obama-huddled-top-aides-crossfire-hurricane-effort-tie-trump-russia/",
+   "url": "https://truthsocial.com/@realDonaldTrump/117750307054553210",
    "domain": "truthsocial.com",
    "tags": [
-    "macro",
-    "regulation"
+    "geo"
    ],
    "author": "Donald Trump",
-   "score": 1
+   "score": 9038
   },
   {
-   "id": "31e7785a5037a6ea",
-   "ts": 1796617692,
+   "id": "9fc0e5e14f1d9249",
+   "ts": 1796729422,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "RT @realDonaldTrumpU.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS \"DEAD\" BECAUSE OF THE FED,",
-   "url": "https://truthsocial.com/@realDonaldTrump/117743137110228804",
+   "title": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \"a Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\" A very sad story!",
+   "url": "https://truthsocial.com/@realDonaldTrump/117750459401151560",
    "domain": "truthsocial.com",
    "tags": [
-    "macro",
-    "regulation"
+    "geo"
    ],
    "author": "Donald Trump",
-   "score": 1
+   "score": 8066
+  },
+  {
+   "id": "eb73433af6acc707",
+   "ts": 1796738793,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "crypto",
+    "regulation"
+   ]
+  },
+  {
+   "id": "b75bee7d6af1ec1f",
+   "ts": 1796731805,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "635da17e85752d24",
+   "ts": 1796715000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
   },
   {
    "id": "dbeb473a1c44d917",
@@ -168,89 +241,17 @@
    ]
   },
   {
-   "id": "52e2db7b7c8f2865",
-   "ts": 1796687400,
+   "id": "acc68b34bc573ec8",
+   "ts": 1796688000,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "Principal Figures of Financial Institutions (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
+   "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+   "url": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
+   "domain": "BIS",
+   "org": "BIS",
    "tags": [
     "macro"
-   ]
-  },
-  {
-   "id": "b1704313d2a6c1f5",
-   "ts": 1796680171,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "46890366a75d5c6a",
-   "ts": 1796678895,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "CFTC Staff Extends Temporary No-Action Letter on Capital and Financial Reporting for Certain U.K. Nonbank Swap Dealers",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9335-26",
-   "domain": "CFTC",
-   "org": "CFTC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "dfee031c8b38dc24",
-   "ts": 1796666280,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "geo",
-    "regulation"
-   ]
-  },
-  {
-   "id": "0d9496c758b29f0e",
-   "ts": 1796663340,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "macro",
-    "regulation"
-   ]
-  },
-  {
-   "id": "bb2107b870ecf757",
-   "ts": 1796648416,
-   "source": "institution",
-   "group": "institution",
-   "kind": "official",
-   "title": "8-K - Current report",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929-index.htm",
-   "domain": "Strategy (MSTR) filings",
-   "org": "Strategy (MSTR) filings",
-   "tags": [
-    "institution"
    ]
   }
  ],
@@ -274,7 +275,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 21
+   "n": 20
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -283,11 +284,11 @@
   },
   "SEC": {
    "ok": true,
-   "n": 6
+   "n": 8
   },
   "CFTC": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "Federal Reserve": {
    "ok": true,
@@ -299,15 +300,15 @@
   },
   "Bank of England": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 16
+   "n": 14
   },
   "BIS": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "Strategy (MSTR) filings": {
    "ok": true,
@@ -326,12 +327,13 @@
    "n": 30
   },
   "Decrypt": {
-   "ok": true,
-   "n": 36
+   "ok": false,
+   "n": 0,
+   "err": "The read operation timed out"
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 30
+   "n": 35
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
