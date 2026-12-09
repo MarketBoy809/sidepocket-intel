@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-09T02:28:23Z",
- "generated_ts": 1796783303,
+ "generated_at": "2026-12-09T16:22:42Z",
+ "generated_ts": 1796833362,
  "prices": {
   "BTC": {
-   "p": 47313.3,
+   "p": 50628.7,
    "o": 47293.8,
-   "h": 48143.7,
-   "l": 46180.0,
-   "v": 6620.75081127
+   "h": 50888.0,
+   "l": 46226.3,
+   "v": 7040.79887346
   },
   "ETH": {
-   "p": 1423.7,
+   "p": 1517.8,
    "o": 1428.38,
-   "h": 1465.99,
-   "l": 1405.44,
-   "v": 50010.85249748
+   "h": 1541.45,
+   "l": 1401.45,
+   "v": 56394.85243479
   },
   "SOL": {
-   "p": 59.61,
+   "p": 62.33,
    "o": 59.68,
-   "h": 61.17,
-   "l": 58.55,
-   "v": 590536.55755535
+   "h": 66.0,
+   "l": 58.79,
+   "v": 735306.53721514
   }
  },
  "change_7d": {
-  "BTC": -0.20048359273658609,
-  "ETH": -0.13593602159933946,
-  "SOL": -0.16858450020795782
+  "BTC": -0.15212534491246568,
+  "ETH": -0.08382805793830404,
+  "SOL": -0.12995289553893058
  },
  "sentiment": {
-  "score": 16.7,
+  "score": 13.7,
   "label": "Extreme fear",
   "components": {
    "fng": 5.0,
-   "momentum": 0.0,
-   "news_tone": 26.98333333333333,
-   "crowding": 55.8497455
+   "momentum": 11.968663771883577,
+   "crowding": 36.111385
   },
   "weights": {
    "fng": 0.35,
@@ -51,25 +50,25 @@
   "label": "Extreme Fear",
   "ts": 1796774400
  },
- "news_tone_24h": -1.381,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2190167968.7151,
-   "premium": -2.11193e-05
+   "funding_h": -7.9194e-06,
+   "oi_usd": 2284813485.1713653,
+   "premium": -0.0006495571
   },
   "ETH": {
-   "funding_h": 7.2274e-06,
-   "oi_usd": 1071058075.9845798,
-   "premium": -0.0002175378
+   "funding_h": -1.41556e-05,
+   "oi_usd": 1128315908.8325,
+   "premium": -0.0006585446
   },
   "SOL": {
-   "funding_h": -3.7007e-06,
-   "oi_usd": 248630853.41499993,
-   "premium": -0.0003422532
+   "funding_h": -1.5976e-05,
+   "oi_usd": 259894907.7116199,
+   "premium": -0.0007858861
   }
  },
- "items_24h": 69,
+ "items_24h": 79,
  "top_items": [
   {
    "id": "37fb835632c1abf9",
@@ -88,70 +87,6 @@
    "score": 20490
   },
   {
-   "id": "3d842357165c750b",
-   "ts": 1796731498,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or t",
-   "url": "https://truthsocial.com/@realDonaldTrump/117750595489259961",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 15220
-  },
-  {
-   "id": "dc85d4e41923df80",
-   "ts": 1796730049,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The Senate must get All of my Judges approved, IMMEDIATELY. They are great, will be there for many years, and this is our last chance! President DJT",
-   "url": "https://truthsocial.com/@realDonaldTrump/117750500509776297",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 13883
-  },
-  {
-   "id": "8420fcc81d3f5296",
-   "ts": 1796731473,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
-   "url": "https://truthsocial.com/@realDonaldTrump/117750593870113515",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 11482
-  },
-  {
-   "id": "0a8ccf36be4779b3",
-   "ts": 1796727097,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Obama huddled with top aides over 'Crossfire Hurricane' effort to tie Trump to Russia: https://www.washingtontimes.com/news/2026/dec/7/obama-huddled-top-aides-crossfire-hurricane-effort-tie-trump-russia/",
-   "url": "https://truthsocial.com/@realDonaldTrump/117750307054553210",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 9038
-  },
-  {
    "id": "46c0037e5cba2552",
    "ts": 1796775975,
    "source": "truth",
@@ -168,20 +103,20 @@
    "score": 8568
   },
   {
-   "id": "9fc0e5e14f1d9249",
-   "ts": 1796729422,
+   "id": "4ec67f7a6124c884",
+   "ts": 1796824030,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \"a Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\" A very sad story!",
-   "url": "https://truthsocial.com/@realDonaldTrump/117750459401151560",
+   "title": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District!A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has",
+   "url": "https://truthsocial.com/@realDonaldTrump/117756659671648986",
    "domain": "truthsocial.com",
    "tags": [
-    "geo"
+    "regulation"
    ],
    "author": "Donald Trump",
-   "score": 8066
+   "score": 6151
   },
   {
    "id": "345e142cf75036bf",
@@ -200,6 +135,51 @@
    "score": 5183
   },
   {
+   "id": "af5cd3ba5c746073",
+   "ts": 1796823946,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District!A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your",
+   "url": "https://truthsocial.com/@realDonaldTrump/117756654138058377",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo",
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 4983
+  },
+  {
+   "id": "2f240f72408918c3",
+   "ts": 1796828400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "First meeting of the Systemic Resilience Council",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "3ab4a3784dd00170",
+   "ts": 1796788800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Trends in the Money Market in Japan",
+   "url": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
    "id": "99e8dd2f4fe65e2a",
    "ts": 1796773800,
    "source": "central_bank",
@@ -214,47 +194,52 @@
    ]
   },
   {
-   "id": "eb73433af6acc707",
-   "ts": 1796738793,
-   "source": "regulator",
-   "group": "regulator",
+   "id": "27a18e1fe11ef462",
+   "ts": 1796769612,
+   "source": "government",
+   "group": "government",
    "kind": "official",
-   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "crypto",
-    "regulation"
-   ]
+   "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
+   "url": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
   },
   {
-   "id": "b75bee7d6af1ec1f",
-   "ts": 1796731805,
-   "source": "regulator",
-   "group": "regulator",
+   "id": "9e95cb37d4568ba9",
+   "ts": 1796765519,
+   "source": "government",
+   "group": "government",
    "kind": "official",
-   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "regulation"
-   ]
+   "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
   },
   {
-   "id": "635da17e85752d24",
-   "ts": 1796715000,
-   "source": "central_bank",
-   "group": "central_bank",
+   "id": "64d19c4ed1d77f7d",
+   "ts": 1796758068,
+   "source": "government",
+   "group": "government",
    "kind": "official",
-   "title": "Philip R. Lane: Interview with Le Monde",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
+   "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "b72af07e06c4c050",
+   "ts": 1796751473,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
+   "url": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -265,7 +250,7 @@
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 12
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -277,7 +262,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 19
+   "n": 22
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -298,15 +283,15 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 8
+   "n": 4
   },
   "Bank of England": {
    "ok": true,
-   "n": 2
+   "n": 3
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "BIS": {
    "ok": true,
