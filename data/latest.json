@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-08T16:31:15Z",
- "generated_ts": 1796747475,
+ "generated_at": "2026-12-09T02:28:23Z",
+ "generated_ts": 1796783303,
  "prices": {
   "BTC": {
-   "p": 46319.2,
-   "o": 47400.0,
-   "h": 48249.7,
+   "p": 47313.3,
+   "o": 47293.8,
+   "h": 48143.7,
    "l": 46180.0,
-   "v": 8034.63109617
+   "v": 6620.75081127
   },
   "ETH": {
-   "p": 1411.09,
-   "o": 1442.02,
-   "h": 1475.29,
+   "p": 1423.7,
+   "o": 1428.38,
+   "h": 1465.99,
    "l": 1405.44,
-   "v": 48907.92517885
+   "v": 50010.85249748
   },
   "SOL": {
-   "p": 58.93,
-   "o": 59.1,
-   "h": 61.02,
+   "p": 59.61,
+   "o": 59.68,
+   "h": 61.17,
    "l": 58.55,
-   "v": 540469.19236147
+   "v": 590536.55755535
   }
  },
  "change_7d": {
-  "BTC": -0.24001765454368312,
-  "ETH": -0.16886200030632556,
-  "SOL": -0.1996456800218043
+  "BTC": -0.20048359273658609,
+  "ETH": -0.13593602159933946,
+  "SOL": -0.16858450020795782
  },
  "sentiment": {
-  "score": 16.1,
+  "score": 16.7,
   "label": "Extreme fear",
   "components": {
-   "fng": 7.0,
+   "fng": 5.0,
    "momentum": 0.0,
-   "crowding": 58.904722500000005
+   "news_tone": 26.98333333333333,
+   "crowding": 55.8497455
   },
   "weights": {
    "fng": 0.35,
@@ -46,62 +47,45 @@
   }
  },
  "fear_greed": {
-  "value": 7,
+  "value": 5,
   "label": "Extreme Fear",
-  "ts": 1796688000
+  "ts": 1796774400
  },
- "news_tone_24h": null,
+ "news_tone_24h": -1.381,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2190984630.4192,
-   "premium": -0.0001294247
+   "oi_usd": 2190167968.7151,
+   "premium": -2.11193e-05
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1067005958.5392196,
-   "premium": -0.0003398278
+   "funding_h": 7.2274e-06,
+   "oi_usd": 1071058075.9845798,
+   "premium": -0.0002175378
   },
   "SOL": {
-   "funding_h": -6.035e-07,
-   "oi_usd": 248071688.88108,
-   "premium": -0.0004748177
+   "funding_h": -3.7007e-06,
+   "oi_usd": 248630853.41499993,
+   "premium": -0.0003422532
   }
  },
- "items_24h": 77,
+ "items_24h": 69,
  "top_items": [
   {
-   "id": "3bf48b392f53436e",
-   "ts": 1796667783,
+   "id": "37fb835632c1abf9",
+   "ts": 1796760453,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World. In addition, we will not be in a position to give any further Foreign Aid, including to Ukraine. Likewise, no money will b",
-   "url": "https://truthsocial.com/@realDonaldTrump/117746419851110130",
+   "title": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and at the request of many, I am hereby declaring his violent and vicious attack to be an Act of Terrorism, and that the number of people killed will be, from this point forth, 14, wh",
+   "url": "https://truthsocial.com/@realDonaldTrump/117752493091325753",
    "domain": "truthsocial.com",
    "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 42801
-  },
-  {
-   "id": "fd1e0fe8606ab0e5",
-   "ts": 1796668939,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most sophisticated weapons anywhere in the World to Ukraine, but is unwilling to give the money and support necessary for the United States of America, and our Great Troops, for the de",
-   "url": "https://truthsocial.com/@realDonaldTrump/117746495643766092",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo",
     "regulation"
    ],
    "author": "Donald Trump",
-   "score": 29625
+   "score": 20490
   },
   {
    "id": "3d842357165c750b",
@@ -168,6 +152,22 @@
    "score": 9038
   },
   {
+   "id": "46c0037e5cba2552",
+   "ts": 1796775975,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "To Members of the Federal Reserve Board:These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It's ridiculous, and very unfair! With the swipe of my pe",
+   "url": "https://truthsocial.com/@realDonaldTrump/117753510317091760",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro"
+   ],
+   "author": "Donald Trump",
+   "score": 8568
+  },
+  {
    "id": "9fc0e5e14f1d9249",
    "ts": 1796729422,
    "source": "truth",
@@ -182,6 +182,36 @@
    ],
    "author": "Donald Trump",
    "score": 8066
+  },
+  {
+   "id": "345e142cf75036bf",
+   "ts": 1796777229,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Matt Brasseaux, my White House Political Director, is one of the brightest political minds in the Country, and has done a tremendous job serving in my Administration. Matt was great for me in the 2024 Presidential Race when we won in record numbers, obtaining seven out of seven S",
+   "url": "https://truthsocial.com/@realDonaldTrump/117753592484305980",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 5183
+  },
+  {
+   "id": "99e8dd2f4fe65e2a",
+   "ts": 1796773800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Money Stock (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
   },
   {
    "id": "eb73433af6acc707",
@@ -225,34 +255,6 @@
    "tags": [
     "macro"
    ]
-  },
-  {
-   "id": "dbeb473a1c44d917",
-   "ts": 1796691600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Warning against Scams Using the Bank of Japan's Name",
-   "url": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "acc68b34bc573ec8",
-   "ts": 1796688000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
-   "url": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
-   "domain": "BIS",
-   "org": "BIS",
-   "tags": [
-    "macro"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -275,7 +277,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 20
+   "n": 19
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -284,7 +286,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 8
+   "n": 7
   },
   "CFTC": {
    "ok": true,
@@ -292,7 +294,7 @@
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "European Central Bank": {
    "ok": true,
@@ -304,7 +306,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 14
+   "n": 12
   },
   "BIS": {
    "ok": true,
@@ -327,13 +329,12 @@
    "n": 30
   },
   "Decrypt": {
-   "ok": false,
-   "n": 0,
-   "err": "The read operation timed out"
+   "ok": true,
+   "n": 37
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 35
+   "n": 37
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
