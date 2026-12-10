@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-09T16:22:42Z",
- "generated_ts": 1796833362,
+ "generated_at": "2026-12-10T06:44:33Z",
+ "generated_ts": 1796885073,
  "prices": {
   "BTC": {
-   "p": 50628.7,
-   "o": 47293.8,
-   "h": 50888.0,
-   "l": 46226.3,
-   "v": 7040.79887346
+   "p": 48738.4,
+   "o": 50428.1,
+   "h": 51077.8,
+   "l": 47413.0,
+   "v": 9069.21045617
   },
   "ETH": {
-   "p": 1517.8,
-   "o": 1428.38,
+   "p": 1484.25,
+   "o": 1509.9,
    "h": 1541.45,
-   "l": 1401.45,
-   "v": 56394.85243479
+   "l": 1412.12,
+   "v": 62335.04577338
   },
   "SOL": {
-   "p": 62.33,
-   "o": 59.68,
+   "p": 60.77,
+   "o": 62.36,
    "h": 66.0,
-   "l": 58.79,
-   "v": 735306.53721514
+   "l": 59.3,
+   "v": 717144.26994527
   }
  },
  "change_7d": {
-  "BTC": -0.15212534491246568,
-  "ETH": -0.08382805793830404,
-  "SOL": -0.12995289553893058
+  "BTC": -0.14268279076063822,
+  "ETH": -0.06571023733616727,
+  "SOL": -0.10348390906406847
  },
  "sentiment": {
-  "score": 13.7,
+  "score": 19.4,
   "label": "Extreme fear",
   "components": {
    "fng": 5.0,
-   "momentum": 11.968663771883577,
-   "crowding": 36.111385
+   "momentum": 14.329302309840443,
+   "crowding": 59.665565
   },
   "weights": {
    "fng": 0.35,
@@ -48,59 +48,59 @@
  "fear_greed": {
   "value": 5,
   "label": "Extreme Fear",
-  "ts": 1796774400
+  "ts": 1796860800
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": -7.9194e-06,
-   "oi_usd": 2284813485.1713653,
-   "premium": -0.0006495571
+   "funding_h": 1.25e-05,
+   "oi_usd": 2188204993.483,
+   "premium": -0.0004103153
   },
   "ETH": {
-   "funding_h": -1.41556e-05,
-   "oi_usd": 1128315908.8325,
-   "premium": -0.0006585446
+   "funding_h": 1.481e-06,
+   "oi_usd": 1100761692.9883199,
+   "premium": -0.0006194369
   },
   "SOL": {
-   "funding_h": -1.5976e-05,
-   "oi_usd": 259894907.7116199,
-   "premium": -0.0007858861
+   "funding_h": 1.25e-05,
+   "oi_usd": 258344732.76570013,
+   "premium": -0.0005852857
   }
  },
- "items_24h": 79,
+ "items_24h": 90,
  "top_items": [
   {
-   "id": "37fb835632c1abf9",
-   "ts": 1796760453,
+   "id": "4e145bc8ee1e1a7e",
+   "ts": 1796851288,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and at the request of many, I am hereby declaring his violent and vicious attack to be an Act of Terrorism, and that the number of people killed will be, from this point forth, 14, wh",
-   "url": "https://truthsocial.com/@realDonaldTrump/117752493091325753",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 20490
-  },
-  {
-   "id": "46c0037e5cba2552",
-   "ts": 1796775975,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "To Members of the Federal Reserve Board:These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It's ridiculous, and very unfair! With the swipe of my pe",
-   "url": "https://truthsocial.com/@realDonaldTrump/117753510317091760",
+   "title": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs wou",
+   "url": "https://truthsocial.com/@realDonaldTrump/117758446023682177",
    "domain": "truthsocial.com",
    "tags": [
     "macro"
    ],
    "author": "Donald Trump",
-   "score": 8568
+   "score": 30921
+  },
+  {
+   "id": "b333eeb9e3a11468",
+   "ts": 1796860690,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "We're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't! President DJT",
+   "url": "https://truthsocial.com/@realDonaldTrump/117759062229698118",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 16136
   },
   {
    "id": "4ec67f7a6124c884",
@@ -117,22 +117,6 @@
    ],
    "author": "Donald Trump",
    "score": 6151
-  },
-  {
-   "id": "345e142cf75036bf",
-   "ts": 1796777229,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Matt Brasseaux, my White House Political Director, is one of the brightest political minds in the Country, and has done a tremendous job serving in my Administration. Matt was great for me in the 2024 Presidential Race when we won in record numbers, obtaining seven out of seven S",
-   "url": "https://truthsocial.com/@realDonaldTrump/117753592484305980",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 5183
   },
   {
    "id": "af5cd3ba5c746073",
@@ -152,27 +136,13 @@
    "score": 4983
   },
   {
-   "id": "2f240f72408918c3",
-   "ts": 1796828400,
+   "id": "1347c515bdfafd6f",
+   "ts": 1796868000,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "First meeting of the Systemic Resilience Council",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "3ab4a3784dd00170",
-   "ts": 1796788800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Trends in the Money Market in Japan",
-   "url": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+   "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
+   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
    "domain": "Bank of Japan",
    "org": "Bank of Japan",
    "tags": [
@@ -180,13 +150,28 @@
    ]
   },
   {
-   "id": "99e8dd2f4fe65e2a",
-   "ts": 1796773800,
+   "id": "3e9d1d46b72807b6",
+   "ts": 1796868000,
    "source": "central_bank",
    "group": "central_bank",
    "kind": "official",
-   "title": "Money Stock (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+   "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
+   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "crypto",
+    "macro"
+   ]
+  },
+  {
+   "id": "0278e80031cf0300",
+   "ts": 1796860200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Corporate Goods Price Index (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
    "domain": "Bank of Japan",
    "org": "Bank of Japan",
    "tags": [
@@ -194,52 +179,70 @@
    ]
   },
   {
-   "id": "27a18e1fe11ef462",
-   "ts": 1796769612,
+   "id": "4370efe5fa563e88",
+   "ts": 1796850473,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
-   "url": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
+   "title": "Providing An Order Of Succession Within The Department of Justice",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
    "domain": "White House",
    "org": "White House",
    "tags": []
   },
   {
-   "id": "9e95cb37d4568ba9",
-   "ts": 1796765519,
+   "id": "f2b04be3e628ea15",
+   "ts": 1796849113,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+   "title": "President Trump Ends Biden’s Race-Based Contracting Racket",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/",
    "domain": "White House",
    "org": "White House",
    "tags": []
   },
   {
-   "id": "64d19c4ed1d77f7d",
-   "ts": 1796758068,
+   "id": "65401be7008f6d97",
+   "ts": 1796847356,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+   "title": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
    "domain": "White House",
    "org": "White House",
-   "tags": []
+   "tags": [
+    "regulation"
+   ]
   },
   {
-   "id": "b72af07e06c4c050",
-   "ts": 1796751473,
-   "source": "government",
-   "group": "government",
+   "id": "7d236629684d16d9",
+   "ts": 1796842800,
+   "source": "central_bank",
+   "group": "central_bank",
    "kind": "official",
-   "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-   "url": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "domain": "Federal Reserve",
+   "org": "Federal Reserve",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "df5e436ca74d4a86",
+   "ts": 1796842800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "domain": "Federal Reserve",
+   "org": "Federal Reserve",
+   "tags": [
+    "macro"
+   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -250,7 +253,7 @@
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 12
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -262,7 +265,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 22
+   "n": 20
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -271,7 +274,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "CFTC": {
    "ok": true,
@@ -279,7 +282,7 @@
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 1
+   "n": 3
   },
   "European Central Bank": {
    "ok": true,
@@ -291,11 +294,11 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 11
+   "n": 13
   },
   "BIS": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "Strategy (MSTR) filings": {
    "ok": true,
@@ -319,7 +322,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 37
+   "n": 38
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
