@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-10T23:57:24Z",
- "generated_ts": 1796947044,
+ "generated_at": "2026-12-11T14:52:12Z",
+ "generated_ts": 1797000732,
  "prices": {
   "BTC": {
-   "p": 46911.6,
-   "o": 50428.1,
-   "h": 50466.2,
-   "l": 46646.4,
-   "v": 5859.1245765
+   "p": 45880.4,
+   "o": 46877.0,
+   "h": 48282.5,
+   "l": 45805.2,
+   "v": 5792.47310323
   },
   "ETH": {
-   "p": 1449.0,
-   "o": 1509.9,
-   "h": 1511.0,
-   "l": 1435.7,
-   "v": 46066.83228262
+   "p": 1421.03,
+   "o": 1448.24,
+   "h": 1478.37,
+   "l": 1418.0,
+   "v": 41555.78003991
   },
   "SOL": {
-   "p": 57.97,
-   "o": 62.36,
-   "h": 62.41,
-   "l": 57.62,
-   "v": 469972.92180956
+   "p": 56.24,
+   "o": 57.95,
+   "h": 60.32,
+   "l": 56.14,
+   "v": 438049.89142954
   }
  },
  "change_7d": {
-  "BTC": -0.12488143099894812,
-  "ETH": -0.11151793928242866,
-  "SOL": -0.1663082437275986
+  "BTC": -0.10115947535554978,
+  "ETH": -0.08485678594301871,
+  "SOL": -0.13409263477600594
  },
  "sentiment": {
-  "score": 15.4,
+  "score": 18.3,
   "label": "Extreme fear",
   "components": {
    "fng": 5.0,
-   "momentum": 18.77964225026297,
+   "momentum": 24.710131161112553,
    "news_tone": 0.0,
-   "crowding": 50.765697
+   "crowding": 59.232456
   },
   "weights": {
    "fng": 0.35,
@@ -49,27 +49,27 @@
  "fear_greed": {
   "value": 5,
   "label": "Extreme Fear",
-  "ts": 1796860800
+  "ts": 1796947200
  },
  "news_tone_24h": -3.092,
  "derivatives": {
   "BTC": {
-   "funding_h": 8.6089e-06,
-   "oi_usd": 2001229064.4778001,
-   "premium": -0.0005579906
+   "funding_h": 6.7536e-06,
+   "oi_usd": 1885162762.42144,
+   "premium": 0.0002852918
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1066748445.2257593,
-   "premium": -0.0001999448
+   "funding_h": 6.0408e-06,
+   "oi_usd": 1056698437.5562397,
+   "premium": 0.0
   },
   "SOL": {
-   "funding_h": -1.90111e-05,
-   "oi_usd": 248381068.4608,
-   "premium": -0.0007753942
+   "funding_h": 1.25e-05,
+   "oi_usd": 250050297.71760014,
+   "premium": 0.0
   }
  },
- "items_24h": 68,
+ "items_24h": 64,
  "top_items": [
   {
    "id": "178fc493067c0ae4",
@@ -88,36 +88,32 @@
    "score": 24272
   },
   {
-   "id": "b333eeb9e3a11468",
-   "ts": 1796860690,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "We're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't! President DJT",
-   "url": "https://truthsocial.com/@realDonaldTrump/117759062229698118",
-   "domain": "truthsocial.com",
+   "id": "f72773eb47360117",
+   "ts": 1796983200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+   "domain": "Bank of England",
+   "org": "Bank of England",
    "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 16136
+    "macro"
+   ]
   },
   {
-   "id": "3af13393830b74c4",
-   "ts": 1796901139,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "RT @realDonaldTrumpWe're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't! President DJT",
-   "url": "https://truthsocial.com/@realDonaldTrump/117761713045815695",
-   "domain": "truthsocial.com",
+   "id": "1df9c5198ea59571",
+   "ts": 1796965200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Semiannual Report on Currency and Monetary Control (Summary)",
+   "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
    "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 4
+    "macro"
+   ]
   },
   {
    "id": "dd82c0defba22579",
@@ -223,17 +219,18 @@
    ]
   },
   {
-   "id": "d544f368a70e476d",
-   "ts": 1796887800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Basic Figures on Fails (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
+   "id": "05695a18802e5da8",
+   "ts": 1797000341,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Reports of bitcoin's death have always been greatly exaggerated",
+   "url": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
-    "macro"
+    "crypto",
+    "BTC"
    ]
   }
  ],
@@ -257,7 +254,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 22
+   "n": 21
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -266,7 +263,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 7
+   "n": 5
   },
   "CFTC": {
    "ok": true,
@@ -278,7 +275,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 5
+   "n": 3
   },
   "Bank of England": {
    "ok": true,
@@ -314,7 +311,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 36
+   "n": 33
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
