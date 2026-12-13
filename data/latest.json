@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-12T23:57:31Z",
- "generated_ts": 1797119851,
+ "generated_at": "2026-12-13T13:09:39Z",
+ "generated_ts": 1797167379,
  "prices": {
   "BTC": {
-   "p": 47595.6,
-   "o": 46932.7,
-   "h": 48259.4,
-   "l": 46915.1,
-   "v": 3762.09236937
+   "p": 47713.9,
+   "o": 47602.7,
+   "h": 48700.0,
+   "l": 47383.4,
+   "v": 2963.29745194
   },
   "ETH": {
-   "p": 1457.28,
-   "o": 1448.8,
-   "h": 1478.71,
-   "l": 1448.31,
-   "v": 16009.09816468
+   "p": 1473.04,
+   "o": 1457.51,
+   "h": 1496.21,
+   "l": 1451.19,
+   "v": 18812.95329057
   },
   "SOL": {
-   "p": 57.07,
-   "o": 57.29,
-   "h": 58.32,
+   "p": 57.45,
+   "o": 57.09,
+   "h": 58.65,
    "l": 56.82,
-   "v": 239610.96199642
+   "v": 214084.77279965
   }
  },
  "change_7d": {
-  "BTC": 0.12124053282556921,
-  "ETH": 0.11296484392765639,
-  "SOL": 0.0265455193301264
+  "BTC": 0.027939982373595674,
+  "ETH": 0.026693916270245373,
+  "SOL": -0.06382285900358192
  },
  "sentiment": {
-  "score": 36.7,
+  "score": 32.2,
   "label": "Fear",
   "components": {
    "fng": 7.0,
-   "momentum": 80.3101332063923,
-   "crowding": 47.7330945
+   "momentum": 56.98499559339892,
+   "crowding": 57.8626475
   },
   "weights": {
    "fng": 0.35,
@@ -48,24 +48,24 @@
  "fear_greed": {
   "value": 7,
   "label": "Extreme Fear",
-  "ts": 1797033600
+  "ts": 1797120000
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.7126e-06,
-   "oi_usd": 2165879067.4518,
-   "premium": -0.0004516095
+   "funding_h": 2.095e-06,
+   "oi_usd": 2084210083.9334881,
+   "premium": -0.0003812492
   },
   "ETH": {
-   "funding_h": -1.14051e-05,
-   "oi_usd": 1098840479.691779,
-   "premium": -0.000665263
+   "funding_h": 1.25e-05,
+   "oi_usd": 1119934207.236398,
+   "premium": -0.0004070556
   },
   "SOL": {
-   "funding_h": 3.4818e-06,
-   "oi_usd": 259519765.05927992,
-   "premium": -0.0004027668
+   "funding_h": 6.9465e-06,
+   "oi_usd": 260477050.16240007,
+   "premium": -0.0003880623
   }
  },
  "items_24h": 12,
@@ -95,6 +95,45 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
+  },
+  {
+   "id": "2f35fc68530db831",
+   "ts": 1797164100,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+   "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
+  },
+  {
+   "id": "a4e63042fb0342da",
+   "ts": 1797156660,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+   "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
+  },
+  {
+   "id": "1e415b9d56cb3153",
+   "ts": 1797145620,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
+    "SOL"
+   ]
   },
   {
    "id": "8910a850e378a000",
@@ -196,49 +235,6 @@
     "crypto",
     "BTC"
    ]
-  },
-  {
-   "id": "b76c242b78255dcd",
-   "ts": 1797076920,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-   "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "bb6d643c706ad570",
-   "ts": 1797066780,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "7174a405e1796c62",
-   "ts": 1797057840,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-   "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -261,7 +257,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 23
+   "n": 22
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -318,7 +314,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 27
+   "n": 26
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
@@ -328,7 +324,7 @@
   "Reddit r/Bitcoin": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 404: Not Found"
+   "err": "HTTP Error 429: Too Many Requests"
   }
  }
 }
