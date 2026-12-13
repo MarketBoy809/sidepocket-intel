@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-12T07:35:46Z",
- "generated_ts": 1797060946,
+ "generated_at": "2026-12-12T23:57:31Z",
+ "generated_ts": 1797119851,
  "prices": {
   "BTC": {
-   "p": 47508.3,
+   "p": 47595.6,
    "o": 46932.7,
-   "h": 47753.4,
-   "l": 45623.8,
-   "v": 5382.52650583
+   "h": 48259.4,
+   "l": 46915.1,
+   "v": 3762.09236937
   },
   "ETH": {
-   "p": 1460.54,
+   "p": 1457.28,
    "o": 1448.8,
-   "h": 1466.02,
-   "l": 1411.0,
-   "v": 31716.61778747
+   "h": 1478.71,
+   "l": 1448.31,
+   "v": 16009.09816468
   },
   "SOL": {
-   "p": 57.88,
+   "p": 57.07,
    "o": 57.29,
-   "h": 58.11,
-   "l": 55.92,
-   "v": 455757.36915676
+   "h": 58.32,
+   "l": 56.82,
+   "v": 239610.96199642
   }
  },
  "change_7d": {
-  "BTC": 0.05973680668643661,
-  "ETH": 0.04061358343837458,
-  "SOL": 0.007658833768494303
+  "BTC": 0.12124053282556921,
+  "ETH": 0.11296484392765639,
+  "SOL": 0.0265455193301264
  },
  "sentiment": {
-  "score": 35.7,
+  "score": 36.7,
   "label": "Fear",
   "components": {
    "fng": 7.0,
-   "momentum": 64.93420167160916,
-   "crowding": 63.6875
+   "momentum": 80.3101332063923,
+   "crowding": 47.7330945
   },
   "weights": {
    "fng": 0.35,
@@ -53,165 +53,177 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2161783537.88278,
-   "premium": -0.0003807392
+   "funding_h": 1.7126e-06,
+   "oi_usd": 2165879067.4518,
+   "premium": -0.0004516095
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1116293229.621456,
-   "premium": -0.0003491214
+   "funding_h": -1.14051e-05,
+   "oi_usd": 1098840479.691779,
+   "premium": -0.000665263
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 266298324.27743995,
-   "premium": -0.0004524652
+   "funding_h": 3.4818e-06,
+   "oi_usd": 259519765.05927992,
+   "premium": -0.0004027668
   }
  },
- "items_24h": 39,
+ "items_24h": 12,
  "top_items": [
   {
-   "id": "f2a8b4b4d6e54127",
-   "ts": 1797025050,
+   "id": "230a95fb68008332",
+   "ts": 1797097898,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+   "title": "Congressional Bill H.R. 1520 Signed into Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
    "domain": "White House",
    "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "ad7e3d02eb38bd5b",
-   "ts": 1797024970,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "National Security Presidential Memorandum/NSPM-19",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "997606b2dc52314b",
-   "ts": 1797024449,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "37b7ad876e7b96fb",
-   "ts": 1797023552,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others",
-   "url": "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "9b51f0be74523461",
-   "ts": 1797018146,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump Scores Major Wins for the American People in a Week of Bold Action",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "642ff535958a34c4",
-   "ts": 1797015600,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
-   "domain": "SEC",
-   "org": "SEC",
    "tags": [
     "regulation"
    ]
   },
   {
-   "id": "9c4c224a3a14c3c3",
-   "ts": 1797010747,
-   "source": "regulator",
-   "group": "regulator",
+   "id": "8209eedcd96c488a",
+   "ts": 1797095340,
+   "source": "government",
+   "group": "government",
    "kind": "official",
-   "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
-   "domain": "SEC",
-   "org": "SEC",
+   "title": "Presidential Message on the Feast of Our Lady of Guadalupe",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "8910a850e378a000",
+   "ts": 1797101727,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+   "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
-    "regulation"
+    "crypto",
+    "BTC"
    ]
   },
   {
-   "id": "945176581ec88896",
-   "ts": 1797005880,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
-   "domain": "SEC",
-   "org": "SEC",
+   "id": "5aabf08c215ed321",
+   "ts": 1797097428,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+   "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
-    "regulation"
+    "crypto",
+    "BTC"
    ]
   },
   {
-   "id": "d0d0930caf4f908a",
-   "ts": 1797004800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-   "domain": "Federal Reserve",
-   "org": "Federal Reserve",
+   "id": "9f73aec9b3cd2462",
+   "ts": 1797095799,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+   "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "ced58d2e782d132e",
+   "ts": 1797094548,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+   "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "60ee3adc4e962c63",
+   "ts": 1797087663,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "939e16617b7573ed",
+   "ts": 1797087600,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "A 'Darwinian market' is coming, and Fed is the reason",
+   "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
     "macro"
    ]
   },
   {
-   "id": "7541aff91f9ba412",
-   "ts": 1797002446,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
-   "domain": "SEC",
-   "org": "SEC",
+   "id": "a82e2b4801f40dfd",
+   "ts": 1797082680,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+   "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
-    "regulation"
+    "crypto",
+    "BTC"
    ]
   },
   {
-   "id": "f72773eb47360117",
-   "ts": 1796983200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-   "domain": "Bank of England",
-   "org": "Bank of England",
+   "id": "b76c242b78255dcd",
+   "ts": 1797076920,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+   "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
    "tags": [
-    "macro"
+    "crypto"
+   ]
+  },
+  {
+   "id": "bb6d643c706ad570",
+   "ts": 1797066780,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
+    "BTC"
    ]
   },
   {
@@ -249,7 +261,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 21
+   "n": 23
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -306,7 +318,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 28
+   "n": 27
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
@@ -316,7 +328,7 @@
   "Reddit r/Bitcoin": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 429: Too Many Requests"
+   "err": "HTTP Error 404: Not Found"
   }
  }
 }
