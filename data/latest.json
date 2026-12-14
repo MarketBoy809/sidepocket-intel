@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-14T04:57:37Z",
- "generated_ts": 1797224257,
+ "generated_at": "2026-12-14T22:16:46Z",
+ "generated_ts": 1797286606,
  "prices": {
   "BTC": {
-   "p": 47272.7,
+   "p": 46269.7,
    "o": 47570.5,
-   "h": 48700.0,
-   "l": 47108.6,
-   "v": 2797.32490278
+   "h": 47990.8,
+   "l": 46093.2,
+   "v": 4385.92453201
   },
   "ETH": {
-   "p": 1472.42,
+   "p": 1420.37,
    "o": 1469.14,
-   "h": 1496.21,
-   "l": 1456.25,
-   "v": 19894.29594305
+   "h": 1489.37,
+   "l": 1413.49,
+   "v": 25834.200917
   },
   "SOL": {
-   "p": 57.93,
+   "p": 56.3,
    "o": 57.43,
-   "h": 58.65,
-   "l": 56.82,
-   "v": 253552.84507236
+   "h": 58.25,
+   "l": 55.85,
+   "v": 309812.72062775
   }
  },
  "change_7d": {
-  "BTC": 0.003296077565939484,
-  "ETH": 0.0021057796495818548,
-  "SOL": -0.06076898012381889
+  "BTC": -0.027683965570156403,
+  "ETH": -0.018701058784603583,
+  "SOL": -0.04588394062078271
  },
  "sentiment": {
-  "score": 30.5,
+  "score": 26.2,
   "label": "Fear",
   "components": {
    "fng": 6.0,
-   "momentum": 50.82401939148487,
-   "crowding": 60.5110875
+   "momentum": 43.0790086074609,
+   "crowding": 50.845121
   },
   "weights": {
    "fng": 0.35,
@@ -53,193 +53,179 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 8.9657e-06,
-   "oi_usd": 2014519926.61696,
-   "premium": -0.000496729
+   "funding_h": -1.1387e-06,
+   "oi_usd": 2137657950.17376,
+   "premium": -0.0005743825
   },
   "ETH": {
-   "funding_h": 7.3318e-06,
-   "oi_usd": 1119317848.6303194,
-   "premium": -0.0004071385
+   "funding_h": 1.14081e-05,
+   "oi_usd": 1089176904.6942003,
+   "premium": -0.0004923683
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 274274284.28160006,
-   "premium": -0.0003451251
+   "funding_h": -7.954e-06,
+   "oi_usd": 256773676.11552003,
+   "premium": -0.0004791907
   }
  },
- "items_24h": 15,
+ "items_24h": 57,
  "top_items": [
   {
-   "id": "1994d5efc09fd3c2",
-   "ts": 1797210000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Bank of Japan Accounts (December 10)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "d849d924dd9d584c",
-   "ts": 1797205800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Tankan (Dec.): Summary and Outline",
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "61abb1e21b4871ca",
-   "ts": 1797198203,
+   "id": "025c922873f7f544",
+   "ts": 1797282144,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "Presidential Message on the 390th Birthday of the National Guard",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
+   "title": "Winning on Every Front: President Trump Secures the Border, Drains the Swamp, and Delivers Relief at the Pump",
+   "url": "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump/",
    "domain": "White House",
    "org": "White House",
    "tags": []
   },
   {
-   "id": "d72b5cbbbe2cff83",
-   "ts": 1797215113,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "id": "91f32157f8aae372",
+   "ts": 1797281865,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Memorandum of Understanding Between The Government of the United States of America and the Government of the Argentine Republic Regarding the Technology Prosperity Deal",
+   "url": "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "06665db9b1b9fdcb",
+   "ts": 1797281860,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
-    "crypto",
-    "BTC"
+    "geo"
    ]
   },
   {
-   "id": "6d7cc9b07977dba0",
-   "ts": 1797206563,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "id": "8099bb2219aa9555",
+   "ts": 1797281783,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "b04da74def517f27",
+   "ts": 1797274633,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "President Trump’s Strong Leadership Delivers Historic Red Tape Cuts and Extraordinary Growth",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-strong-leadership-delivers-historic-red-tape-cuts-and-extraordinary-growth/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "a36fc952e02f29c0",
+   "ts": 1797271624,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "2d2a14fdf71b0287",
+   "ts": 1797266700,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "domain": "SEC",
+   "org": "SEC",
    "tags": [
-    "crypto",
-    "BTC"
+    "regulation"
    ]
   },
   {
-   "id": "84022f4228e4cf67",
-   "ts": 1797203787,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "id": "21526084bf38a806",
+   "ts": 1797266400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "ECB selects design for new euro banknotes",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
    "tags": [
-    "crypto",
-    "BTC"
+    "macro"
    ]
   },
   {
-   "id": "45e897a290062e0a",
-   "ts": 1797190200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-   "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
+   "id": "165247b0050a6487",
+   "ts": 1797262930,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
+   "domain": "CFTC",
+   "org": "CFTC",
    "tags": [
-    "crypto"
+    "regulation"
    ]
   },
   {
-   "id": "fbc10acd9bb98fbc",
-   "ts": 1797184569,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-   "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
+   "id": "670f12dcc938f4d3",
+   "ts": 1797260400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
    "tags": [
-    "crypto"
+    "macro"
    ]
   },
   {
-   "id": "be94d9b84ad8f894",
-   "ts": 1797183131,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-   "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
+   "id": "42bf39958f7d50ac",
+   "ts": 1797253218,
+   "source": "institution",
+   "group": "institution",
+   "kind": "official",
+   "title": "8-K - Current report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/0001193125-26-495265-index.htm",
+   "domain": "Strategy (MSTR) filings",
+   "org": "Strategy (MSTR) filings",
    "tags": [
-    "crypto",
-    "BTC"
+    "institution"
    ]
   },
   {
-   "id": "17c8d3950d522f28",
-   "ts": 1797175877,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-   "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
+   "id": "ede4631799eecec0",
+   "ts": 1797235200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Japanese Government Bonds Held by the Bank of Japan",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
    "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "d89039d3f6f511b2",
-   "ts": 1797175782,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-   "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "ETH"
-   ]
-  },
-  {
-   "id": "9458fc752e200ccb",
-   "ts": 1797174063,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-   "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": [
-    "crypto"
+    "macro"
    ]
   }
  ],
@@ -263,7 +249,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 22
+   "n": 27
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -272,7 +258,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "CFTC": {
    "ok": true,
@@ -284,15 +270,15 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 3
+   "n": 5
   },
   "Bank of England": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 13
+   "n": 12
   },
   "BIS": {
    "ok": true,
@@ -316,16 +302,16 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 37
+   "n": 38
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 16
+   "n": 14
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 404: Not Found"
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "Reddit r/Bitcoin": {
    "ok": false,
