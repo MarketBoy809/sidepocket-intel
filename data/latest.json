@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-14T22:16:46Z",
- "generated_ts": 1797286606,
+ "generated_at": "2026-12-15T16:40:08Z",
+ "generated_ts": 1797352808,
  "prices": {
   "BTC": {
-   "p": 46269.7,
-   "o": 47570.5,
-   "h": 47990.8,
-   "l": 46093.2,
-   "v": 4385.92453201
+   "p": 44882.4,
+   "o": 45700.0,
+   "h": 46885.8,
+   "l": 43636.7,
+   "v": 8645.63442721
   },
   "ETH": {
-   "p": 1420.37,
-   "o": 1469.14,
-   "h": 1489.37,
-   "l": 1413.49,
-   "v": 25834.200917
+   "p": 1381.52,
+   "o": 1383.56,
+   "h": 1450.81,
+   "l": 1352.7,
+   "v": 41768.90204479
   },
   "SOL": {
-   "p": 56.3,
-   "o": 57.43,
-   "h": 58.25,
-   "l": 55.85,
-   "v": 309812.72062775
+   "p": 55.23,
+   "o": 55.85,
+   "h": 57.27,
+   "l": 54.6,
+   "v": 450690.5241257
   }
  },
  "change_7d": {
-  "BTC": -0.027683965570156403,
-  "ETH": -0.018701058784603583,
-  "SOL": -0.04588394062078271
+  "BTC": -0.028701083363924976,
+  "ETH": -0.019236085024346403,
+  "SOL": -0.05857313127873315
  },
  "sentiment": {
-  "score": 26.2,
+  "score": 25.7,
   "label": "Fear",
   "components": {
-   "fng": 6.0,
-   "momentum": 43.0790086074609,
-   "crowding": 50.845121
+   "fng": 5.0,
+   "momentum": 42.82472915901876,
+   "news_tone": 19.833333333333332,
+   "crowding": 57.040485000000004
   },
   "weights": {
    "fng": 0.35,
@@ -46,30 +47,70 @@
   }
  },
  "fear_greed": {
-  "value": 6,
+  "value": 5,
   "label": "Extreme Fear",
-  "ts": 1797206400
+  "ts": 1797292800
  },
- "news_tone_24h": null,
+ "news_tone_24h": -1.81,
  "derivatives": {
   "BTC": {
-   "funding_h": -1.1387e-06,
-   "oi_usd": 2137657950.17376,
-   "premium": -0.0005743825
+   "funding_h": 1.03084e-05,
+   "oi_usd": 2049821950.2006023,
+   "premium": -0.0004005608
   },
   "ETH": {
-   "funding_h": 1.14081e-05,
-   "oi_usd": 1089176904.6942003,
-   "premium": -0.0004923683
+   "funding_h": 1.25e-05,
+   "oi_usd": 1063273857.6845001,
+   "premium": -0.0004338081
   },
   "SOL": {
-   "funding_h": -7.954e-06,
-   "oi_usd": 256773676.11552003,
-   "premium": -0.0004791907
+   "funding_h": -3.5194e-06,
+   "oi_usd": 248789145.17184,
+   "premium": -0.0005606294
   }
  },
- "items_24h": 57,
+ "items_24h": 56,
  "top_items": [
+  {
+   "id": "e0778de6bbf8251f",
+   "ts": 1797350853,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "The Trump Route for International Peace and Prosperity Accords Declaration",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "b28f9505700d9242",
+   "ts": 1797292800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
+   "url": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
+   "domain": "BIS",
+   "org": "BIS",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "71e9db08d0ce75aa",
+   "ts": 1797292200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Tankan (Dec.): Comprehensive Data Set",
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "025c922873f7f544",
    "ts": 1797282144,
@@ -159,73 +200,31 @@
    ]
   },
   {
-   "id": "21526084bf38a806",
-   "ts": 1797266400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "ECB selects design for new euro banknotes",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
+   "id": "05c266084c64d129",
+   "ts": 1797350049,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+   "domain": "Decrypt",
+   "org": "Decrypt",
    "tags": [
-    "macro"
+    "crypto",
+    "BTC"
    ]
   },
   {
-   "id": "165247b0050a6487",
-   "ts": 1797262930,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
-   "domain": "CFTC",
-   "org": "CFTC",
+   "id": "9536fd5f7c35ee26",
+   "ts": 1797348600,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
+   "url": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
+   "domain": "nvdaily.com",
    "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "670f12dcc938f4d3",
-   "ts": 1797260400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "42bf39958f7d50ac",
-   "ts": 1797253218,
-   "source": "institution",
-   "group": "institution",
-   "kind": "official",
-   "title": "8-K - Current report",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/0001193125-26-495265-index.htm",
-   "domain": "Strategy (MSTR) filings",
-   "org": "Strategy (MSTR) filings",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "ede4631799eecec0",
-   "ts": 1797235200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
+    "geo"
    ]
   }
  ],
@@ -237,7 +236,7 @@
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 3
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -249,7 +248,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 27
+   "n": 28
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -258,7 +257,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 8
+   "n": 6
   },
   "CFTC": {
    "ok": true,
@@ -270,7 +269,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 5
+   "n": 4
   },
   "Bank of England": {
    "ok": true,
@@ -278,7 +277,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "BIS": {
    "ok": true,
@@ -302,11 +301,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 38
+   "n": 37
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 14
+   "n": 9
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
