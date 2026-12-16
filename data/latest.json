@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-15T16:40:08Z",
- "generated_ts": 1797352808,
+ "generated_at": "2026-12-16T07:57:41Z",
+ "generated_ts": 1797407861,
  "prices": {
   "BTC": {
-   "p": 44882.4,
-   "o": 45700.0,
-   "h": 46885.8,
-   "l": 43636.7,
-   "v": 8645.63442721
+   "p": 44501.6,
+   "o": 44238.7,
+   "h": 46121.8,
+   "l": 43877.1,
+   "v": 6656.12090868
   },
   "ETH": {
-   "p": 1381.52,
-   "o": 1383.56,
-   "h": 1450.81,
-   "l": 1352.7,
-   "v": 41768.90204479
+   "p": 1393.73,
+   "o": 1379.16,
+   "h": 1421.46,
+   "l": 1361.77,
+   "v": 35724.31509154
   },
   "SOL": {
-   "p": 55.23,
-   "o": 55.85,
-   "h": 57.27,
-   "l": 54.6,
-   "v": 450690.5241257
+   "p": 55.62,
+   "o": 54.82,
+   "h": 56.63,
+   "l": 54.68,
+   "v": 351237.62747409
   }
  },
  "change_7d": {
-  "BTC": -0.028701083363924976,
-  "ETH": -0.019236085024346403,
-  "SOL": -0.05857313127873315
+  "BTC": -0.06821693011940112,
+  "ETH": -0.01752849616520003,
+  "SOL": -0.07063572149344101
  },
  "sentiment": {
-  "score": 25.7,
+  "score": 25.4,
   "label": "Fear",
   "components": {
-   "fng": 5.0,
-   "momentum": 42.82472915901876,
-   "news_tone": 19.833333333333332,
-   "crowding": 57.040485000000004
+   "fng": 6.0,
+   "momentum": 32.94576747014972,
+   "crowding": 60.6481815
   },
   "weights": {
    "fng": 0.35,
@@ -47,30 +46,158 @@
   }
  },
  "fear_greed": {
-  "value": 5,
+  "value": 6,
   "label": "Extreme Fear",
-  "ts": 1797292800
+  "ts": 1797379200
  },
- "news_tone_24h": -1.81,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.03084e-05,
-   "oi_usd": 2049821950.2006023,
-   "premium": -0.0004005608
+   "funding_h": 6.3093e-06,
+   "oi_usd": 2035859393.93634,
+   "premium": -0.0004264392
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1063273857.6845001,
-   "premium": -0.0004338081
+   "oi_usd": 1094909546.95564,
+   "premium": -0.0005732712
   },
   "SOL": {
-   "funding_h": -3.5194e-06,
-   "oi_usd": 248789145.17184,
-   "premium": -0.0005606294
+   "funding_h": 1.03638e-05,
+   "oi_usd": 249880765.55772,
+   "premium": -0.0005710694
   }
  },
- "items_24h": 56,
+ "items_24h": 105,
  "top_items": [
+  {
+   "id": "36b701317c9a636f",
+   "ts": 1797408000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "BOJ Current Account Balances by Sector (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "e2d160962b3f1b2a",
+   "ts": 1797391242,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "7dcf3a722a033772",
+   "ts": 1797376639,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
+   "url": "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "7dce440298f93db2",
+   "ts": 1797365613,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Presidential Message on Bill of Rights Day",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "eca78fefcdb07be4",
+   "ts": 1797365264,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "916a79a86ee3cdc8",
+   "ts": 1797363250,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Doral Declaration",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "6b41b1ffe2adca0c",
+   "ts": 1797361261,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Newsom’s Gutless Mercy-for-Killers Scheme Rebuked by California Supreme Court",
+   "url": "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "e5adae28d471e835",
+   "ts": 1797360756,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
+   "domain": "CFTC",
+   "org": "CFTC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "b18c5060bc18481a",
+   "ts": 1797357614,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "9ecf46bf3dc29fe6",
+   "ts": 1797357490,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
+   "url": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
   {
    "id": "e0778de6bbf8251f",
    "ts": 1797350853,
@@ -84,147 +211,17 @@
    "tags": []
   },
   {
-   "id": "b28f9505700d9242",
-   "ts": 1797292800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
-   "url": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
-   "domain": "BIS",
-   "org": "BIS",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "71e9db08d0ce75aa",
-   "ts": 1797292200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Tankan (Dec.): Comprehensive Data Set",
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "025c922873f7f544",
-   "ts": 1797282144,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Winning on Every Front: President Trump Secures the Border, Drains the Swamp, and Delivers Relief at the Pump",
-   "url": "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "91f32157f8aae372",
-   "ts": 1797281865,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Memorandum of Understanding Between The Government of the United States of America and the Government of the Argentine Republic Regarding the Technology Prosperity Deal",
-   "url": "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "06665db9b1b9fdcb",
-   "ts": 1797281860,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "8099bb2219aa9555",
-   "ts": 1797281783,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "b04da74def517f27",
-   "ts": 1797274633,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump’s Strong Leadership Delivers Historic Red Tape Cuts and Extraordinary Growth",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-strong-leadership-delivers-historic-red-tape-cuts-and-extraordinary-growth/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "a36fc952e02f29c0",
-   "ts": 1797271624,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "2d2a14fdf71b0287",
-   "ts": 1797266700,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "05c266084c64d129",
-   "ts": 1797350049,
+   "id": "6f6051bb7eaa1569",
+   "ts": 1797406200,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-   "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-   "domain": "Decrypt",
-   "org": "Decrypt",
+   "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
+   "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
+   "domain": "forexcrunch.com",
    "tags": [
     "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "9536fd5f7c35ee26",
-   "ts": 1797348600,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
-   "url": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
-   "domain": "nvdaily.com",
-   "tags": [
-    "geo"
+    "ETH"
    ]
   }
  ],
@@ -236,7 +233,7 @@
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 3
+   "n": 40
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -248,7 +245,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 28
+   "n": 30
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -257,11 +254,11 @@
   },
   "SEC": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "CFTC": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "Federal Reserve": {
    "ok": true,
@@ -277,7 +274,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 11
+   "n": 10
   },
   "BIS": {
    "ok": true,
@@ -305,12 +302,12 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 9
+   "n": 6
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 429: Too Many Requests"
+   "err": "HTTP Error 404: Not Found"
   },
   "Reddit r/Bitcoin": {
    "ok": false,
