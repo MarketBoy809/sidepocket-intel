@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-16T07:57:41Z",
- "generated_ts": 1797407861,
+ "generated_at": "2026-12-16T18:50:20Z",
+ "generated_ts": 1797447020,
  "prices": {
   "BTC": {
-   "p": 44501.6,
+   "p": 43304.3,
    "o": 44238.7,
-   "h": 46121.8,
-   "l": 43877.1,
-   "v": 6656.12090868
+   "h": 45727.9,
+   "l": 42450.8,
+   "v": 7041.12214779
   },
   "ETH": {
-   "p": 1393.73,
+   "p": 1335.53,
    "o": 1379.16,
-   "h": 1421.46,
-   "l": 1361.77,
-   "v": 35724.31509154
+   "h": 1416.1,
+   "l": 1303.0,
+   "v": 51448.29122299
   },
   "SOL": {
-   "p": 55.62,
+   "p": 53.73,
    "o": 54.82,
-   "h": 56.63,
-   "l": 54.68,
-   "v": 351237.62747409
+   "h": 56.4,
+   "l": 52.92,
+   "v": 351557.15580117
   }
  },
  "change_7d": {
-  "BTC": -0.06821693011940112,
-  "ETH": -0.01752849616520003,
-  "SOL": -0.07063572149344101
+  "BTC": -0.16057684471288666,
+  "ETH": -0.1265795858676504,
+  "SOL": -0.14271860352351703
  },
  "sentiment": {
-  "score": 25.4,
-  "label": "Fear",
+  "score": 19.5,
+  "label": "Extreme fear",
   "components": {
    "fng": 6.0,
-   "momentum": 32.94576747014972,
-   "crowding": 60.6481815
+   "momentum": 9.855788821778333,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -53,23 +53,107 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 6.3093e-06,
-   "oi_usd": 2035859393.93634,
-   "premium": -0.0004264392
+   "funding_h": 1.25e-05,
+   "oi_usd": 2146721607.072,
+   "premium": -1.61478e-05
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1094909546.95564,
-   "premium": -0.0005732712
+   "oi_usd": 1065082972.7729598,
+   "premium": 0.0001495774
   },
   "SOL": {
-   "funding_h": 1.03638e-05,
-   "oi_usd": 249880765.55772,
-   "premium": -0.0005710694
+   "funding_h": 1.25e-05,
+   "oi_usd": 246108086.50744,
+   "premium": 0.0
   }
  },
- "items_24h": 105,
+ "items_24h": 102,
  "top_items": [
+  {
+   "id": "5bbdf2f9c69f1462",
+   "ts": 1797442885,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "“Time Has Now Run Out” – DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool",
+   "url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "5576d54b5e25b8ab",
+   "ts": 1797431424,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "6df8b9ca67cf0608",
+   "ts": 1797431400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Index-linked Treasury Stock",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "420bfafd7b6b22ff",
+   "ts": 1797426015,
+   "source": "institution",
+   "group": "institution",
+   "kind": "official",
+   "title": "8-K - Current report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm",
+   "domain": "Strategy (MSTR) filings",
+   "org": "Strategy (MSTR) filings",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "2afdfd25f2dd6c6e",
+   "ts": 1797423123,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "fbba013831f40512",
+   "ts": 1797415200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Announcement of the publication of the Governor's interview transcript",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "36b701317c9a636f",
    "ts": 1797408000,
@@ -85,6 +169,20 @@
    ]
   },
   {
+   "id": "8984d39c43152bc4",
+   "ts": 1797408000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "BOJ Current Account Balances by Sector (Nov.)",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
    "id": "e2d160962b3f1b2a",
    "ts": 1797391242,
    "source": "government",
@@ -92,6 +190,18 @@
    "kind": "official",
    "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
    "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "04fa3f37d8fc1906",
+   "ts": 1797391242,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
+   "url": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
    "domain": "White House",
    "org": "White House",
    "tags": []
@@ -121,108 +231,6 @@
    "tags": [
     "regulation"
    ]
-  },
-  {
-   "id": "eca78fefcdb07be4",
-   "ts": 1797365264,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "916a79a86ee3cdc8",
-   "ts": 1797363250,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Doral Declaration",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "6b41b1ffe2adca0c",
-   "ts": 1797361261,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Newsom’s Gutless Mercy-for-Killers Scheme Rebuked by California Supreme Court",
-   "url": "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "e5adae28d471e835",
-   "ts": 1797360756,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
-   "domain": "CFTC",
-   "org": "CFTC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "b18c5060bc18481a",
-   "ts": 1797357614,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "9ecf46bf3dc29fe6",
-   "ts": 1797357490,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
-   "url": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "e0778de6bbf8251f",
-   "ts": 1797350853,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "The Trump Route for International Peace and Prosperity Accords Declaration",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "6f6051bb7eaa1569",
-   "ts": 1797406200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
-   "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
-   "domain": "forexcrunch.com",
-   "tags": [
-    "crypto",
-    "ETH"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -233,7 +241,7 @@
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 40
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -254,7 +262,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "CFTC": {
    "ok": true,
@@ -266,11 +274,11 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "Bank of England": {
    "ok": true,
-   "n": 2
+   "n": 3
   },
   "Bank of Japan": {
    "ok": true,
@@ -282,7 +290,7 @@
   },
   "Strategy (MSTR) filings": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "Coinbase filings": {
    "ok": true,
@@ -302,12 +310,12 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 6
+   "n": 4
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 404: Not Found"
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "Reddit r/Bitcoin": {
    "ok": false,
