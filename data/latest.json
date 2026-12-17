@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-17T07:04:17Z",
- "generated_ts": 1797491057,
+ "generated_at": "2026-12-17T14:12:54Z",
+ "generated_ts": 1797516774,
  "prices": {
   "BTC": {
-   "p": 45034.5,
+   "p": 45347.5,
    "o": 43980.9,
-   "h": 45322.1,
+   "h": 45882.0,
    "l": 42450.8,
-   "v": 6889.40542708
+   "v": 6754.32164284
   },
   "ETH": {
-   "p": 1403.56,
+   "p": 1445.64,
    "o": 1358.81,
-   "h": 1408.27,
+   "h": 1448.43,
    "l": 1303.0,
-   "v": 54584.58950896
+   "v": 55681.92370381
   },
   "SOL": {
-   "p": 55.89,
+   "p": 56.83,
    "o": 54.15,
-   "h": 55.95,
+   "h": 57.23,
    "l": 52.92,
-   "v": 348509.77734663
+   "v": 367585.40340702
   }
  },
  "change_7d": {
-  "BTC": -0.07706706421046652,
-  "ETH": -0.05580213040671402,
-  "SOL": -0.08318293683347006
+  "BTC": -0.05426357877936448,
+  "ETH": -0.016363772444904067,
+  "SOL": -0.053182649160711366
  },
  "sentiment": {
-  "score": 26.4,
+  "score": 26.8,
   "label": "Fear",
   "components": {
    "fng": 8.0,
-   "momentum": 30.73323394738337,
-   "crowding": 63.6875
+   "momentum": 36.43410530515888,
+   "crowding": 57.803043
   },
   "weights": {
    "fng": 0.35,
@@ -53,23 +53,93 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2128254084.9956799,
-   "premium": -0.000330429
+   "funding_h": -3.6218e-06,
+   "oi_usd": 2109341589.317,
+   "premium": -0.0003523608
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1150747261.76844,
-   "premium": -0.0002988324
+   "oi_usd": 1178747675.0704207,
+   "premium": -0.0003385404
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 265112379.18567994,
-   "premium": -1.42916e-05
+   "oi_usd": 269298054.01791996,
+   "premium": -0.0003849663
   }
  },
- "items_24h": 67,
+ "items_24h": 48,
  "top_items": [
+  {
+   "id": "0e2da7c805986b43",
+   "ts": 1797516000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "a918da5c0ce0dc2d",
+   "ts": 1797513300,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Monetary policy decisions",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "9c5d63b510e6af10",
+   "ts": 1797508800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "9f1bd03f87dfba06",
+   "ts": 1797508800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+   "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "78158eefa30ebdad",
+   "ts": 1797508800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Monetary Policy Committee dates for 2028",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "050a70da6a7d16fd",
    "ts": 1797490800,
@@ -163,76 +233,6 @@
    "tags": [
     "regulation"
    ]
-  },
-  {
-   "id": "6df8b9ca67cf0608",
-   "ts": 1797431400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Index-linked Treasury Stock",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "420bfafd7b6b22ff",
-   "ts": 1797426015,
-   "source": "institution",
-   "group": "institution",
-   "kind": "official",
-   "title": "8-K - Current report",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm",
-   "domain": "Strategy (MSTR) filings",
-   "org": "Strategy (MSTR) filings",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "2afdfd25f2dd6c6e",
-   "ts": 1797423123,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "fbba013831f40512",
-   "ts": 1797415200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Announcement of the publication of the Governor's interview transcript",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "36b701317c9a636f",
-   "ts": 1797408000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "BOJ Current Account Balances by Sector (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -276,15 +276,15 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 2
+   "n": 4
   },
   "Bank of England": {
    "ok": true,
-   "n": 3
+   "n": 6
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "BIS": {
    "ok": true,
@@ -300,7 +300,7 @@
   },
   "CoinDesk": {
    "ok": true,
-   "n": 25
+   "n": 15
   },
   "Cointelegraph": {
    "ok": true,
@@ -308,11 +308,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 37
+   "n": 36
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
