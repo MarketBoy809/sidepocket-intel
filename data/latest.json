@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-17T00:52:17Z",
- "generated_ts": 1797468737,
+ "generated_at": "2026-12-17T07:04:17Z",
+ "generated_ts": 1797491057,
  "prices": {
   "BTC": {
-   "p": 44309.7,
+   "p": 45034.5,
    "o": 43980.9,
-   "h": 45196.0,
+   "h": 45322.1,
    "l": 42450.8,
-   "v": 6454.9733774
+   "v": 6889.40542708
   },
   "ETH": {
-   "p": 1367.28,
+   "p": 1403.56,
    "o": 1358.81,
-   "h": 1412.51,
+   "h": 1408.27,
    "l": 1303.0,
-   "v": 54236.31388537
+   "v": 54584.58950896
   },
   "SOL": {
-   "p": 54.34,
+   "p": 55.89,
    "o": 54.15,
-   "h": 56.16,
+   "h": 55.95,
    "l": 52.92,
-   "v": 334985.46690802
+   "v": 348509.77734663
   }
  },
  "change_7d": {
-  "BTC": -0.12800930391350018,
-  "ETH": -0.10024634456452632,
-  "SOL": -0.13165490699166132
+  "BTC": -0.07706706421046652,
+  "ETH": -0.05580213040671402,
+  "SOL": -0.08318293683347006
  },
  "sentiment": {
-  "score": 22.6,
-  "label": "Extreme fear",
+  "score": 26.4,
+  "label": "Fear",
   "components": {
    "fng": 8.0,
-   "momentum": 17.997674021624952,
-   "crowding": 62.8638775
+   "momentum": 30.73323394738337,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -54,22 +54,50 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2156815308.546,
-   "premium": -0.0002027621
+   "oi_usd": 2128254084.9956799,
+   "premium": -0.000330429
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1100161370.1746,
-   "premium": -0.000445288
+   "oi_usd": 1150747261.76844,
+   "premium": -0.0002988324
   },
   "SOL": {
-   "funding_h": 1.02435e-05,
-   "oi_usd": 261467227.76146,
-   "premium": -0.0003674444
+   "funding_h": 1.25e-05,
+   "oi_usd": 265112379.18567994,
+   "premium": -1.42916e-05
   }
  },
- "items_24h": 100,
+ "items_24h": 67,
  "top_items": [
+  {
+   "id": "050a70da6a7d16fd",
+   "ts": 1797490800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Developments in Real Exports and Real Imports",
+   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "dd1ee47efa114f9b",
+   "ts": 1797483516,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Congressional Bill H.R. 185 Vetoed",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
   {
    "id": "a5037919b247d1d4",
    "ts": 1797465000,
@@ -205,32 +233,6 @@
    "tags": [
     "macro"
    ]
-  },
-  {
-   "id": "8984d39c43152bc4",
-   "ts": 1797408000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "BOJ Current Account Balances by Sector (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "e2d160962b3f1b2a",
-   "ts": 1797391242,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -274,7 +276,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "Bank of England": {
    "ok": true,
@@ -282,7 +284,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "BIS": {
    "ok": true,
