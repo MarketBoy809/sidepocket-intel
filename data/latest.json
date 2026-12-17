@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-16T18:50:20Z",
- "generated_ts": 1797447020,
+ "generated_at": "2026-12-17T00:52:17Z",
+ "generated_ts": 1797468737,
  "prices": {
   "BTC": {
-   "p": 43304.3,
-   "o": 44238.7,
-   "h": 45727.9,
+   "p": 44309.7,
+   "o": 43980.9,
+   "h": 45196.0,
    "l": 42450.8,
-   "v": 7041.12214779
+   "v": 6454.9733774
   },
   "ETH": {
-   "p": 1335.53,
-   "o": 1379.16,
-   "h": 1416.1,
+   "p": 1367.28,
+   "o": 1358.81,
+   "h": 1412.51,
    "l": 1303.0,
-   "v": 51448.29122299
+   "v": 54236.31388537
   },
   "SOL": {
-   "p": 53.73,
-   "o": 54.82,
-   "h": 56.4,
+   "p": 54.34,
+   "o": 54.15,
+   "h": 56.16,
    "l": 52.92,
-   "v": 351557.15580117
+   "v": 334985.46690802
   }
  },
  "change_7d": {
-  "BTC": -0.16057684471288666,
-  "ETH": -0.1265795858676504,
-  "SOL": -0.14271860352351703
+  "BTC": -0.12800930391350018,
+  "ETH": -0.10024634456452632,
+  "SOL": -0.13165490699166132
  },
  "sentiment": {
-  "score": 19.5,
+  "score": 22.6,
   "label": "Extreme fear",
   "components": {
-   "fng": 6.0,
-   "momentum": 9.855788821778333,
-   "crowding": 63.6875
+   "fng": 8.0,
+   "momentum": 17.997674021624952,
+   "crowding": 62.8638775
   },
   "weights": {
    "fng": 0.35,
@@ -46,30 +46,68 @@
   }
  },
  "fear_greed": {
-  "value": 6,
+  "value": 8,
   "label": "Extreme Fear",
-  "ts": 1797379200
+  "ts": 1797465600
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2146721607.072,
-   "premium": -1.61478e-05
+   "oi_usd": 2156815308.546,
+   "premium": -0.0002027621
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1065082972.7729598,
-   "premium": 0.0001495774
+   "oi_usd": 1100161370.1746,
+   "premium": -0.000445288
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 246108086.50744,
-   "premium": 0.0
+   "funding_h": 1.02435e-05,
+   "oi_usd": 261467227.76146,
+   "premium": -0.0003674444
   }
  },
- "items_24h": 102,
+ "items_24h": 100,
  "top_items": [
+  {
+   "id": "a5037919b247d1d4",
+   "ts": 1797465000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+   "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "6e219c1bafa0cdff",
+   "ts": 1797461628,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "d2484b499d12bef2",
+   "ts": 1797453000,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
   {
    "id": "5bbdf2f9c69f1462",
    "ts": 1797442885,
@@ -193,44 +231,6 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
-  },
-  {
-   "id": "04fa3f37d8fc1906",
-   "ts": 1797391242,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
-   "url": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "7dcf3a722a033772",
-   "ts": 1797376639,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
-   "url": "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "7dce440298f93db2",
-   "ts": 1797365613,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Presidential Message on Bill of Rights Day",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -270,7 +270,7 @@
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 4
+   "n": 2
   },
   "European Central Bank": {
    "ok": true,
@@ -310,7 +310,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 4
+   "n": 2
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
