@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-17T19:39:41Z",
- "generated_ts": 1797536381,
+ "generated_at": "2026-12-17T23:30:48Z",
+ "generated_ts": 1797550248,
  "prices": {
   "BTC": {
-   "p": 45884.5,
+   "p": 45052.5,
    "o": 43980.9,
    "h": 46455.4,
-   "l": 43522.5,
-   "v": 6170.40807087
+   "l": 43810.7,
+   "v": 5884.30771953
   },
   "ETH": {
-   "p": 1485.78,
+   "p": 1447.13,
    "o": 1358.81,
    "h": 1508.91,
-   "l": 1344.21,
-   "v": 49294.70290579
+   "l": 1351.0,
+   "v": 47931.80546492
   },
   "SOL": {
-   "p": 57.65,
+   "p": 56.28,
    "o": 54.15,
    "h": 58.59,
-   "l": 53.54,
-   "v": 331863.97299644
+   "l": 53.95,
+   "v": 330441.57174219
   }
  },
  "change_7d": {
-  "BTC": -0.026188949439462296,
-  "ETH": 0.015942137969223155,
-  "SOL": -0.020318320352184265
+  "BTC": -0.026918404843791554,
+  "ETH": 0.016111329702416643,
+  "SOL": -0.014101461736887366
  },
  "sentiment": {
-  "score": 32.7,
+  "score": 29.0,
   "label": "Fear",
   "components": {
    "fng": 8.0,
-   "momentum": 43.452762640134424,
-   "news_tone": 52.68333333333334,
-   "crowding": 55.838759
+   "momentum": 43.27039878905211,
+   "crowding": 58.9949505
   },
   "weights": {
    "fng": 0.35,
@@ -51,26 +50,67 @@
   "label": "Extreme Fear",
   "ts": 1797465600
  },
- "news_tone_24h": 0.161,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": -2.5707e-06,
-   "oi_usd": 2236534899.1584,
-   "premium": -0.0005987177
+   "funding_h": 9.5491e-06,
+   "oi_usd": 2100231489.1662,
+   "premium": -0.0006138001
   },
   "ETH": {
-   "funding_h": 6.0673e-06,
-   "oi_usd": 1165393185.1888392,
-   "premium": -0.0005312389
+   "funding_h": 8.4684e-06,
+   "oi_usd": 1118461218.6046205,
+   "premium": -0.0009658503
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 274040261.14390004,
-   "premium": -0.0003292609
+   "funding_h": 6.6262e-06,
+   "oi_usd": 267583016.56816003,
+   "premium": -0.0007804878
   }
  },
- "items_24h": 48,
+ "items_24h": 52,
  "top_items": [
+  {
+   "id": "a0fd3e0d49838e63",
+   "ts": 1797542236,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+   "url": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "b4314e635f408fe8",
+   "ts": 1797539400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "domain": "Federal Reserve",
+   "org": "Federal Reserve",
+   "tags": [
+    "macro",
+    "regulation"
+   ]
+  },
+  {
+   "id": "ac7d74eaaf5d0ee5",
+   "ts": 1797529835,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9338-26",
+   "domain": "CFTC",
+   "org": "CFTC",
+   "tags": [
+    "regulation"
+   ]
+  },
   {
    "id": "9197cde37bd8698f",
    "ts": 1797523325,
@@ -196,48 +236,6 @@
    "tags": [
     "macro"
    ]
-  },
-  {
-   "id": "050a70da6a7d16fd",
-   "ts": 1797490800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Developments in Real Exports and Real Imports",
-   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "dd1ee47efa114f9b",
-   "ts": 1797483516,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Congressional Bill H.R. 185 Vetoed",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "a5037919b247d1d4",
-   "ts": 1797465000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-   "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -273,11 +271,11 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 2
+   "n": 3
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 3
+   "n": 4
   },
   "European Central Bank": {
    "ok": true,
@@ -327,7 +325,7 @@
   "Reddit r/Bitcoin": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 429: Too Many Requests"
+   "err": "HTTP Error 404: Not Found"
   }
  }
 }
