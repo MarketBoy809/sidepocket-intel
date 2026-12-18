@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-17T23:30:48Z",
- "generated_ts": 1797550248,
+ "generated_at": "2026-12-18T05:01:27Z",
+ "generated_ts": 1797570087,
  "prices": {
   "BTC": {
-   "p": 45052.5,
-   "o": 43980.9,
+   "p": 44595.9,
+   "o": 44774.6,
    "h": 46455.4,
-   "l": 43810.7,
-   "v": 5884.30771953
+   "l": 44275.7,
+   "v": 6302.68501383
   },
   "ETH": {
-   "p": 1447.13,
-   "o": 1358.81,
+   "p": 1426.26,
+   "o": 1435.43,
    "h": 1508.91,
-   "l": 1351.0,
-   "v": 47931.80546492
+   "l": 1393.71,
+   "v": 57946.76109896
   },
   "SOL": {
-   "p": 56.28,
-   "o": 54.15,
+   "p": 55.49,
+   "o": 56.03,
    "h": 58.59,
-   "l": 53.95,
-   "v": 330441.57174219
+   "l": 55.05,
+   "v": 341016.29097078
   }
  },
  "change_7d": {
-  "BTC": -0.026918404843791554,
-  "ETH": 0.016111329702416643,
-  "SOL": -0.014101461736887366
+  "BTC": -0.04434275999478747,
+  "ETH": -0.017303662033973023,
+  "SOL": -0.040816326530612235
  },
  "sentiment": {
-  "score": 29.0,
+  "score": 27.7,
   "label": "Fear",
   "components": {
    "fng": 8.0,
-   "momentum": 43.27039878905211,
-   "crowding": 58.9949505
+   "momentum": 38.914310001303136,
+   "crowding": 58.7275515
   },
   "weights": {
    "fng": 0.35,
@@ -53,23 +53,65 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 9.5491e-06,
-   "oi_usd": 2100231489.1662,
-   "premium": -0.0006138001
+   "funding_h": 1.15685e-05,
+   "oi_usd": 2132542944.7503998,
+   "premium": -0.0005374899
   },
   "ETH": {
-   "funding_h": 8.4684e-06,
-   "oi_usd": 1118461218.6046205,
-   "premium": -0.0009658503
+   "funding_h": 9.275e-07,
+   "oi_usd": 1067891567.4180001,
+   "premium": -0.0007002311
   },
   "SOL": {
-   "funding_h": 6.6262e-06,
-   "oi_usd": 267583016.56816003,
-   "premium": -0.0007804878
+   "funding_h": 1.14151e-05,
+   "oi_usd": 264718526.63750008,
+   "premium": -0.0006317824
   }
  },
- "items_24h": 52,
+ "items_24h": 54,
  "top_items": [
+  {
+   "id": "fefca0e533392973",
+   "ts": 1797565200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Change in the Guideline for Money Market Operations",
+   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "cd17b12110276101",
+   "ts": 1797563280,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
+   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "0d13c087edafcaa6",
+   "ts": 1797562380,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
+   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "a0fd3e0d49838e63",
    "ts": 1797542236,
@@ -194,48 +236,6 @@
    "tags": [
     "macro"
    ]
-  },
-  {
-   "id": "9c5d63b510e6af10",
-   "ts": 1797508800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "9f1bd03f87dfba06",
-   "ts": 1797508800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-   "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "78158eefa30ebdad",
-   "ts": 1797508800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Monetary Policy Committee dates for 2028",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -287,7 +287,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 8
+   "n": 10
   },
   "BIS": {
    "ok": true,
@@ -325,7 +325,7 @@
   "Reddit r/Bitcoin": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 404: Not Found"
+   "err": "HTTP Error 429: Too Many Requests"
   }
  }
 }
