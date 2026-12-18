@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-18T17:38:27Z",
- "generated_ts": 1797615507,
+ "generated_at": "2026-12-18T21:50:38Z",
+ "generated_ts": 1797630638,
  "prices": {
   "BTC": {
-   "p": 45629.3,
+   "p": 45610.5,
    "o": 44774.6,
-   "h": 46455.4,
+   "h": 45947.0,
    "l": 43772.8,
-   "v": 6203.53398392
+   "v": 6022.59586514
   },
   "ETH": {
-   "p": 1497.05,
+   "p": 1500.17,
    "o": 1435.43,
    "h": 1509.99,
    "l": 1413.09,
-   "v": 55959.75186914
+   "v": 59329.47427541
   },
   "SOL": {
-   "p": 57.26,
+   "p": 57.4,
    "o": 56.03,
-   "h": 58.45,
+   "h": 58.03,
    "l": 54.61,
-   "v": 647125.42153709
+   "v": 648160.97979085
   }
  },
  "change_7d": {
-  "BTC": -0.027432141651379145,
-  "ETH": 0.03959564843338063,
-  "SOL": -0.0001759633996128455
+  "BTC": -0.018051370323552335,
+  "ETH": 0.04338134908472874,
+  "SOL": 0.022495982860203628
  },
  "sentiment": {
-  "score": 31.0,
+  "score": 31.6,
   "label": "Fear",
   "components": {
    "fng": 10.0,
-   "momentum": 43.141964587155215,
+   "momentum": 45.48715741911192,
    "crowding": 63.6875
   },
   "weights": {
@@ -54,21 +54,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2233027502.86528,
-   "premium": -0.0003064732
+   "oi_usd": 2191320000.04294,
+   "premium": -0.0002102469
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1139780343.8669195,
-   "premium": -0.0002402723
+   "oi_usd": 1163049726.6178,
+   "premium": -0.0002797166
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 278653192.0227998,
-   "premium": -0.0001919386
+   "oi_usd": 275888194.35840005,
+   "premium": -0.0004455925
   }
  },
- "items_24h": 44,
+ "items_24h": 40,
  "top_items": [
   {
    "id": "69c4640e8d55300f",
@@ -183,59 +183,59 @@
    ]
   },
   {
-   "id": "a0fd3e0d49838e63",
-   "ts": 1797542236,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
-   "url": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "b4314e635f408fe8",
-   "ts": 1797539400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "domain": "Federal Reserve",
-   "org": "Federal Reserve",
-   "tags": [
-    "macro",
-    "regulation"
-   ]
-  },
-  {
-   "id": "ac7d74eaaf5d0ee5",
-   "ts": 1797529835,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9338-26",
-   "domain": "CFTC",
-   "org": "CFTC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "b3010038e9e54d7b",
-   "ts": 1797613724,
+   "id": "8137b0a719088cf4",
+   "ts": 1797629762,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
    "domain": "Decrypt",
    "org": "Decrypt",
    "tags": [
     "crypto",
+    "geo"
+   ]
+  },
+  {
+   "id": "1aa78b8ed8906818",
+   "ts": 1797629481,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
+  },
+  {
+   "id": "1e475403ede579a3",
+   "ts": 1797628162,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
     "BTC"
+   ]
+  },
+  {
+   "id": "38271a2837b94a40",
+   "ts": 1797626941,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto"
    ]
   }
  ],
@@ -259,7 +259,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 30
+   "n": 25
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -268,7 +268,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 6
+   "n": 4
   },
   "CFTC": {
    "ok": true,
@@ -312,7 +312,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 36
+   "n": 37
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
@@ -326,7 +326,7 @@
   "Reddit r/Bitcoin": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 404: Not Found"
+   "err": "HTTP Error 429: Too Many Requests"
   }
  }
 }
