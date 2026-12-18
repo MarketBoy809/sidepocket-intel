@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-18T05:01:27Z",
- "generated_ts": 1797570087,
+ "generated_at": "2026-12-18T11:08:06Z",
+ "generated_ts": 1797592086,
  "prices": {
   "BTC": {
-   "p": 44595.9,
+   "p": 44634.5,
    "o": 44774.6,
    "h": 46455.4,
-   "l": 44275.7,
-   "v": 6302.68501383
+   "l": 44160.3,
+   "v": 6076.55154412
   },
   "ETH": {
-   "p": 1426.26,
+   "p": 1443.94,
    "o": 1435.43,
    "h": 1508.91,
-   "l": 1393.71,
-   "v": 57946.76109896
+   "l": 1413.09,
+   "v": 58033.30125619
   },
   "SOL": {
-   "p": 55.49,
+   "p": 55.44,
    "o": 56.03,
    "h": 58.59,
-   "l": 55.05,
-   "v": 341016.29097078
+   "l": 54.83,
+   "v": 327080.97637827
   }
  },
  "change_7d": {
-  "BTC": -0.04434275999478747,
-  "ETH": -0.017303662033973023,
-  "SOL": -0.040816326530612235
+  "BTC": -0.04778988143120097,
+  "ETH": -0.014145192004712688,
+  "SOL": -0.0341939986043266
  },
  "sentiment": {
-  "score": 27.7,
+  "score": 29.5,
   "label": "Fear",
   "components": {
-   "fng": 8.0,
-   "momentum": 38.914310001303136,
-   "crowding": 58.7275515
+   "fng": 10.0,
+   "momentum": 38.05252964219976,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -46,30 +46,58 @@
   }
  },
  "fear_greed": {
-  "value": 8,
+  "value": 10,
   "label": "Extreme Fear",
-  "ts": 1797465600
+  "ts": 1797552000
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.15685e-05,
-   "oi_usd": 2132542944.7503998,
-   "premium": -0.0005374899
+   "funding_h": 1.25e-05,
+   "oi_usd": 2132212845.69722,
+   "premium": -0.0004609635
   },
   "ETH": {
-   "funding_h": 9.275e-07,
-   "oi_usd": 1067891567.4180001,
-   "premium": -0.0007002311
+   "funding_h": 1.25e-05,
+   "oi_usd": 1055872808.6207992,
+   "premium": -0.000484161
   },
   "SOL": {
-   "funding_h": 1.14151e-05,
-   "oi_usd": 264718526.63750008,
-   "premium": -0.0006317824
+   "funding_h": 1.25e-05,
+   "oi_usd": 265309433.632184,
+   "premium": -0.0006558748
   }
  },
- "items_24h": 54,
+ "items_24h": 56,
  "top_items": [
+  {
+   "id": "31a0f67b9a2d9627",
+   "ts": 1797588000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "6f01335ae08c5ce7",
+   "ts": 1797584400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "fefca0e533392973",
    "ts": 1797565200,
@@ -108,6 +136,20 @@
    "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
    "domain": "Bank of Japan",
    "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "e359e9cf0cbd6928",
+   "ts": 1797552000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
+   "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+   "domain": "BIS",
+   "org": "BIS",
    "tags": [
     "macro"
    ]
@@ -194,48 +236,6 @@
    "tags": [
     "macro"
    ]
-  },
-  {
-   "id": "92426dad69cdc30e",
-   "ts": 1797519600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "0e2da7c805986b43",
-   "ts": 1797516000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
-   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "a918da5c0ce0dc2d",
-   "ts": 1797513300,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Monetary policy decisions",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -279,7 +279,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "Bank of England": {
    "ok": true,
@@ -291,7 +291,7 @@
   },
   "BIS": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "Strategy (MSTR) filings": {
    "ok": true,
