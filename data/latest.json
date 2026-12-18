@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-18T11:08:06Z",
- "generated_ts": 1797592086,
+ "generated_at": "2026-12-18T17:38:27Z",
+ "generated_ts": 1797615507,
  "prices": {
   "BTC": {
-   "p": 44634.5,
+   "p": 45629.3,
    "o": 44774.6,
    "h": 46455.4,
-   "l": 44160.3,
-   "v": 6076.55154412
+   "l": 43772.8,
+   "v": 6203.53398392
   },
   "ETH": {
-   "p": 1443.94,
+   "p": 1497.05,
    "o": 1435.43,
-   "h": 1508.91,
+   "h": 1509.99,
    "l": 1413.09,
-   "v": 58033.30125619
+   "v": 55959.75186914
   },
   "SOL": {
-   "p": 55.44,
+   "p": 57.26,
    "o": 56.03,
-   "h": 58.59,
-   "l": 54.83,
-   "v": 327080.97637827
+   "h": 58.45,
+   "l": 54.61,
+   "v": 647125.42153709
   }
  },
  "change_7d": {
-  "BTC": -0.04778988143120097,
-  "ETH": -0.014145192004712688,
-  "SOL": -0.0341939986043266
+  "BTC": -0.027432141651379145,
+  "ETH": 0.03959564843338063,
+  "SOL": -0.0001759633996128455
  },
  "sentiment": {
-  "score": 29.5,
+  "score": 31.0,
   "label": "Fear",
   "components": {
    "fng": 10.0,
-   "momentum": 38.05252964219976,
+   "momentum": 43.141964587155215,
    "crowding": 63.6875
   },
   "weights": {
@@ -54,22 +54,50 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2132212845.69722,
-   "premium": -0.0004609635
+   "oi_usd": 2233027502.86528,
+   "premium": -0.0003064732
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1055872808.6207992,
-   "premium": -0.000484161
+   "oi_usd": 1139780343.8669195,
+   "premium": -0.0002402723
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 265309433.632184,
-   "premium": -0.0006558748
+   "oi_usd": 278653192.0227998,
+   "premium": -0.0001919386
   }
  },
- "items_24h": 56,
+ "items_24h": 44,
  "top_items": [
+  {
+   "id": "69c4640e8d55300f",
+   "ts": 1797602400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "0f6d24d770e46fe7",
+   "ts": 1797601800,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "regulation"
+   ]
+  },
   {
    "id": "31a0f67b9a2d9627",
    "ts": 1797588000,
@@ -196,45 +224,18 @@
    ]
   },
   {
-   "id": "9197cde37bd8698f",
-   "ts": 1797523325,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
-   "domain": "White House",
-   "org": "White House",
+   "id": "b3010038e9e54d7b",
+   "ts": 1797613724,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "domain": "Decrypt",
+   "org": "Decrypt",
    "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "657db3d308b5e142",
-   "ts": 1797523200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "domain": "Federal Reserve",
-   "org": "Federal Reserve",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "8bfcff3c68583960",
-   "ts": 1797523200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-   "domain": "Federal Reserve",
-   "org": "Federal Reserve",
-   "tags": [
-    "macro"
+    "crypto",
+    "BTC"
    ]
   }
  ],
@@ -267,7 +268,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "CFTC": {
    "ok": true,
@@ -275,11 +276,11 @@
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "European Central Bank": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "Bank of England": {
    "ok": true,
@@ -311,7 +312,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 35
+   "n": 36
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
@@ -325,7 +326,7 @@
   "Reddit r/Bitcoin": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 429: Too Many Requests"
+   "err": "HTTP Error 404: Not Found"
   }
  }
 }
