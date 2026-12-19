@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-19T13:59:55Z",
- "generated_ts": 1797688795,
+ "generated_at": "2026-12-19T18:14:25Z",
+ "generated_ts": 1797704065,
  "prices": {
   "BTC": {
-   "p": 47270.7,
+   "p": 46692.3,
    "o": 45700.1,
    "h": 47445.4,
-   "l": 43940.6,
-   "v": 5108.66818436
+   "l": 45422.0,
+   "v": 4229.26259701
   },
   "ETH": {
-   "p": 1562.49,
+   "p": 1536.14,
    "o": 1514.6,
    "h": 1588.5,
-   "l": 1423.48,
-   "v": 56944.55178943
+   "l": 1489.15,
+   "v": 47552.992984
   },
   "SOL": {
-   "p": 60.28,
+   "p": 59.48,
    "o": 57.69,
-   "h": 60.6,
-   "l": 54.71,
-   "v": 852272.22833446
+   "h": 60.66,
+   "l": 57.03,
+   "v": 482283.0476941
   }
  },
  "change_7d": {
-  "BTC": -0.011702974611674619,
-  "ETH": 0.06605473281921788,
-  "SOL": 0.03971680193403565
+  "BTC": -0.013724910219067165,
+  "ETH": 0.06798638358374234,
+  "SOL": 0.04329004329004329
  },
  "sentiment": {
-  "score": 32.4,
+  "score": 32.7,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 47.074256347081345,
-   "crowding": 60.5708015
+   "momentum": 46.56877244523321,
+   "crowding": 62.5220915
   },
   "weights": {
    "fng": 0.35,
@@ -53,22 +53,22 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2225257663.910988,
-   "premium": -0.0004650868
+   "funding_h": 1.16208e-05,
+   "oi_usd": 2197072737.882264,
+   "premium": -0.0004365747
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1229509103.9267998,
-   "premium": -0.0002110879
+   "funding_h": 1.04466e-05,
+   "oi_usd": 1166169867.7714803,
+   "premium": -0.0004813509
   },
   "SOL": {
-   "funding_h": 3.9611e-06,
-   "oi_usd": 283276750.3318,
-   "premium": -0.000397911
+   "funding_h": 1.22397e-05,
+   "oi_usd": 276630881.93560016,
+   "premium": -0.0005039899
   }
  },
- "items_24h": 21,
+ "items_24h": 18,
  "top_items": [
   {
    "id": "1297040a99c3771a",
@@ -121,18 +121,30 @@
    "tags": []
   },
   {
-   "id": "69c4640e8d55300f",
-   "ts": 1797602400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
+   "id": "7559e333d6f3412b",
+   "ts": 1797692463,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+   "domain": "Decrypt",
+   "org": "Decrypt",
    "tags": [
-    "macro"
+    "crypto"
    ]
+  },
+  {
+   "id": "494833e9a3a9ab1c",
+   "ts": 1797692400,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+   "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": []
   },
   {
    "id": "7f14cd0857925d23",
@@ -218,21 +230,6 @@
    "domain": "Cointelegraph",
    "org": "Cointelegraph",
    "tags": []
-  },
-  {
-   "id": "1e475403ede579a3",
-   "ts": 1797628162,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -255,7 +252,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 28
+   "n": 26
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
