@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-19T18:14:25Z",
- "generated_ts": 1797704065,
+ "generated_at": "2026-12-19T21:59:12Z",
+ "generated_ts": 1797717552,
  "prices": {
   "BTC": {
-   "p": 46692.3,
+   "p": 47178.9,
    "o": 45700.1,
    "h": 47445.4,
-   "l": 45422.0,
-   "v": 4229.26259701
+   "l": 45502.3,
+   "v": 3732.26347211
   },
   "ETH": {
-   "p": 1536.14,
+   "p": 1560.59,
    "o": 1514.6,
    "h": 1588.5,
-   "l": 1489.15,
-   "v": 47552.992984
+   "l": 1507.98,
+   "v": 42986.5107977
   },
   "SOL": {
-   "p": 59.48,
+   "p": 60.36,
    "o": 57.69,
    "h": 60.66,
-   "l": 57.03,
-   "v": 482283.0476941
+   "l": 57.52,
+   "v": 475252.65844699
   }
  },
  "change_7d": {
-  "BTC": -0.013724910219067165,
-  "ETH": 0.06798638358374234,
-  "SOL": 0.04329004329004329
+  "BTC": -0.01759149251848481,
+  "ETH": 0.05882151843343177,
+  "SOL": 0.04140570633263749
  },
  "sentiment": {
-  "score": 32.7,
+  "score": 28.9,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 46.56877244523321,
-   "crowding": 62.5220915
+   "momentum": 45.6021268703788,
+   "news_tone": 11.216666666666669,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -50,25 +51,25 @@
   "label": "Extreme Fear",
   "ts": 1797638400
  },
- "news_tone_24h": null,
+ "news_tone_24h": -2.327,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.16208e-05,
-   "oi_usd": 2197072737.882264,
-   "premium": -0.0004365747
+   "funding_h": 1.25e-05,
+   "oi_usd": 2250055106.8326,
+   "premium": -0.0002287321
   },
   "ETH": {
-   "funding_h": 1.04466e-05,
-   "oi_usd": 1166169867.7714803,
-   "premium": -0.0004813509
+   "funding_h": 1.25e-05,
+   "oi_usd": 1198333413.4825199,
+   "premium": -0.0002241363
   },
   "SOL": {
-   "funding_h": 1.22397e-05,
-   "oi_usd": 276630881.93560016,
-   "premium": -0.0005039899
+   "funding_h": 1.25e-05,
+   "oi_usd": 280288951.2521999,
+   "premium": -0.000264848
   }
  },
- "items_24h": 18,
+ "items_24h": 8,
  "top_items": [
   {
    "id": "1297040a99c3771a",
@@ -90,32 +91,6 @@
    "kind": "official",
    "title": "25 America First Wins This Week",
    "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "23c315e3cbccb649",
-   "ts": 1797628359,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "fc9a110a555e0afb",
-   "ts": 1797622783,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
-   "url": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
    "domain": "White House",
    "org": "White House",
    "tags": []
@@ -203,33 +178,6 @@
     "crypto",
     "geo"
    ]
-  },
-  {
-   "id": "8137b0a719088cf4",
-   "ts": 1797629762,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": [
-    "crypto",
-    "geo"
-   ]
-  },
-  {
-   "id": "1aa78b8ed8906818",
-   "ts": 1797629481,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
