@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-19T01:10:27Z",
- "generated_ts": 1797642627,
+ "generated_at": "2026-12-19T07:44:08Z",
+ "generated_ts": 1797666248,
  "prices": {
   "BTC": {
-   "p": 46274.6,
+   "p": 47077.8,
    "o": 45700.1,
-   "h": 46441.6,
+   "h": 47331.7,
    "l": 43772.8,
-   "v": 5630.28839176
+   "v": 5780.71430164
   },
   "ETH": {
-   "p": 1542.62,
+   "p": 1569.44,
    "o": 1514.6,
-   "h": 1567.33,
-   "l": 1413.09,
-   "v": 58596.6951129
+   "h": 1576.64,
+   "l": 1418.08,
+   "v": 60664.33749036
   },
   "SOL": {
-   "p": 58.89,
+   "p": 60.25,
    "o": 57.69,
-   "h": 59.64,
+   "h": 60.36,
    "l": 54.61,
-   "v": 639018.74293357
+   "v": 856799.92665387
   }
  },
  "change_7d": {
-  "BTC": -0.01996932754718774,
-  "ETH": 0.06219772648983808,
-  "SOL": 0.025908537645626884
+  "BTC": -0.01117094536485465,
+  "ETH": 0.07065232268484302,
+  "SOL": 0.037657626533079976
  },
  "sentiment": {
-  "score": 32.5,
+  "score": 33.1,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 45.00766811320307,
+   "momentum": 47.20726365878634,
    "crowding": 63.6875
   },
   "weights": {
@@ -54,22 +54,34 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2213614528.15968,
-   "premium": -0.0001338529
+   "oi_usd": 2230343275.45348,
+   "premium": -0.0002737987
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1234217268.0836802,
-   "premium": 0.0001813213
+   "oi_usd": 1226565317.7880802,
+   "premium": -0.0002547122
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 278491359.4188,
-   "premium": -1.52659e-05
+   "oi_usd": 283337284.50443995,
+   "premium": 9.12023e-05
   }
  },
- "items_24h": 40,
+ "items_24h": 34,
  "top_items": [
+  {
+   "id": "1297040a99c3771a",
+   "ts": 1797646338,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
   {
    "id": "359f299260eaff93",
    "ts": 1797635483,
@@ -165,48 +177,6 @@
    ]
   },
   {
-   "id": "fefca0e533392973",
-   "ts": 1797565200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Change in the Guideline for Money Market Operations",
-   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "cd17b12110276101",
-   "ts": 1797563280,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "0d13c087edafcaa6",
-   "ts": 1797562380,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
    "id": "ffbc1e2f57bdaf9b",
    "ts": 1797637348,
    "source": "news",
@@ -232,6 +202,33 @@
     "crypto",
     "geo"
    ]
+  },
+  {
+   "id": "8137b0a719088cf4",
+   "ts": 1797629762,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto",
+    "geo"
+   ]
+  },
+  {
+   "id": "1aa78b8ed8906818",
+   "ts": 1797629481,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -254,7 +251,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 27
+   "n": 28
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
