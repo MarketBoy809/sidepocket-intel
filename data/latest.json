@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-18T21:50:38Z",
- "generated_ts": 1797630638,
+ "generated_at": "2026-12-19T01:10:27Z",
+ "generated_ts": 1797642627,
  "prices": {
   "BTC": {
-   "p": 45610.5,
-   "o": 44774.6,
-   "h": 45947.0,
+   "p": 46274.6,
+   "o": 45700.1,
+   "h": 46441.6,
    "l": 43772.8,
-   "v": 6022.59586514
+   "v": 5630.28839176
   },
   "ETH": {
-   "p": 1500.17,
-   "o": 1435.43,
-   "h": 1509.99,
+   "p": 1542.62,
+   "o": 1514.6,
+   "h": 1567.33,
    "l": 1413.09,
-   "v": 59329.47427541
+   "v": 58596.6951129
   },
   "SOL": {
-   "p": 57.4,
-   "o": 56.03,
-   "h": 58.03,
+   "p": 58.89,
+   "o": 57.69,
+   "h": 59.64,
    "l": 54.61,
-   "v": 648160.97979085
+   "v": 639018.74293357
   }
  },
  "change_7d": {
-  "BTC": -0.018051370323552335,
-  "ETH": 0.04338134908472874,
-  "SOL": 0.022495982860203628
+  "BTC": -0.01996932754718774,
+  "ETH": 0.06219772648983808,
+  "SOL": 0.025908537645626884
  },
  "sentiment": {
-  "score": 31.6,
+  "score": 32.5,
   "label": "Fear",
   "components": {
-   "fng": 10.0,
-   "momentum": 45.48715741911192,
+   "fng": 12.0,
+   "momentum": 45.00766811320307,
    "crowding": 63.6875
   },
   "weights": {
@@ -46,30 +46,68 @@
   }
  },
  "fear_greed": {
-  "value": 10,
+  "value": 12,
   "label": "Extreme Fear",
-  "ts": 1797552000
+  "ts": 1797638400
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2191320000.04294,
-   "premium": -0.0002102469
+   "oi_usd": 2213614528.15968,
+   "premium": -0.0001338529
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1163049726.6178,
-   "premium": -0.0002797166
+   "oi_usd": 1234217268.0836802,
+   "premium": 0.0001813213
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 275888194.35840005,
-   "premium": -0.0004455925
+   "oi_usd": 278491359.4188,
+   "premium": -1.52659e-05
   }
  },
  "items_24h": 40,
  "top_items": [
+  {
+   "id": "359f299260eaff93",
+   "ts": 1797635483,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "25 America First Wins This Week",
+   "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "23c315e3cbccb649",
+   "ts": 1797628359,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "fc9a110a555e0afb",
+   "ts": 1797622783,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
+   "url": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
   {
    "id": "69c4640e8d55300f",
    "ts": 1797602400,
@@ -169,73 +207,30 @@
    ]
   },
   {
-   "id": "e359e9cf0cbd6928",
-   "ts": 1797552000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
-   "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
-   "domain": "BIS",
-   "org": "BIS",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "8137b0a719088cf4",
-   "ts": 1797629762,
+   "id": "ffbc1e2f57bdaf9b",
+   "ts": 1797637348,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": [
-    "crypto",
-    "geo"
-   ]
-  },
-  {
-   "id": "1aa78b8ed8906818",
-   "ts": 1797629481,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+   "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": []
   },
   {
-   "id": "1e475403ede579a3",
-   "ts": 1797628162,
+   "id": "e1591a6fd4520002",
+   "ts": 1797631548,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Binance restricts KuCoin transactions following EU sanctions",
+   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "domain": "Cointelegraph",
    "org": "Cointelegraph",
    "tags": [
     "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "38271a2837b94a40",
-   "ts": 1797626941,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto"
+    "geo"
    ]
   }
  ],
@@ -259,7 +254,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 25
+   "n": 27
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -268,7 +263,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "CFTC": {
    "ok": true,
