@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-20T17:10:16Z",
- "generated_ts": 1797786616,
+ "generated_at": "2026-12-20T21:25:58Z",
+ "generated_ts": 1797801958,
  "prices": {
   "BTC": {
-   "p": 46769.6,
+   "p": 46613.5,
    "o": 47040.6,
    "h": 47445.0,
    "l": 45900.0,
-   "v": 2968.52880279
+   "v": 2845.59952525
   },
   "ETH": {
-   "p": 1544.99,
+   "p": 1547.75,
    "o": 1562.96,
    "h": 1582.49,
    "l": 1481.01,
-   "v": 43553.77475857
+   "v": 37335.53726743
   },
   "SOL": {
-   "p": 60.21,
+   "p": 60.03,
    "o": 60.26,
    "h": 61.52,
    "l": 58.85,
-   "v": 255948.8010618
+   "v": 202980.36492468
   }
  },
  "change_7d": {
-  "BTC": -0.019067257957409958,
-  "ETH": 0.050446094122454495,
-  "SOL": 0.045430809399477794
+  "BTC": -0.028440677527486285,
+  "ETH": 0.04510127816291169,
+  "SOL": 0.03503624439074907
  },
  "sentiment": {
-  "score": 33.1,
+  "score": 32.0,
   "label": "Fear",
   "components": {
    "fng": 13.0,
-   "momentum": 45.23318551064751,
-   "crowding": 63.6875
+   "momentum": 42.88983061812843,
+   "crowding": 61.6610565
   },
   "weights": {
    "fng": 0.35,
@@ -54,33 +54,36 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2188911984.3772,
-   "premium": -0.0002713345
+   "oi_usd": 2157913690.83312,
+   "premium": -0.0003644159
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1151183395.8995643,
-   "premium": -0.0003556073
+   "funding_h": 9.2519e-06,
+   "oi_usd": 1148012963.14146,
+   "premium": -0.0004583573
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 281268812.07414,
-   "premium": -0.0003817427
+   "funding_h": 1.01962e-05,
+   "oi_usd": 280123521.97631997,
+   "premium": -0.0004660453
   }
  },
  "items_24h": 6,
  "top_items": [
   {
-   "id": "619f5ed999ef9e56",
-   "ts": 1797711063,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
-   "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
+   "id": "093007218c03b62c",
+   "ts": 1797793200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
   },
   {
    "id": "5c23c34e31918b8d",
