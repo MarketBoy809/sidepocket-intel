@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-20T11:58:57Z",
- "generated_ts": 1797767937,
+ "generated_at": "2026-12-20T17:10:16Z",
+ "generated_ts": 1797786616,
  "prices": {
   "BTC": {
-   "p": 46471.0,
+   "p": 46769.6,
    "o": 47040.6,
-   "h": 47413.6,
-   "l": 46118.0,
-   "v": 2359.60673095
+   "h": 47445.0,
+   "l": 45900.0,
+   "v": 2968.52880279
   },
   "ETH": {
-   "p": 1550.75,
+   "p": 1544.99,
    "o": 1562.96,
-   "h": 1569.14,
-   "l": 1530.0,
-   "v": 30388.35466013
+   "h": 1582.49,
+   "l": 1481.01,
+   "v": 43553.77475857
   },
   "SOL": {
-   "p": 59.84,
+   "p": 60.21,
    "o": 60.26,
-   "h": 60.66,
+   "h": 61.52,
    "l": 58.85,
-   "v": 226899.42715906
+   "v": 255948.8010618
   }
  },
  "change_7d": {
-  "BTC": -0.02742554598492124,
-  "ETH": 0.05058164818438779,
-  "SOL": 0.03724329968673861
+  "BTC": -0.019067257957409958,
+  "ETH": 0.050446094122454495,
+  "SOL": 0.045430809399477794
  },
  "sentiment": {
-  "score": 30.7,
+  "score": 33.1,
   "label": "Fear",
   "components": {
    "fng": 13.0,
-   "momentum": 43.14361350376969,
-   "crowding": 55.537743500000005
+   "momentum": 45.23318551064751,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -53,22 +53,22 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": -1.0567e-06,
-   "oi_usd": 2134820925.3508801,
-   "premium": -0.000666423
+   "funding_h": 1.25e-05,
+   "oi_usd": 2188911984.3772,
+   "premium": -0.0002713345
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1169684455.4012809,
-   "premium": -0.000431765
+   "oi_usd": 1151183395.8995643,
+   "premium": -0.0003556073
   },
   "SOL": {
-   "funding_h": 3.7286e-06,
-   "oi_usd": 278253394.35228,
-   "premium": -0.0005176588
+   "funding_h": 1.25e-05,
+   "oi_usd": 281268812.07414,
+   "premium": -0.0003817427
   }
  },
- "items_24h": 8,
+ "items_24h": 6,
  "top_items": [
   {
    "id": "619f5ed999ef9e56",
@@ -80,6 +80,33 @@
    "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
    "domain": "White House",
    "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "5c23c34e31918b8d",
+   "ts": 1797778864,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto",
+    "geo"
+   ]
+  },
+  {
+   "id": "7b1d48122731a07a",
+   "ts": 1797775200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "How the fight against financial crime is helping criminals",
+   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
    "tags": []
   },
   {
@@ -121,63 +148,6 @@
    "org": "Cointelegraph",
    "tags": [
     "crypto"
-   ]
-  },
-  {
-   "id": "7559e333d6f3412b",
-   "ts": 1797692463,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "494833e9a3a9ab1c",
-   "ts": 1797692400,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-   "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": []
-  },
-  {
-   "id": "7f14cd0857925d23",
-   "ts": 1797685200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-   "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "77590c29fbaa3981",
-   "ts": 1797683940,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-   "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "BTC",
-    "ETH"
    ]
   }
  ],
