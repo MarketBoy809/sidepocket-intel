@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-20T00:44:41Z",
- "generated_ts": 1797727481,
+ "generated_at": "2026-12-20T06:04:24Z",
+ "generated_ts": 1797746664,
  "prices": {
   "BTC": {
-   "p": 46974.6,
+   "p": 46489.6,
    "o": 47040.6,
    "h": 47445.4,
-   "l": 46058.4,
-   "v": 3498.05692988
+   "l": 46118.0,
+   "v": 2577.48157522
   },
   "ETH": {
-   "p": 1564.03,
+   "p": 1546.64,
    "o": 1562.96,
    "h": 1588.5,
    "l": 1530.0,
-   "v": 36826.19269264
+   "v": 28845.44591313
   },
   "SOL": {
-   "p": 60.19,
+   "p": 59.4,
    "o": 60.26,
    "h": 60.66,
-   "l": 58.73,
-   "v": 448391.73995057
+   "l": 58.85,
+   "v": 240615.99689016
   }
  },
  "change_7d": {
-  "BTC": -0.011788308694885868,
-  "ETH": 0.07225518778940143,
-  "SOL": 0.05552636188474329
+  "BTC": -0.04098532492593888,
+  "ETH": 0.03864906487689733,
+  "SOL": 0.02206516117910707
  },
  "sentiment": {
-  "score": 33.5,
+  "score": 31.3,
   "label": "Fear",
   "components": {
    "fng": 13.0,
-   "momentum": 47.05292282627853,
-   "crowding": 63.4604335
+   "momentum": 39.75366876851528,
+   "crowding": 62.8427075
   },
   "weights": {
    "fng": 0.35,
@@ -53,22 +53,22 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2253992147.7294044,
-   "premium": -0.0002552757
+   "funding_h": 1.01855e-05,
+   "oi_usd": 2176950147.55488,
+   "premium": -0.0004082948
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1200969086.32252,
-   "premium": -0.0003769751
+   "oi_usd": 1157834275.6982017,
+   "premium": -0.0002261128
   },
   "SOL": {
-   "funding_h": 1.18779e-05,
-   "oi_usd": 280723946.69455993,
-   "premium": -0.000464846
+   "funding_h": 1.25e-05,
+   "oi_usd": 277070350.34823996,
+   "premium": -0.0002051748
   }
  },
- "items_24h": 6,
+ "items_24h": 5,
  "top_items": [
   {
    "id": "619f5ed999ef9e56",
@@ -78,18 +78,6 @@
    "kind": "official",
    "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
    "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "1297040a99c3771a",
-   "ts": 1797646338,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
    "domain": "White House",
    "org": "White House",
    "tags": []
