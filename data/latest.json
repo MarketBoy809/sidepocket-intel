@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-20T06:04:24Z",
- "generated_ts": 1797746664,
+ "generated_at": "2026-12-20T11:58:57Z",
+ "generated_ts": 1797767937,
  "prices": {
   "BTC": {
-   "p": 46489.6,
+   "p": 46471.0,
    "o": 47040.6,
-   "h": 47445.4,
+   "h": 47413.6,
    "l": 46118.0,
-   "v": 2577.48157522
+   "v": 2359.60673095
   },
   "ETH": {
-   "p": 1546.64,
+   "p": 1550.75,
    "o": 1562.96,
-   "h": 1588.5,
+   "h": 1569.14,
    "l": 1530.0,
-   "v": 28845.44591313
+   "v": 30388.35466013
   },
   "SOL": {
-   "p": 59.4,
+   "p": 59.84,
    "o": 60.26,
    "h": 60.66,
    "l": 58.85,
-   "v": 240615.99689016
+   "v": 226899.42715906
   }
  },
  "change_7d": {
-  "BTC": -0.04098532492593888,
-  "ETH": 0.03864906487689733,
-  "SOL": 0.02206516117910707
+  "BTC": -0.02742554598492124,
+  "ETH": 0.05058164818438779,
+  "SOL": 0.03724329968673861
  },
  "sentiment": {
-  "score": 31.3,
+  "score": 30.7,
   "label": "Fear",
   "components": {
    "fng": 13.0,
-   "momentum": 39.75366876851528,
-   "crowding": 62.8427075
+   "momentum": 43.14361350376969,
+   "crowding": 55.537743500000005
   },
   "weights": {
    "fng": 0.35,
@@ -53,22 +53,22 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.01855e-05,
-   "oi_usd": 2176950147.55488,
-   "premium": -0.0004082948
+   "funding_h": -1.0567e-06,
+   "oi_usd": 2134820925.3508801,
+   "premium": -0.000666423
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1157834275.6982017,
-   "premium": -0.0002261128
+   "oi_usd": 1169684455.4012809,
+   "premium": -0.000431765
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 277070350.34823996,
-   "premium": -0.0002051748
+   "funding_h": 3.7286e-06,
+   "oi_usd": 278253394.35228,
+   "premium": -0.0005176588
   }
  },
- "items_24h": 5,
+ "items_24h": 8,
  "top_items": [
   {
    "id": "619f5ed999ef9e56",
@@ -81,6 +81,47 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
+  },
+  {
+   "id": "1db84aa4bf546f44",
+   "ts": 1797767580,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
+  },
+  {
+   "id": "a29103c3ed700016",
+   "ts": 1797757500,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
+    "ETH"
+   ]
+  },
+  {
+   "id": "7c74eb3890a72eb9",
+   "ts": 1797752580,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto"
+   ]
   },
   {
    "id": "7559e333d6f3412b",

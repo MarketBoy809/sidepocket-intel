@@ -403,3 +403,4 @@
 {"t":1797717552,"score":28.9,"comp":{"fng":12.0,"momentum":45.6,"news_tone":11.2,"crowding":63.7},"px":{"BTC":47178.9,"ETH":1560.59,"SOL":60.36},"n_new":0}
 {"t":1797727481,"score":33.5,"comp":{"fng":13.0,"momentum":47.1,"crowding":63.5},"px":{"BTC":46974.6,"ETH":1564.03,"SOL":60.19},"n_new":1}
 {"t":1797746664,"score":31.3,"comp":{"fng":13.0,"momentum":39.8,"crowding":62.8},"px":{"BTC":46489.6,"ETH":1546.64,"SOL":59.4},"n_new":0}
+{"t":1797767937,"score":30.7,"comp":{"fng":13.0,"momentum":43.1,"crowding":55.5},"px":{"BTC":46471.0,"ETH":1550.75,"SOL":59.84},"n_new":3}
