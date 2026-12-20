@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-19T21:59:12Z",
- "generated_ts": 1797717552,
+ "generated_at": "2026-12-20T00:44:41Z",
+ "generated_ts": 1797727481,
  "prices": {
   "BTC": {
-   "p": 47178.9,
-   "o": 45700.1,
+   "p": 46974.6,
+   "o": 47040.6,
    "h": 47445.4,
-   "l": 45502.3,
-   "v": 3732.26347211
+   "l": 46058.4,
+   "v": 3498.05692988
   },
   "ETH": {
-   "p": 1560.59,
-   "o": 1514.6,
+   "p": 1564.03,
+   "o": 1562.96,
    "h": 1588.5,
-   "l": 1507.98,
-   "v": 42986.5107977
+   "l": 1530.0,
+   "v": 36826.19269264
   },
   "SOL": {
-   "p": 60.36,
-   "o": 57.69,
+   "p": 60.19,
+   "o": 60.26,
    "h": 60.66,
-   "l": 57.52,
-   "v": 475252.65844699
+   "l": 58.73,
+   "v": 448391.73995057
   }
  },
  "change_7d": {
-  "BTC": -0.01759149251848481,
-  "ETH": 0.05882151843343177,
-  "SOL": 0.04140570633263749
+  "BTC": -0.011788308694885868,
+  "ETH": 0.07225518778940143,
+  "SOL": 0.05552636188474329
  },
  "sentiment": {
-  "score": 28.9,
+  "score": 33.5,
   "label": "Fear",
   "components": {
-   "fng": 12.0,
-   "momentum": 45.6021268703788,
-   "news_tone": 11.216666666666669,
-   "crowding": 63.6875
+   "fng": 13.0,
+   "momentum": 47.05292282627853,
+   "crowding": 63.4604335
   },
   "weights": {
    "fng": 0.35,
@@ -47,30 +46,42 @@
   }
  },
  "fear_greed": {
-  "value": 12,
+  "value": 13,
   "label": "Extreme Fear",
-  "ts": 1797638400
+  "ts": 1797724800
  },
- "news_tone_24h": -2.327,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2250055106.8326,
-   "premium": -0.0002287321
+   "oi_usd": 2253992147.7294044,
+   "premium": -0.0002552757
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1198333413.4825199,
-   "premium": -0.0002241363
+   "oi_usd": 1200969086.32252,
+   "premium": -0.0003769751
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 280288951.2521999,
-   "premium": -0.000264848
+   "funding_h": 1.18779e-05,
+   "oi_usd": 280723946.69455993,
+   "premium": -0.000464846
   }
  },
- "items_24h": 8,
+ "items_24h": 6,
  "top_items": [
+  {
+   "id": "619f5ed999ef9e56",
+   "ts": 1797711063,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
+   "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
   {
    "id": "1297040a99c3771a",
    "ts": 1797646338,
@@ -79,18 +90,6 @@
    "kind": "official",
    "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "359f299260eaff93",
-   "ts": 1797635483,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "25 America First Wins This Week",
-   "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
    "domain": "White House",
    "org": "White House",
    "tags": []
@@ -151,33 +150,6 @@
     "BTC",
     "ETH"
    ]
-  },
-  {
-   "id": "ffbc1e2f57bdaf9b",
-   "ts": 1797637348,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-   "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": []
-  },
-  {
-   "id": "e1591a6fd4520002",
-   "ts": 1797631548,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Binance restricts KuCoin transactions following EU sanctions",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "geo"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -200,7 +172,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 26
+   "n": 27
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
