@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-21T07:10:48Z",
- "generated_ts": 1797837048,
+ "generated_at": "2026-12-21T17:49:10Z",
+ "generated_ts": 1797875350,
  "prices": {
   "BTC": {
-   "p": 45806.1,
+   "p": 44931.4,
    "o": 46404.9,
-   "h": 47445.0,
-   "l": 45161.8,
-   "v": 3678.05127189
+   "h": 46953.7,
+   "l": 44569.1,
+   "v": 4586.86446889
   },
   "ETH": {
-   "p": 1517.49,
+   "p": 1480.48,
    "o": 1540.41,
-   "h": 1582.49,
-   "l": 1481.01,
-   "v": 52750.47537415
+   "h": 1557.49,
+   "l": 1466.51,
+   "v": 47220.34458021
   },
   "SOL": {
-   "p": 59.14,
+   "p": 57.28,
    "o": 59.45,
-   "h": 61.52,
-   "l": 58.34,
-   "v": 260548.59978957
+   "h": 60.58,
+   "l": 57.07,
+   "v": 321664.00954848
   }
  },
  "change_7d": {
-  "BTC": -0.034033821761207186,
-  "ETH": 0.023320744537361854,
-  "SOL": 0.02299049265341397
+  "BTC": -0.03478955950071641,
+  "ETH": 0.024331270034265523,
+  "SOL": 0.008401890425345648
  },
  "sentiment": {
-  "score": 30.2,
+  "score": 32.2,
   "label": "Fear",
   "components": {
    "fng": 14.0,
-   "momentum": 41.491544559698205,
-   "crowding": 53.123013
+   "momentum": 41.3026101248209,
+   "crowding": 62.304369
   },
   "weights": {
    "fng": 0.35,
@@ -53,23 +53,79 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": -2.0852e-06,
-   "oi_usd": 2096546794.8328,
-   "premium": -0.0005038926
+   "funding_h": 1.25e-05,
+   "oi_usd": 2231870552.9703445,
+   "premium": -0.0001400738
   },
   "ETH": {
-   "funding_h": 1.1014e-05,
-   "oi_usd": 1106495881.03706,
-   "premium": -0.0004608902
+   "funding_h": 1.25e-05,
+   "oi_usd": 1071498589.3416591,
+   "premium": -0.0005195787
   },
   "SOL": {
-   "funding_h": -3.726e-07,
-   "oi_usd": 270814820.0045399,
-   "premium": -0.0005575078
+   "funding_h": 8.7106e-06,
+   "oi_usd": 266978480.7731403,
+   "premium": -0.0003314435
   }
  },
- "items_24h": 20,
+ "items_24h": 44,
  "top_items": [
+  {
+   "id": "49d5011964154fd8",
+   "ts": 1797858015,
+   "source": "institution",
+   "group": "institution",
+   "kind": "official",
+   "title": "8-K - Current report",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/0001193125-26-504333-index.htm",
+   "domain": "Strategy (MSTR) filings",
+   "org": "Strategy (MSTR) filings",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "ad42552bba194545",
+   "ts": 1797856719,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Minutes of the Money Market Committee meeting – December 2026",
+   "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "462ec4034e1b3a5a",
+   "ts": 1797850800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "6f91ca6b1bbdd336",
+   "ts": 1797850800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "3f19863eadd8cd39",
    "ts": 1797818400,
@@ -111,6 +167,20 @@
    "tags": []
   },
   {
+   "id": "04e12cdd669f966b",
+   "ts": 1797811200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
    "id": "5efd81cff8473748",
    "ts": 1797810600,
    "source": "central_bank",
@@ -139,99 +209,31 @@
    ]
   },
   {
-   "id": "282b3ac57f737790",
-   "ts": 1797833700,
+   "id": "16e2c0323462d68a",
+   "ts": 1797874976,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "The AI productivity drag",
-   "url": "https://www.businesstimes.com.sg/opinion-features/ai-productivity-drag",
-   "domain": "businesstimes.com.sg",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "aa940cf39eff9b6f",
-   "ts": 1797833700,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Gold , silver prices today , 21 December : Check retail rates of 24K , 22K , 18K gold , 999 fine silver Chennai , Mumbai , Delhi",
-   "url": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-21-dec-retail-rate-city-chennai-mumbai-delhi-bangalore-coimbatore-kolkata-11797825411206.html",
-   "domain": "livemint.com",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "0dd1dc4b5de44663",
-   "ts": 1797832605,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
-   "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "geo"
-   ]
-  },
-  {
-   "id": "c84e409f827e2ad9",
-   "ts": 1797831266,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-   "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": []
-  },
-  {
-   "id": "c3a7477066d7ffe9",
-   "ts": 1797830201,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "0f6e5f6148266cf3",
-   "ts": 1797825123,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "domain": "Cointelegraph",
    "org": "Cointelegraph",
    "tags": [
     "crypto",
-    "institution",
+    "geo",
     "BTC"
    ]
   },
   {
-   "id": "ec7259f085447cc2",
-   "ts": 1797816723,
+   "id": "81f5db7b33014014",
+   "ts": 1797872463,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-   "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+   "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+   "domain": "Decrypt",
+   "org": "Decrypt",
    "tags": []
   }
  ],
@@ -264,11 +266,11 @@
   },
   "SEC": {
    "ok": true,
-   "n": 5
+   "n": 4
   },
   "CFTC": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "Federal Reserve": {
    "ok": true,
@@ -276,15 +278,15 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 6
+   "n": 7
   },
   "Bank of England": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "BIS": {
    "ok": true,
@@ -308,7 +310,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 37
+   "n": 35
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
