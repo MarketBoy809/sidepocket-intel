@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-21T01:07:28Z",
- "generated_ts": 1797815248,
+ "generated_at": "2026-12-21T07:10:48Z",
+ "generated_ts": 1797837048,
  "prices": {
   "BTC": {
-   "p": 45818.5,
+   "p": 45806.1,
    "o": 46404.9,
    "h": 47445.0,
-   "l": 45688.0,
-   "v": 3362.25205675
+   "l": 45161.8,
+   "v": 3678.05127189
   },
   "ETH": {
-   "p": 1514.81,
+   "p": 1517.49,
    "o": 1540.41,
    "h": 1582.49,
    "l": 1481.01,
-   "v": 47459.77908242
+   "v": 52750.47537415
   },
   "SOL": {
-   "p": 58.65,
+   "p": 59.14,
    "o": 59.45,
    "h": 61.52,
    "l": 58.34,
-   "v": 270914.66932246
+   "v": 260548.59978957
   }
  },
  "change_7d": {
-  "BTC": -0.036426134850730686,
-  "ETH": 0.03199278653848765,
-  "SOL": 0.02120632713366937
+  "BTC": -0.034033821761207186,
+  "ETH": 0.023320744537361854,
+  "SOL": 0.02299049265341397
  },
  "sentiment": {
-  "score": 31.2,
+  "score": 30.2,
   "label": "Fear",
   "components": {
    "fng": 14.0,
-   "momentum": 40.89346628731733,
-   "crowding": 58.4833665
+   "momentum": 41.491544559698205,
+   "crowding": 53.123013
   },
   "weights": {
    "fng": 0.35,
@@ -53,23 +53,63 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.0194e-06,
-   "oi_usd": 2065467137.97536,
-   "premium": -0.0003445193
+   "funding_h": -2.0852e-06,
+   "oi_usd": 2096546794.8328,
+   "premium": -0.0005038926
   },
   "ETH": {
-   "funding_h": 1.13387e-05,
-   "oi_usd": 1105633553.4165606,
-   "premium": -6.595e-05
+   "funding_h": 1.1014e-05,
+   "oi_usd": 1106495881.03706,
+   "premium": -0.0004608902
   },
   "SOL": {
-   "funding_h": 1.0884e-05,
-   "oi_usd": 267896913.69352007,
-   "premium": -0.0001396815
+   "funding_h": -3.726e-07,
+   "oi_usd": 270814820.0045399,
+   "premium": -0.0005575078
   }
  },
- "items_24h": 10,
+ "items_24h": 20,
  "top_items": [
+  {
+   "id": "3f19863eadd8cd39",
+   "ts": 1797818400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "1271353df5d420f7",
+   "ts": 1797818400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "885c7364026e3f73",
+   "ts": 1797817366,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Presidential Message on the Seventh Birthday of the United States Space Force",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
   {
    "id": "5efd81cff8473748",
    "ts": 1797810600,
@@ -99,117 +139,100 @@
    ]
   },
   {
-   "id": "276bd01a30c5e6b9",
-   "ts": 1797812522,
+   "id": "282b3ac57f737790",
+   "ts": 1797833700,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
-   "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+   "title": "The AI productivity drag",
+   "url": "https://www.businesstimes.com.sg/opinion-features/ai-productivity-drag",
+   "domain": "businesstimes.com.sg",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "aa940cf39eff9b6f",
+   "ts": 1797833700,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Gold , silver prices today , 21 December : Check retail rates of 24K , 22K , 18K gold , 999 fine silver Chennai , Mumbai , Delhi",
+   "url": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-21-dec-retail-rate-city-chennai-mumbai-delhi-bangalore-coimbatore-kolkata-11797825411206.html",
+   "domain": "livemint.com",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "0dd1dc4b5de44663",
+   "ts": 1797832605,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+   "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
    "domain": "CoinDesk",
    "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "0b0dc3d0e73c02a0",
-   "ts": 1797805287,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-   "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "regulation"
-   ]
-  },
-  {
-   "id": "093007218c03b62c",
-   "ts": 1797793200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "5c23c34e31918b8d",
-   "ts": 1797778864,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-   "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-   "domain": "Decrypt",
-   "org": "Decrypt",
    "tags": [
     "crypto",
     "geo"
    ]
   },
   {
-   "id": "7b1d48122731a07a",
-   "ts": 1797775200,
+   "id": "c84e409f827e2ad9",
+   "ts": 1797831266,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "How the fight against financial crime is helping criminals",
-   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+   "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": []
   },
   {
-   "id": "1db84aa4bf546f44",
-   "ts": 1797767580,
+   "id": "c3a7477066d7ffe9",
+   "ts": 1797830201,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": []
+   "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
   },
   {
-   "id": "a29103c3ed700016",
-   "ts": 1797757500,
+   "id": "0f6e5f6148266cf3",
+   "ts": 1797825123,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "domain": "Cointelegraph",
    "org": "Cointelegraph",
    "tags": [
     "crypto",
-    "ETH"
+    "institution",
+    "BTC"
    ]
   },
   {
-   "id": "7c74eb3890a72eb9",
-   "ts": 1797752580,
+   "id": "ec7259f085447cc2",
+   "ts": 1797816723,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "domain": "Cointelegraph",
    "org": "Cointelegraph",
-   "tags": [
-    "crypto"
-   ]
+   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -232,7 +255,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 27
+   "n": 28
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -261,7 +284,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "BIS": {
    "ok": true,
