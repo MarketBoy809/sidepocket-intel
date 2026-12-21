@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-20T21:25:58Z",
- "generated_ts": 1797801958,
+ "generated_at": "2026-12-21T01:07:28Z",
+ "generated_ts": 1797815248,
  "prices": {
   "BTC": {
-   "p": 46613.5,
-   "o": 47040.6,
+   "p": 45818.5,
+   "o": 46404.9,
    "h": 47445.0,
-   "l": 45900.0,
-   "v": 2845.59952525
+   "l": 45688.0,
+   "v": 3362.25205675
   },
   "ETH": {
-   "p": 1547.75,
-   "o": 1562.96,
+   "p": 1514.81,
+   "o": 1540.41,
    "h": 1582.49,
    "l": 1481.01,
-   "v": 37335.53726743
+   "v": 47459.77908242
   },
   "SOL": {
-   "p": 60.03,
-   "o": 60.26,
+   "p": 58.65,
+   "o": 59.45,
    "h": 61.52,
-   "l": 58.85,
-   "v": 202980.36492468
+   "l": 58.34,
+   "v": 270914.66932246
   }
  },
  "change_7d": {
-  "BTC": -0.028440677527486285,
-  "ETH": 0.04510127816291169,
-  "SOL": 0.03503624439074907
+  "BTC": -0.036426134850730686,
+  "ETH": 0.03199278653848765,
+  "SOL": 0.02120632713366937
  },
  "sentiment": {
-  "score": 32.0,
+  "score": 31.2,
   "label": "Fear",
   "components": {
-   "fng": 13.0,
-   "momentum": 42.88983061812843,
-   "crowding": 61.6610565
+   "fng": 14.0,
+   "momentum": 40.89346628731733,
+   "crowding": 58.4833665
   },
   "weights": {
    "fng": 0.35,
@@ -46,30 +46,88 @@
   }
  },
  "fear_greed": {
-  "value": 13,
+  "value": 14,
   "label": "Extreme Fear",
-  "ts": 1797724800
+  "ts": 1797811200
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2157913690.83312,
-   "premium": -0.0003644159
+   "funding_h": 1.0194e-06,
+   "oi_usd": 2065467137.97536,
+   "premium": -0.0003445193
   },
   "ETH": {
-   "funding_h": 9.2519e-06,
-   "oi_usd": 1148012963.14146,
-   "premium": -0.0004583573
+   "funding_h": 1.13387e-05,
+   "oi_usd": 1105633553.4165606,
+   "premium": -6.595e-05
   },
   "SOL": {
-   "funding_h": 1.01962e-05,
-   "oi_usd": 280123521.97631997,
-   "premium": -0.0004660453
+   "funding_h": 1.0884e-05,
+   "oi_usd": 267896913.69352007,
+   "premium": -0.0001396815
   }
  },
- "items_24h": 6,
+ "items_24h": 10,
  "top_items": [
+  {
+   "id": "5efd81cff8473748",
+   "ts": 1797810600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Statistics on Securities Financing Transactions in Japan",
+   "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "bd140c556a1b03eb",
+   "ts": 1797804783,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "276bd01a30c5e6b9",
+   "ts": 1797812522,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+   "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
+   "id": "0b0dc3d0e73c02a0",
+   "ts": 1797805287,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+   "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto",
+    "regulation"
+   ]
+  },
   {
    "id": "093007218c03b62c",
    "ts": 1797793200,
@@ -203,7 +261,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 10
+   "n": 8
   },
   "BIS": {
    "ok": true,
