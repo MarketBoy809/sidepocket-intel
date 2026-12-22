@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-22T07:28:45Z",
- "generated_ts": 1797924525,
+ "generated_at": "2026-12-22T15:45:59Z",
+ "generated_ts": 1797954359,
  "prices": {
   "BTC": {
-   "p": 44814.0,
+   "p": 45536.0,
    "o": 44997.8,
-   "h": 46047.5,
+   "h": 45854.5,
    "l": 44422.6,
-   "v": 5176.99173864
+   "v": 4718.54638682
   },
   "ETH": {
-   "p": 1450.0,
+   "p": 1474.9,
    "o": 1485.77,
-   "h": 1523.37,
+   "h": 1513.61,
    "l": 1445.28,
-   "v": 49642.71373842
+   "v": 52800.98817047
   },
   "SOL": {
-   "p": 56.8,
+   "p": 57.63,
    "o": 57.97,
-   "h": 59.17,
+   "h": 58.26,
    "l": 56.41,
-   "v": 388697.48704879
+   "v": 343348.76279758
   }
  },
  "change_7d": {
-  "BTC": 0.02643053125656469,
-  "ETH": 0.07245190037771486,
-  "SOL": 0.03469052400949422
+  "BTC": 0.009352641199825018,
+  "ETH": 0.0603695329713849,
+  "SOL": 0.03262233375156839
  },
  "sentiment": {
-  "score": 35.5,
+  "score": 37.7,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 56.60763281414117,
-   "news_tone": 47.91666666666667,
-   "crowding": 49.8887845
+   "momentum": 52.33816029995626,
+   "news_tone": 54.96666666666666,
+   "crowding": 61.0375635
   },
   "weights": {
    "fng": 0.35,
@@ -51,26 +51,68 @@
   "label": "Extreme Fear",
   "ts": 1797897600
  },
- "news_tone_24h": -0.125,
+ "news_tone_24h": 0.298,
  "derivatives": {
   "BTC": {
-   "funding_h": -2.5841e-06,
-   "oi_usd": 2102195812.8406,
-   "premium": -0.0006529932
+   "funding_h": 1.25e-05,
+   "oi_usd": 2126879239.00608,
+   "premium": -0.0002193319
   },
   "ETH": {
-   "funding_h": 1.05204e-05,
-   "oi_usd": 1022588054.5785991,
-   "premium": -0.0002962187
+   "funding_h": 9.1099e-06,
+   "oi_usd": 1026814674.60616,
+   "premium": -0.0001421897
   },
   "SOL": {
-   "funding_h": -8.241e-06,
-   "oi_usd": 268916133.2479999,
-   "premium": -0.000632967
+   "funding_h": 8.63e-06,
+   "oi_usd": 274124033.8816001,
+   "premium": -0.0001386362
   }
  },
- "items_24h": 90,
+ "items_24h": 92,
  "top_items": [
+  {
+   "id": "199b89d492cf0b5d",
+   "ts": 1797951617,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+   "domain": "CFTC",
+   "org": "CFTC",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "c978cb5cbb859c02",
+   "ts": 1797930600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Bank of England statement: Persia International Bank Plc",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "cc7ea3631d6b606e",
+   "ts": 1797926400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Japanese Government Bonds Held by the Bank of Japan",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "955a75fcd634b29d",
    "ts": 1797915600,
@@ -86,6 +128,20 @@
    ]
   },
   {
+   "id": "cca12182e804bae3",
+   "ts": 1797915600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Indicators for Core CPI",
+   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
    "id": "82a69ba3c8218a51",
    "ts": 1797901200,
    "source": "central_bank",
@@ -93,6 +149,20 @@
    "kind": "official",
    "title": "Bank of Japan Accounts (December 20)",
    "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "669b38a37a94871c",
+   "ts": 1797901200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Bank of Japan Accounts (December 20)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
    "domain": "Bank of Japan",
    "org": "Bank of Japan",
    "tags": [
@@ -162,87 +232,17 @@
    "tags": [
     "regulation"
    ]
-  },
-  {
-   "id": "49d5011964154fd8",
-   "ts": 1797858015,
-   "source": "institution",
-   "group": "institution",
-   "kind": "official",
-   "title": "8-K - Current report",
-   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/0001193125-26-504333-index.htm",
-   "domain": "Strategy (MSTR) filings",
-   "org": "Strategy (MSTR) filings",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "ad42552bba194545",
-   "ts": 1797856719,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Minutes of the Money Market Committee meeting – December 2026",
-   "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "462ec4034e1b3a5a",
-   "ts": 1797850800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "6f91ca6b1bbdd336",
-   "ts": 1797850800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "9701f47074f4cfa7",
-   "ts": 1797921000,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin Is About to Break One of Its Oldest Market Patterns",
-   "url": "https://bravenewcoin.com/insights/bitcoin-is-about-to-break-one-of-its-oldest-market-patterns",
-   "domain": "bravenewcoin.com",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 38
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -267,7 +267,7 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 2
+   "n": 3
   },
   "Federal Reserve": {
    "ok": true,
@@ -279,11 +279,11 @@
   },
   "Bank of England": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 9
+   "n": 10
   },
   "BIS": {
    "ok": true,
