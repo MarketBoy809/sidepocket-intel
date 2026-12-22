@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-22T15:45:59Z",
- "generated_ts": 1797954359,
+ "generated_at": "2026-12-22T21:23:03Z",
+ "generated_ts": 1797974583,
  "prices": {
   "BTC": {
-   "p": 45536.0,
+   "p": 47640.4,
    "o": 44997.8,
-   "h": 45854.5,
-   "l": 44422.6,
-   "v": 4718.54638682
+   "h": 47656.5,
+   "l": 44595.8,
+   "v": 5765.35617317
   },
   "ETH": {
-   "p": 1474.9,
+   "p": 1535.44,
    "o": 1485.77,
-   "h": 1513.61,
+   "h": 1536.4,
    "l": 1445.28,
-   "v": 52800.98817047
+   "v": 62695.74079047
   },
   "SOL": {
-   "p": 57.63,
+   "p": 60.5,
    "o": 57.97,
-   "h": 58.26,
+   "h": 60.5,
    "l": 56.41,
-   "v": 343348.76279758
+   "v": 464586.23357185
   }
  },
  "change_7d": {
-  "BTC": 0.009352641199825018,
-  "ETH": 0.0603695329713849,
-  "SOL": 0.03262233375156839
+  "BTC": 0.03608033007431157,
+  "ETH": 0.0867258151941347,
+  "SOL": 0.07317073170731717
  },
  "sentiment": {
-  "score": 37.7,
+  "score": 39.3,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 52.33816029995626,
-   "news_tone": 54.96666666666666,
-   "crowding": 61.0375635
+   "momentum": 59.020082518577894,
+   "news_tone": 52.083333333333336,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -51,26 +51,89 @@
   "label": "Extreme Fear",
   "ts": 1797897600
  },
- "news_tone_24h": 0.298,
+ "news_tone_24h": 0.125,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2126879239.00608,
-   "premium": -0.0002193319
+   "oi_usd": 2318973093.1668,
+   "premium": -7.7567e-05
   },
   "ETH": {
-   "funding_h": 9.1099e-06,
-   "oi_usd": 1026814674.60616,
-   "premium": -0.0001421897
+   "funding_h": 1.25e-05,
+   "oi_usd": 1111685136.268698,
+   "premium": -0.0002667517
   },
   "SOL": {
-   "funding_h": 8.63e-06,
-   "oi_usd": 274124033.8816001,
-   "premium": -0.0001386362
+   "funding_h": 1.25e-05,
+   "oi_usd": 291063964.73543996,
+   "premium": -0.0002757596
   }
  },
  "items_24h": 92,
  "top_items": [
+  {
+   "id": "e3111e7fc206cbc9",
+   "ts": 1797892085,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP",
+   "url": "https://truthsocial.com/@realDonaldTrump/117826655702262998",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 27775
+  },
+  {
+   "id": "f15598c772c43dad",
+   "ts": 1797957879,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of ph",
+   "url": "https://truthsocial.com/@realDonaldTrump/117830967571222140",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 12538
+  },
+  {
+   "id": "17f82eb5f4105e90",
+   "ts": 1797960663,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it's worth or, Venezuela, which was a Complete and Total Victory, and which War has be",
+   "url": "https://truthsocial.com/@realDonaldTrump/117831150056298432",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 11393
+  },
+  {
+   "id": "66611bd9136c314e",
+   "ts": 1797972173,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "CFTC Highlights 2026 Accomplishments",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9341-26",
+   "domain": "CFTC",
+   "org": "CFTC",
+   "tags": [
+    "regulation"
+   ]
+  },
   {
    "id": "199b89d492cf0b5d",
    "ts": 1797951617,
@@ -180,58 +243,6 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
-  },
-  {
-   "id": "7cd403c3fe8a8501",
-   "ts": 1797888560,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "d531088ef6edefd4",
-   "ts": 1797886800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-   "domain": "Federal Reserve",
-   "org": "Federal Reserve",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "6b9380d161e77b66",
-   "ts": 1797885005,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!",
-   "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "2465c25568b0fac9",
-   "ts": 1797871961,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-   "domain": "SEC",
-   "org": "SEC",
-   "tags": [
-    "regulation"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -254,7 +265,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 25
+   "n": 20
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -263,7 +274,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 5
+   "n": 4
   },
   "CFTC": {
    "ok": true,
@@ -311,7 +322,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 0
+   "n": 26
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
