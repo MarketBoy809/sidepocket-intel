@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-22T00:22:52Z",
- "generated_ts": 1797898972,
+ "generated_at": "2026-12-22T07:28:45Z",
+ "generated_ts": 1797924525,
  "prices": {
   "BTC": {
-   "p": 44940.5,
+   "p": 44814.0,
    "o": 44997.8,
-   "h": 46272.6,
+   "h": 46047.5,
    "l": 44422.6,
-   "v": 4566.74049704
+   "v": 5176.99173864
   },
   "ETH": {
-   "p": 1482.44,
+   "p": 1450.0,
    "o": 1485.77,
-   "h": 1534.19,
-   "l": 1454.74,
-   "v": 46508.10516933
+   "h": 1523.37,
+   "l": 1445.28,
+   "v": 49642.71373842
   },
   "SOL": {
-   "p": 57.98,
+   "p": 56.8,
    "o": 57.97,
-   "h": 59.45,
-   "l": 56.57,
-   "v": 357788.97454388
+   "h": 59.17,
+   "l": 56.41,
+   "v": 388697.48704879
   }
  },
  "change_7d": {
-  "BTC": -0.015460184287269679,
-  "ETH": 0.07398224715202677,
-  "SOL": 0.03850976177682247
+  "BTC": 0.02643053125656469,
+  "ETH": 0.07245190037771486,
+  "SOL": 0.03469052400949422
  },
  "sentiment": {
-  "score": 32.8,
+  "score": 35.5,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 46.13495392818258,
-   "crowding": 63.6875
+   "momentum": 56.60763281414117,
+   "news_tone": 47.91666666666667,
+   "crowding": 49.8887845
   },
   "weights": {
    "fng": 0.35,
@@ -50,26 +51,54 @@
   "label": "Extreme Fear",
   "ts": 1797897600
  },
- "news_tone_24h": null,
+ "news_tone_24h": -0.125,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2133785593.4892044,
-   "premium": -0.0003778785
+   "funding_h": -2.5841e-06,
+   "oi_usd": 2102195812.8406,
+   "premium": -0.0006529932
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1056810977.9880004,
-   "premium": -0.0003773331
+   "funding_h": 1.05204e-05,
+   "oi_usd": 1022588054.5785991,
+   "premium": -0.0002962187
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 275965429.8635001,
-   "premium": -0.0003566199
+   "funding_h": -8.241e-06,
+   "oi_usd": 268916133.2479999,
+   "premium": -0.000632967
   }
  },
- "items_24h": 54,
+ "items_24h": 90,
  "top_items": [
+  {
+   "id": "955a75fcd634b29d",
+   "ts": 1797915600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Indicators for Core CPI",
+   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "82a69ba3c8218a51",
+   "ts": 1797901200,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Bank of Japan Accounts (December 20)",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
   {
    "id": "73ffd431ffa4821d",
    "ts": 1797890400,
@@ -191,55 +220,29 @@
    ]
   },
   {
-   "id": "3f19863eadd8cd39",
-   "ts": 1797818400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
+   "id": "9701f47074f4cfa7",
+   "ts": 1797921000,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin Is About to Break One of Its Oldest Market Patterns",
+   "url": "https://bravenewcoin.com/insights/bitcoin-is-about-to-break-one-of-its-oldest-market-patterns",
+   "domain": "bravenewcoin.com",
    "tags": [
-    "macro"
+    "crypto",
+    "BTC"
    ]
-  },
-  {
-   "id": "1271353df5d420f7",
-   "ts": 1797818400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "885c7364026e3f73",
-   "ts": 1797817366,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Presidential Message on the Seventh Birthday of the United States Space Force",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 1
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 38
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -280,7 +283,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 7
+   "n": 9
   },
   "BIS": {
    "ok": true,
