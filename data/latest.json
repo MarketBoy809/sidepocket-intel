@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-21T17:49:10Z",
- "generated_ts": 1797875350,
+ "generated_at": "2026-12-22T00:22:52Z",
+ "generated_ts": 1797898972,
  "prices": {
   "BTC": {
-   "p": 44931.4,
-   "o": 46404.9,
-   "h": 46953.7,
-   "l": 44569.1,
-   "v": 4586.86446889
+   "p": 44940.5,
+   "o": 44997.8,
+   "h": 46272.6,
+   "l": 44422.6,
+   "v": 4566.74049704
   },
   "ETH": {
-   "p": 1480.48,
-   "o": 1540.41,
-   "h": 1557.49,
-   "l": 1466.51,
-   "v": 47220.34458021
+   "p": 1482.44,
+   "o": 1485.77,
+   "h": 1534.19,
+   "l": 1454.74,
+   "v": 46508.10516933
   },
   "SOL": {
-   "p": 57.28,
-   "o": 59.45,
-   "h": 60.58,
-   "l": 57.07,
-   "v": 321664.00954848
+   "p": 57.98,
+   "o": 57.97,
+   "h": 59.45,
+   "l": 56.57,
+   "v": 357788.97454388
   }
  },
  "change_7d": {
-  "BTC": -0.03478955950071641,
-  "ETH": 0.024331270034265523,
-  "SOL": 0.008401890425345648
+  "BTC": -0.015460184287269679,
+  "ETH": 0.07398224715202677,
+  "SOL": 0.03850976177682247
  },
  "sentiment": {
-  "score": 32.2,
+  "score": 32.8,
   "label": "Fear",
   "components": {
-   "fng": 14.0,
-   "momentum": 41.3026101248209,
-   "crowding": 62.304369
+   "fng": 12.0,
+   "momentum": 46.13495392818258,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -46,30 +46,94 @@
   }
  },
  "fear_greed": {
-  "value": 14,
+  "value": 12,
   "label": "Extreme Fear",
-  "ts": 1797811200
+  "ts": 1797897600
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2231870552.9703445,
-   "premium": -0.0001400738
+   "oi_usd": 2133785593.4892044,
+   "premium": -0.0003778785
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1071498589.3416591,
-   "premium": -0.0005195787
+   "oi_usd": 1056810977.9880004,
+   "premium": -0.0003773331
   },
   "SOL": {
-   "funding_h": 8.7106e-06,
-   "oi_usd": 266978480.7731403,
-   "premium": -0.0003314435
+   "funding_h": 1.25e-05,
+   "oi_usd": 275965429.8635001,
+   "premium": -0.0003566199
   }
  },
- "items_24h": 44,
+ "items_24h": 54,
  "top_items": [
+  {
+   "id": "73ffd431ffa4821d",
+   "ts": 1797890400,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "7cd403c3fe8a8501",
+   "ts": 1797888560,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "d531088ef6edefd4",
+   "ts": 1797886800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "domain": "Federal Reserve",
+   "org": "Federal Reserve",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "6b9380d161e77b66",
+   "ts": 1797885005,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!",
+   "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "2465c25568b0fac9",
+   "ts": 1797871961,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+   "domain": "SEC",
+   "org": "SEC",
+   "tags": [
+    "regulation"
+   ]
+  },
   {
    "id": "49d5011964154fd8",
    "ts": 1797858015,
@@ -165,76 +229,6 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
-  },
-  {
-   "id": "04e12cdd669f966b",
-   "ts": 1797811200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Philip R. Lane: The December 2026 monetary policy decision",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "5efd81cff8473748",
-   "ts": 1797810600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Statistics on Securities Financing Transactions in Japan",
-   "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "bd140c556a1b03eb",
-   "ts": 1797804783,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "16e2c0323462d68a",
-   "ts": 1797874976,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-   "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "geo",
-    "BTC"
-   ]
-  },
-  {
-   "id": "81f5db7b33014014",
-   "ts": 1797872463,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-   "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -257,7 +251,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 28
+   "n": 25
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -266,7 +260,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 4
+   "n": 5
   },
   "CFTC": {
    "ok": true,
@@ -274,7 +268,7 @@
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 3
+   "n": 4
   },
   "European Central Bank": {
    "ok": true,
@@ -286,11 +280,11 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 8
+   "n": 7
   },
   "BIS": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "Strategy (MSTR) filings": {
    "ok": true,
