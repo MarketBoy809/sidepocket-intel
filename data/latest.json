@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-23T02:06:28Z",
- "generated_ts": 1797991588,
+ "generated_at": "2026-12-23T08:42:06Z",
+ "generated_ts": 1798015326,
  "prices": {
   "BTC": {
-   "p": 46741.8,
+   "p": 47223.3,
    "o": 47961.0,
    "h": 49500.0,
-   "l": 44595.8,
-   "v": 8576.19572427
+   "l": 44895.7,
+   "v": 8013.66162984
   },
   "ETH": {
-   "p": 1505.18,
+   "p": 1520.1,
    "o": 1544.75,
    "h": 1584.77,
-   "l": 1445.28,
-   "v": 82327.72365455
+   "l": 1455.5,
+   "v": 72645.59815815
   },
   "SOL": {
-   "p": 58.2,
+   "p": 59.09,
    "o": 60.37,
    "h": 62.44,
-   "l": 56.41,
-   "v": 661900.82735881
+   "l": 56.75,
+   "v": 671379.55799296
   }
  },
  "change_7d": {
-  "BTC": 0.0585190637883401,
-  "ETH": 0.0963820716672427,
-  "SOL": 0.06763372620126934
+  "BTC": 0.06448018926105292,
+  "ETH": 0.09489784205693294,
+  "SOL": 0.0625112268726423
  },
  "sentiment": {
-  "score": 36.2,
+  "score": 37.4,
   "label": "Fear",
   "components": {
    "fng": 10.0,
-   "momentum": 64.62976594708502,
-   "crowding": 59.6312185
+   "momentum": 66.12004731526324,
+   "news_tone": 37.68333333333334,
+   "crowding": 62.53264
   },
   "weights": {
    "fng": 0.35,
@@ -50,25 +51,25 @@
   "label": "Extreme Fear",
   "ts": 1797984000
  },
- "news_tone_24h": null,
+ "news_tone_24h": -0.739,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2187521342.09796,
-   "premium": 0.0005127876
+   "oi_usd": 2223471530.6679997,
+   "premium": -0.0001945887
   },
   "ETH": {
-   "funding_h": 1.3869e-06,
-   "oi_usd": 1007301563.9697988,
-   "premium": 0.0
+   "funding_h": 9.336e-06,
+   "oi_usd": 1018612639.9861208,
+   "premium": -0.0004601328
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 278474192.5235604,
-   "premium": 0.000339885
+   "oi_usd": 285206847.60738003,
+   "premium": -0.0003719043
   }
  },
- "items_24h": 87,
+ "items_24h": 44,
  "top_items": [
   {
    "id": "f15598c772c43dad",
@@ -102,6 +103,37 @@
    ],
    "author": "Donald Trump",
    "score": 11393
+  },
+  {
+   "id": "a5b8b1a37b26c651",
+   "ts": 1797996374,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to unleash American Energy, and ",
+   "url": "https://truthsocial.com/@realDonaldTrump/117833490386272386",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 1685
+  },
+  {
+   "id": "4cecbf478055d8c6",
+   "ts": 1797988034,
+   "source": "regulator",
+   "group": "regulator",
+   "kind": "official",
+   "title": "Test please ignore",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9999-test",
+   "domain": "CFTC",
+   "org": "CFTC",
+   "tags": [
+    "regulation"
+   ]
   },
   {
    "id": "0559d76422fe330b",
@@ -174,73 +206,48 @@
    ]
   },
   {
-   "id": "cc7ea3631d6b606e",
-   "ts": 1797926400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "955a75fcd634b29d",
-   "ts": 1797915600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Indicators for Core CPI",
-   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "cca12182e804bae3",
-   "ts": 1797915600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Indicators for Core CPI",
-   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "01164735b5d8337a",
-   "ts": 1797987318,
+   "id": "a503a066796e960e",
+   "ts": 1798008182,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-   "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+   "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
-    "crypto"
+    "crypto",
+    "BTC"
    ]
   },
   {
-   "id": "bd12fa3a5243d303",
-   "ts": 1797980548,
+   "id": "c7f3eca7099a072b",
+   "ts": 1798005751,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+   "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
-    "crypto"
+    "crypto",
+    "ETH"
+   ]
+  },
+  {
+   "id": "bb5db466255a08c9",
+   "ts": 1798003299,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+   "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto",
+    "BTC"
    ]
   }
  ],
@@ -264,7 +271,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 19
+   "n": 18
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -277,7 +284,7 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 3
+   "n": 4
   },
   "Federal Reserve": {
    "ok": true,
@@ -293,7 +300,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "BIS": {
    "ok": true,
@@ -321,7 +328,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 26
+   "n": 27
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
