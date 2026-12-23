@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-23T16:28:51Z",
- "generated_ts": 1798043331,
+ "generated_at": "2026-12-23T21:53:01Z",
+ "generated_ts": 1798062781,
  "prices": {
   "BTC": {
-   "p": 46790.3,
+   "p": 46882.2,
    "o": 47961.0,
    "h": 49500.0,
-   "l": 44895.7,
-   "v": 8030.58375794
+   "l": 46075.1,
+   "v": 6545.38263414
   },
   "ETH": {
-   "p": 1501.13,
+   "p": 1516.07,
    "o": 1544.75,
    "h": 1584.77,
-   "l": 1455.5,
-   "v": 68449.65559744
+   "l": 1481.53,
+   "v": 54466.87925012
   },
   "SOL": {
-   "p": 58.64,
+   "p": 58.72,
    "o": 60.37,
    "h": 62.44,
-   "l": 56.75,
-   "v": 650533.69669349
+   "l": 57.85,
+   "v": 522425.83974624
   }
  },
  "change_7d": {
-  "BTC": 0.0893274468094552,
-  "ETH": 0.1415169767069985,
-  "SOL": 0.09011194029850743
+  "BTC": 0.07707967523513683,
+  "ETH": 0.12467649625105362,
+  "SOL": 0.0991459339027108
  },
  "sentiment": {
-  "score": 37.0,
+  "score": 38.4,
   "label": "Fear",
   "components": {
    "fng": 10.0,
-   "momentum": 72.3318617023638,
-   "news_tone": 37.68333333333334,
-   "crowding": 52.105539
+   "momentum": 69.26991880878421,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -51,59 +50,26 @@
   "label": "Extreme Fear",
   "ts": 1797984000
  },
- "news_tone_24h": -0.739,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2281084454.8928447,
-   "premium": -6.40355e-05
+   "oi_usd": 2285363814.8745,
+   "premium": -0.0002769552
   },
   "ETH": {
-   "funding_h": 9.1803e-06,
-   "oi_usd": 985952840.5197405,
-   "premium": -0.0003992016
+   "funding_h": 1.25e-05,
+   "oi_usd": 994744096.4214479,
+   "premium": -0.0003953871
   },
   "SOL": {
-   "funding_h": -1.59117e-05,
-   "oi_usd": 283698550.2489602,
-   "premium": -0.0006538674
+   "funding_h": 1.25e-05,
+   "oi_usd": 276579946.8369001,
+   "premium": -0.0006257971
   }
  },
- "items_24h": 38,
+ "items_24h": 39,
  "top_items": [
-  {
-   "id": "f15598c772c43dad",
-   "ts": 1797957879,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of ph",
-   "url": "https://truthsocial.com/@realDonaldTrump/117830967571222140",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 12538
-  },
-  {
-   "id": "17f82eb5f4105e90",
-   "ts": 1797960663,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it's worth or, Venezuela, which was a Complete and Total Victory, and which War has be",
-   "url": "https://truthsocial.com/@realDonaldTrump/117831150056298432",
-   "domain": "truthsocial.com",
-   "tags": [
-    "macro",
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 11393
-  },
   {
    "id": "a5b8b1a37b26c651",
    "ts": 1797996374,
@@ -178,72 +144,98 @@
    ]
   },
   {
-   "id": "66611bd9136c314e",
-   "ts": 1797972173,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "CFTC Highlights 2026 Accomplishments",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9341-26",
-   "domain": "CFTC",
-   "org": "CFTC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "9a48867c9b578ed0",
-   "ts": 1798036453,
+   "id": "e487426b11c31283",
+   "ts": 1798060500,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-   "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": []
-  },
-  {
-   "id": "4f743fc3ef83b564",
-   "ts": 1798031786,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-   "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-   "domain": "Decrypt",
-   "org": "Decrypt",
+   "title": "Opinion : Steps councils should take in cities that contract with Sheriff Office",
+   "url": "https://timesofsandiego.com/opinion/2026/12/23/san-diego-sheriffs-office-law-enforcement-camera-data/",
+   "domain": "timesofsandiego.com",
    "tags": [
     "crypto"
    ]
   },
   {
-   "id": "ff1d79e06e6356c5",
-   "ts": 1798030581,
+   "id": "79b32d1254e021bd",
+   "ts": 1798060500,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
-   "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
+   "title": "Gov . Hochul weighs bill that could put a stop to most data center projects throughout state",
+   "url": "http://northcountrynow.com/stories/gov-hochul-weighs-bill-that-could-put-a-stop-to-most-data-center-projects-throughout-state,406111",
+   "domain": "northcountrynow.com",
    "tags": [
-    "crypto",
-    "macro",
-    "BTC"
+    "regulation",
+    "crypto"
    ]
   },
   {
-   "id": "d56bf246ae616917",
-   "ts": 1798030494,
+   "id": "39ec056e54ba750a",
+   "ts": 1798060500,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-   "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": []
+   "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | The Macleay Argus",
+   "url": "https://www.macleayargus.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
+   "domain": "macleayargus.com.au",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "73ec584e675e7416",
+   "ts": 1798060500,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | Newcastle Herald",
+   "url": "https://www.newcastleherald.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
+   "domain": "newcastleherald.com.au",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "e90f16066760c287",
+   "ts": 1798060500,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | Port Macquarie News",
+   "url": "https://www.portnews.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
+   "domain": "portnews.com.au",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "efaab962d750f5e8",
+   "ts": 1798060500,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | The Rural",
+   "url": "https://www.therural.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
+   "domain": "therural.com.au",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "ecd83ff9a3f1ce0d",
+   "ts": 1798059663,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+   "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto",
+    "ETH"
+   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -266,7 +258,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 17
+   "n": 15
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -319,7 +311,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 36
+   "n": 37
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
