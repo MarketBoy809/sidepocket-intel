@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-22T21:23:03Z",
- "generated_ts": 1797974583,
+ "generated_at": "2026-12-23T02:06:28Z",
+ "generated_ts": 1797991588,
  "prices": {
   "BTC": {
-   "p": 47640.4,
-   "o": 44997.8,
-   "h": 47656.5,
+   "p": 46741.8,
+   "o": 47961.0,
+   "h": 49500.0,
    "l": 44595.8,
-   "v": 5765.35617317
+   "v": 8576.19572427
   },
   "ETH": {
-   "p": 1535.44,
-   "o": 1485.77,
-   "h": 1536.4,
+   "p": 1505.18,
+   "o": 1544.75,
+   "h": 1584.77,
    "l": 1445.28,
-   "v": 62695.74079047
+   "v": 82327.72365455
   },
   "SOL": {
-   "p": 60.5,
-   "o": 57.97,
-   "h": 60.5,
+   "p": 58.2,
+   "o": 60.37,
+   "h": 62.44,
    "l": 56.41,
-   "v": 464586.23357185
+   "v": 661900.82735881
   }
  },
  "change_7d": {
-  "BTC": 0.03608033007431157,
-  "ETH": 0.0867258151941347,
-  "SOL": 0.07317073170731717
+  "BTC": 0.0585190637883401,
+  "ETH": 0.0963820716672427,
+  "SOL": 0.06763372620126934
  },
  "sentiment": {
-  "score": 39.3,
+  "score": 36.2,
   "label": "Fear",
   "components": {
-   "fng": 12.0,
-   "momentum": 59.020082518577894,
-   "news_tone": 52.083333333333336,
-   "crowding": 63.6875
+   "fng": 10.0,
+   "momentum": 64.62976594708502,
+   "crowding": 59.6312185
   },
   "weights": {
    "fng": 0.35,
@@ -47,46 +46,30 @@
   }
  },
  "fear_greed": {
-  "value": 12,
+  "value": 10,
   "label": "Extreme Fear",
-  "ts": 1797897600
+  "ts": 1797984000
  },
- "news_tone_24h": 0.125,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2318973093.1668,
-   "premium": -7.7567e-05
+   "oi_usd": 2187521342.09796,
+   "premium": 0.0005127876
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1111685136.268698,
-   "premium": -0.0002667517
+   "funding_h": 1.3869e-06,
+   "oi_usd": 1007301563.9697988,
+   "premium": 0.0
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 291063964.73543996,
-   "premium": -0.0002757596
+   "oi_usd": 278474192.5235604,
+   "premium": 0.000339885
   }
  },
- "items_24h": 92,
+ "items_24h": 87,
  "top_items": [
-  {
-   "id": "e3111e7fc206cbc9",
-   "ts": 1797892085,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP",
-   "url": "https://truthsocial.com/@realDonaldTrump/117826655702262998",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 27775
-  },
   {
    "id": "f15598c772c43dad",
    "ts": 1797957879,
@@ -119,6 +102,34 @@
    ],
    "author": "Donald Trump",
    "score": 11393
+  },
+  {
+   "id": "0559d76422fe330b",
+   "ts": 1797983400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "a041684c01b6fd4c",
+   "ts": 1797983400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
+   "url": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
   },
   {
    "id": "66611bd9136c314e",
@@ -205,44 +216,32 @@
    ]
   },
   {
-   "id": "82a69ba3c8218a51",
-   "ts": 1797901200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Bank of Japan Accounts (December 20)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
+   "id": "01164735b5d8337a",
+   "ts": 1797987318,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
    "tags": [
-    "macro"
+    "crypto"
    ]
   },
   {
-   "id": "669b38a37a94871c",
-   "ts": 1797901200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Bank of Japan Accounts (December 20)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
+   "id": "bd12fa3a5243d303",
+   "ts": 1797980548,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
    "tags": [
-    "macro"
+    "crypto"
    ]
-  },
-  {
-   "id": "73ffd431ffa4821d",
-   "ts": 1797890400,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -265,7 +264,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 20
+   "n": 19
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -294,7 +293,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 10
+   "n": 12
   },
   "BIS": {
    "ok": true,
