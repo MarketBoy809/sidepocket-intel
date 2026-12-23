@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-23T08:42:06Z",
- "generated_ts": 1798015326,
+ "generated_at": "2026-12-23T16:28:51Z",
+ "generated_ts": 1798043331,
  "prices": {
   "BTC": {
-   "p": 47223.3,
+   "p": 46790.3,
    "o": 47961.0,
    "h": 49500.0,
    "l": 44895.7,
-   "v": 8013.66162984
+   "v": 8030.58375794
   },
   "ETH": {
-   "p": 1520.1,
+   "p": 1501.13,
    "o": 1544.75,
    "h": 1584.77,
    "l": 1455.5,
-   "v": 72645.59815815
+   "v": 68449.65559744
   },
   "SOL": {
-   "p": 59.09,
+   "p": 58.64,
    "o": 60.37,
    "h": 62.44,
    "l": 56.75,
-   "v": 671379.55799296
+   "v": 650533.69669349
   }
  },
  "change_7d": {
-  "BTC": 0.06448018926105292,
-  "ETH": 0.09489784205693294,
-  "SOL": 0.0625112268726423
+  "BTC": 0.0893274468094552,
+  "ETH": 0.1415169767069985,
+  "SOL": 0.09011194029850743
  },
  "sentiment": {
-  "score": 37.4,
+  "score": 37.0,
   "label": "Fear",
   "components": {
    "fng": 10.0,
-   "momentum": 66.12004731526324,
+   "momentum": 72.3318617023638,
    "news_tone": 37.68333333333334,
-   "crowding": 62.53264
+   "crowding": 52.105539
   },
   "weights": {
    "fng": 0.35,
@@ -55,21 +55,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2223471530.6679997,
-   "premium": -0.0001945887
+   "oi_usd": 2281084454.8928447,
+   "premium": -6.40355e-05
   },
   "ETH": {
-   "funding_h": 9.336e-06,
-   "oi_usd": 1018612639.9861208,
-   "premium": -0.0004601328
+   "funding_h": 9.1803e-06,
+   "oi_usd": 985952840.5197405,
+   "premium": -0.0003992016
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 285206847.60738003,
-   "premium": -0.0003719043
+   "funding_h": -1.59117e-05,
+   "oi_usd": 283698550.2489602,
+   "premium": -0.0006538674
   }
  },
- "items_24h": 44,
+ "items_24h": 38,
  "top_items": [
   {
    "id": "f15598c772c43dad",
@@ -120,6 +120,20 @@
    ],
    "author": "Donald Trump",
    "score": 1685
+  },
+  {
+   "id": "d8c70e02009175fa",
+   "ts": 1798034400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+   "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
   },
   {
    "id": "4cecbf478055d8c6",
@@ -178,77 +192,58 @@
    ]
   },
   {
-   "id": "199b89d492cf0b5d",
-   "ts": 1797951617,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
-   "domain": "CFTC",
-   "org": "CFTC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "c978cb5cbb859c02",
-   "ts": 1797930600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Bank of England statement: Persia International Bank Plc",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "a503a066796e960e",
-   "ts": 1798008182,
+   "id": "9a48867c9b578ed0",
+   "ts": 1798036453,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-   "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+   "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": []
+  },
+  {
+   "id": "4f743fc3ef83b564",
+   "ts": 1798031786,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+   "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "ff1d79e06e6356c5",
+   "ts": 1798030581,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+   "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
    "domain": "CoinDesk",
    "org": "CoinDesk",
    "tags": [
     "crypto",
+    "macro",
     "BTC"
    ]
   },
   {
-   "id": "c7f3eca7099a072b",
-   "ts": 1798005751,
+   "id": "d56bf246ae616917",
+   "ts": 1798030494,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-   "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "ETH"
-   ]
-  },
-  {
-   "id": "bb5db466255a08c9",
-   "ts": 1798003299,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-   "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
+   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+   "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
@@ -271,7 +266,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 18
+   "n": 17
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -280,11 +275,11 @@
   },
   "SEC": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "CFTC": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "Federal Reserve": {
    "ok": true,
@@ -296,7 +291,7 @@
   },
   "Bank of England": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "Bank of Japan": {
    "ok": true,
@@ -308,7 +303,7 @@
   },
   "Strategy (MSTR) filings": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "Coinbase filings": {
    "ok": true,
@@ -324,11 +319,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 35
+   "n": 36
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 27
+   "n": 26
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
