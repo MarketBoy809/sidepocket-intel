@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-23T21:53:01Z",
- "generated_ts": 1798062781,
+ "generated_at": "2026-12-24T02:23:38Z",
+ "generated_ts": 1798079018,
  "prices": {
   "BTC": {
-   "p": 46882.2,
-   "o": 47961.0,
-   "h": 49500.0,
+   "p": 47164.2,
+   "o": 47004.6,
+   "h": 47466.8,
    "l": 46075.1,
-   "v": 6545.38263414
+   "v": 3787.23845142
   },
   "ETH": {
-   "p": 1516.07,
-   "o": 1544.75,
-   "h": 1584.77,
+   "p": 1532.04,
+   "o": 1524.55,
+   "h": 1536.51,
    "l": 1481.53,
-   "v": 54466.87925012
+   "v": 37142.60869709
   },
   "SOL": {
-   "p": 58.72,
-   "o": 60.37,
-   "h": 62.44,
+   "p": 59.15,
+   "o": 59.16,
+   "h": 59.81,
    "l": 57.85,
-   "v": 522425.83974624
+   "v": 329911.15261643
   }
  },
  "change_7d": {
-  "BTC": 0.07707967523513683,
-  "ETH": 0.12467649625105362,
-  "SOL": 0.0991459339027108
+  "BTC": 0.046025308306319304,
+  "ETH": 0.09903338244277549,
+  "SOL": 0.07054769677185348
  },
  "sentiment": {
-  "score": 38.4,
+  "score": 37.7,
   "label": "Fear",
   "components": {
-   "fng": 10.0,
-   "momentum": 69.26991880878421,
+   "fng": 13.0,
+   "momentum": 61.50632707657982,
    "crowding": 63.6875
   },
   "weights": {
@@ -46,30 +46,78 @@
   }
  },
  "fear_greed": {
-  "value": 10,
+  "value": 13,
   "label": "Extreme Fear",
-  "ts": 1797984000
+  "ts": 1798070400
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2285363814.8745,
-   "premium": -0.0002769552
+   "oi_usd": 2312444666.4982786,
+   "premium": -0.0001545978
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 994744096.4214479,
-   "premium": -0.0003953871
+   "oi_usd": 1009448748.6649208,
+   "premium": -0.0001499622
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 276579946.8369001,
-   "premium": -0.0006257971
+   "oi_usd": 277882594.12916,
+   "premium": -0.000364818
   }
  },
- "items_24h": 39,
+ "items_24h": 81,
  "top_items": [
+  {
+   "id": "f5a0a5427d93ca7f",
+   "ts": 1798068959,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The Biggest Problem we have isn't China, it's the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
+   "url": "https://truthsocial.com/@realDonaldTrump/117838247318597289",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro"
+   ],
+   "author": "Donald Trump",
+   "score": 12061
+  },
+  {
+   "id": "577af55c6ca9829c",
+   "ts": 1798068806,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly ",
+   "url": "https://truthsocial.com/@realDonaldTrump/117838237324657769",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 9437
+  },
+  {
+   "id": "6f4d102196596be4",
+   "ts": 1798064827,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: https://www.youtube.com/watch?v=OM8uxnfCqwo",
+   "url": "https://truthsocial.com/@realDonaldTrump/117837976506616897",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 7730
+  },
   {
    "id": "a5b8b1a37b26c651",
    "ts": 1797996374,
@@ -88,6 +136,20 @@
    "score": 1685
   },
   {
+   "id": "b649fc56c25c9524",
+   "ts": 1798069800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Services Producer Price Index (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
    "id": "d8c70e02009175fa",
    "ts": 1798034400,
    "source": "central_bank",
@@ -102,139 +164,80 @@
    ]
   },
   {
-   "id": "4cecbf478055d8c6",
-   "ts": 1797988034,
-   "source": "regulator",
-   "group": "regulator",
-   "kind": "official",
-   "title": "Test please ignore",
-   "url": "https://www.cftc.gov/PressRoom/PressReleases/9999-test",
-   "domain": "CFTC",
-   "org": "CFTC",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "0559d76422fe330b",
-   "ts": 1797983400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "a041684c01b6fd4c",
-   "ts": 1797983400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-   "url": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "e487426b11c31283",
-   "ts": 1798060500,
+   "id": "ba733464ec25c381",
+   "ts": 1798075706,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Opinion : Steps councils should take in cities that contract with Sheriff Office",
-   "url": "https://timesofsandiego.com/opinion/2026/12/23/san-diego-sheriffs-office-law-enforcement-camera-data/",
-   "domain": "timesofsandiego.com",
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
+  },
+  {
+   "id": "1fd6e26ba1094262",
+   "ts": 1798074900,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "CZR Exchange Completes Website and Mobile App Redesign Two Weeks After CZR V1 Launch",
+   "url": "http://www.albuquerqueexpress.com/news/279521705/czr-exchange-completes-website-and-mobile-app-redesign-two-weeks-after-czr-v1-launch",
+   "domain": "albuquerqueexpress.com",
    "tags": [
     "crypto"
    ]
   },
   {
-   "id": "79b32d1254e021bd",
-   "ts": 1798060500,
+   "id": "ca445b5a07b693b6",
+   "ts": 1798074900,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Gov . Hochul weighs bill that could put a stop to most data center projects throughout state",
-   "url": "http://northcountrynow.com/stories/gov-hochul-weighs-bill-that-could-put-a-stop-to-most-data-center-projects-throughout-state,406111",
-   "domain": "northcountrynow.com",
-   "tags": [
-    "regulation",
-    "crypto"
-   ]
-  },
-  {
-   "id": "39ec056e54ba750a",
-   "ts": 1798060500,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | The Macleay Argus",
-   "url": "https://www.macleayargus.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
-   "domain": "macleayargus.com.au",
+   "title": "Court jails bank hacker 6 months for N64m fraud in Lagos",
+   "url": "https://thesun.ng/court-jails-bank-hacker-6-months-for-n64m-fraud-in-lagos/",
+   "domain": "thesun.ng",
    "tags": [
     "crypto"
    ]
   },
   {
-   "id": "73ec584e675e7416",
-   "ts": 1798060500,
+   "id": "ea269ee2d92c9d88",
+   "ts": 1798074900,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | Newcastle Herald",
-   "url": "https://www.newcastleherald.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
-   "domain": "newcastleherald.com.au",
+   "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
+   "domain": "thehindubusinessline.com",
    "tags": [
-    "crypto"
+    "geo"
    ]
   },
   {
-   "id": "e90f16066760c287",
-   "ts": 1798060500,
+   "id": "7179988679579ac0",
+   "ts": 1798074900,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | Port Macquarie News",
-   "url": "https://www.portnews.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
-   "domain": "portnews.com.au",
+   "title": "US trade commissioners propose tiered tariffs on lamb imports | Farm Weekly",
+   "url": "https://www.farmweekly.com.au/story/9413828/us-trade-commissioners-propose-tiered-tariffs-on-lamb-imports/",
+   "domain": "farmweekly.com.au",
    "tags": [
-    "crypto"
+    "geo"
    ]
   },
   {
-   "id": "efaab962d750f5e8",
-   "ts": 1798060500,
+   "id": "12a4968994c1114c",
+   "ts": 1798074900,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | The Rural",
-   "url": "https://www.therural.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
-   "domain": "therural.com.au",
+   "title": "Trump says U . S . & China extend trade truce for 6 months",
+   "url": "https://wpde.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
+   "domain": "wpde.com",
    "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "ecd83ff9a3f1ce0d",
-   "ts": 1798059663,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-   "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": [
-    "crypto",
-    "ETH"
+    "geo"
    ]
   }
  ],
@@ -242,11 +245,11 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 2
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 40
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -258,7 +261,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -315,7 +318,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 26
+   "n": 27
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
