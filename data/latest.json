@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-24T10:05:00Z",
- "generated_ts": 1798106700,
+ "generated_at": "2026-12-24T17:12:08Z",
+ "generated_ts": 1798132328,
  "prices": {
   "BTC": {
-   "p": 48207.2,
+   "p": 49728.0,
    "o": 47004.6,
-   "h": 48308.8,
-   "l": 46075.1,
-   "v": 3735.93266849
+   "h": 49918.9,
+   "l": 46705.4,
+   "v": 5448.75122767
   },
   "ETH": {
-   "p": 1570.6,
+   "p": 1580.75,
    "o": 1524.55,
-   "h": 1574.48,
-   "l": 1481.53,
-   "v": 43188.30358845
+   "h": 1602.62,
+   "l": 1503.22,
+   "v": 54250.09807129
   },
   "SOL": {
-   "p": 60.42,
+   "p": 61.34,
    "o": 59.16,
-   "h": 60.58,
-   "l": 57.85,
-   "v": 305048.14880629
+   "h": 62.19,
+   "l": 58.56,
+   "v": 414016.59887751
   }
  },
  "change_7d": {
-  "BTC": 0.07321423441995563,
-  "ETH": 0.11798979816879257,
-  "SOL": 0.07304069664119422
+  "BTC": 0.08837236259926819,
+  "ETH": 0.06890723350168014,
+  "SOL": 0.06739621330554113
  },
  "sentiment": {
-  "score": 39.7,
+  "score": 36.6,
   "label": "Fear",
   "components": {
    "fng": 13.0,
-   "momentum": 68.30355860498891,
-   "crowding": 63.6875
+   "momentum": 72.09309064981704,
+   "news_tone": 20.133333333333333,
+   "crowding": 60.62369
   },
   "weights": {
    "fng": 0.35,
@@ -50,25 +51,25 @@
   "label": "Extreme Fear",
   "ts": 1798070400
  },
- "news_tone_24h": null,
+ "news_tone_24h": -1.792,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2372883246.50748,
-   "premium": -0.0001388569
+   "oi_usd": 2442546995.7909102,
+   "premium": -0.0002692742
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1062166359.57014,
-   "premium": -0.0001907911
+   "funding_h": 1.22117e-05,
+   "oi_usd": 1086200067.7949398,
+   "premium": -0.0003792668
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 284295182.92512,
-   "premium": -0.0001587302
+   "funding_h": 4.3943e-06,
+   "oi_usd": 296522182.67715013,
+   "premium": -0.0005048449
   }
  },
- "items_24h": 90,
+ "items_24h": 96,
  "top_items": [
   {
    "id": "f5a0a5427d93ca7f",
@@ -117,6 +118,32 @@
    ],
    "author": "Donald Trump",
    "score": 7730
+  },
+  {
+   "id": "24200a5703ef89b3",
+   "ts": 1798130700,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests",
+   "url": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
+   "domain": "aol.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "ed1825026a796dcb",
+   "ts": 1798128000,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "JEPI Paid About $4 , 200 a Month on $500 , 000 in 2022 . The Last 12 Checks on Those Same Shares Averaged About $3 , 000",
+   "url": "https://247wallst.com/personal-finance/2026/12/24/jepi-paid-about-4200-a-month-on-500000-in-2022-the-last-12-checks-on-those-same-shares-averaged-about-3000/",
+   "domain": "247wallst.com",
+   "tags": [
+    "institution"
+   ]
   },
   {
    "id": "a936c6afd8917d39",
@@ -211,39 +238,13 @@
    "tags": [
     "regulation"
    ]
-  },
-  {
-   "id": "29804fc3465514d1",
-   "ts": 1798063885,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "399b2b7eb88d9980",
-   "ts": 1798063617,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 12
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -255,11 +256,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 2
   },
   "White House": {
    "ok": true,
-   "n": 19
+   "n": 17
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -276,15 +277,15 @@
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 4
+   "n": 2
   },
   "European Central Bank": {
    "ok": true,
-   "n": 8
+   "n": 6
   },
   "Bank of England": {
    "ok": true,
-   "n": 8
+   "n": 4
   },
   "Bank of Japan": {
    "ok": true,
@@ -316,7 +317,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 27
+   "n": 23
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
