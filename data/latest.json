@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-24T02:23:38Z",
- "generated_ts": 1798079018,
+ "generated_at": "2026-12-24T10:05:00Z",
+ "generated_ts": 1798106700,
  "prices": {
   "BTC": {
-   "p": 47164.2,
+   "p": 48207.2,
    "o": 47004.6,
-   "h": 47466.8,
+   "h": 48308.8,
    "l": 46075.1,
-   "v": 3787.23845142
+   "v": 3735.93266849
   },
   "ETH": {
-   "p": 1532.04,
+   "p": 1570.6,
    "o": 1524.55,
-   "h": 1536.51,
+   "h": 1574.48,
    "l": 1481.53,
-   "v": 37142.60869709
+   "v": 43188.30358845
   },
   "SOL": {
-   "p": 59.15,
+   "p": 60.42,
    "o": 59.16,
-   "h": 59.81,
+   "h": 60.58,
    "l": 57.85,
-   "v": 329911.15261643
+   "v": 305048.14880629
   }
  },
  "change_7d": {
-  "BTC": 0.046025308306319304,
-  "ETH": 0.09903338244277549,
-  "SOL": 0.07054769677185348
+  "BTC": 0.07321423441995563,
+  "ETH": 0.11798979816879257,
+  "SOL": 0.07304069664119422
  },
  "sentiment": {
-  "score": 37.7,
+  "score": 39.7,
   "label": "Fear",
   "components": {
    "fng": 13.0,
-   "momentum": 61.50632707657982,
+   "momentum": 68.30355860498891,
    "crowding": 63.6875
   },
   "weights": {
@@ -54,21 +54,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2312444666.4982786,
-   "premium": -0.0001545978
+   "oi_usd": 2372883246.50748,
+   "premium": -0.0001388569
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1009448748.6649208,
-   "premium": -0.0001499622
+   "oi_usd": 1062166359.57014,
+   "premium": -0.0001907911
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 277882594.12916,
-   "premium": -0.000364818
+   "oi_usd": 284295182.92512,
+   "premium": -0.0001587302
   }
  },
- "items_24h": 81,
+ "items_24h": 90,
  "top_items": [
   {
    "id": "f5a0a5427d93ca7f",
@@ -119,21 +119,46 @@
    "score": 7730
   },
   {
-   "id": "a5b8b1a37b26c651",
-   "ts": 1797996374,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to unleash American Energy, and ",
-   "url": "https://truthsocial.com/@realDonaldTrump/117833490386272386",
-   "domain": "truthsocial.com",
+   "id": "a936c6afd8917d39",
+   "ts": 1798095600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "domain": "European Central Bank",
+   "org": "European Central Bank",
    "tags": [
-    "macro",
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 1685
+    "macro"
+   ]
+  },
+  {
+   "id": "d4dce312df122343",
+   "ts": 1798095600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+   "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "b0ba272e5b1a8d99",
+   "ts": 1798084020,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+   "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
   },
   {
    "id": "b649fc56c25c9524",
@@ -150,106 +175,79 @@
    ]
   },
   {
-   "id": "d8c70e02009175fa",
-   "ts": 1798034400,
-   "source": "central_bank",
-   "group": "central_bank",
+   "id": "80a7f9f5a37a7c1e",
+   "ts": 1798068306,
+   "source": "government",
+   "group": "government",
    "kind": "official",
-   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-   "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "ba733464ec25c381",
-   "ts": 1798075706,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+   "domain": "White House",
+   "org": "White House",
    "tags": []
   },
   {
-   "id": "1fd6e26ba1094262",
-   "ts": 1798074900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "CZR Exchange Completes Website and Mobile App Redesign Two Weeks After CZR V1 Launch",
-   "url": "http://www.albuquerqueexpress.com/news/279521705/czr-exchange-completes-website-and-mobile-app-redesign-two-weeks-after-czr-v1-launch",
-   "domain": "albuquerqueexpress.com",
+   "id": "7cbefd17a142188b",
+   "ts": 1798066028,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "a5d6763b7d622095",
+   "ts": 1798065479,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Congressional Bill H.R. 11270 Signed into Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
-    "crypto"
+    "regulation"
    ]
   },
   {
-   "id": "ca445b5a07b693b6",
-   "ts": 1798074900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Court jails bank hacker 6 months for N64m fraud in Lagos",
-   "url": "https://thesun.ng/court-jails-bank-hacker-6-months-for-n64m-fraud-in-lagos/",
-   "domain": "thesun.ng",
+   "id": "29804fc3465514d1",
+   "ts": 1798063885,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
-    "crypto"
+    "regulation"
    ]
   },
   {
-   "id": "ea269ee2d92c9d88",
-   "ts": 1798074900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
-   "domain": "thehindubusinessline.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "7179988679579ac0",
-   "ts": 1798074900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "US trade commissioners propose tiered tariffs on lamb imports | Farm Weekly",
-   "url": "https://www.farmweekly.com.au/story/9413828/us-trade-commissioners-propose-tiered-tariffs-on-lamb-imports/",
-   "domain": "farmweekly.com.au",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "12a4968994c1114c",
-   "ts": 1798074900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Trump says U . S . & China extend trade truce for 6 months",
-   "url": "https://wpde.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
-   "domain": "wpde.com",
-   "tags": [
-    "geo"
-   ]
+   "id": "399b2b7eb88d9980",
+   "ts": 1798063617,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 2
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 40
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -261,7 +259,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 14
+   "n": 19
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -282,7 +280,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "Bank of England": {
    "ok": true,
@@ -290,7 +288,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "BIS": {
    "ok": true,
