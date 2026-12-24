@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-24T17:12:08Z",
- "generated_ts": 1798132328,
+ "generated_at": "2026-12-24T22:44:19Z",
+ "generated_ts": 1798152259,
  "prices": {
   "BTC": {
-   "p": 49728.0,
+   "p": 48901.2,
    "o": 47004.6,
    "h": 49918.9,
-   "l": 46705.4,
-   "v": 5448.75122767
+   "l": 46858.8,
+   "v": 5998.59855068
   },
   "ETH": {
-   "p": 1580.75,
+   "p": 1552.68,
    "o": 1524.55,
    "h": 1602.62,
-   "l": 1503.22,
-   "v": 54250.09807129
+   "l": 1513.1,
+   "v": 65016.07371517
   },
   "SOL": {
-   "p": 61.34,
+   "p": 60.82,
    "o": 59.16,
    "h": 62.19,
-   "l": 58.56,
-   "v": 414016.59887751
+   "l": 58.67,
+   "v": 469321.45978436
   }
  },
  "change_7d": {
-  "BTC": 0.08837236259926819,
-  "ETH": 0.06890723350168014,
-  "SOL": 0.06739621330554113
+  "BTC": 0.05749408143398145,
+  "ETH": 0.03936817504130241,
+  "SOL": 0.04304979253112024
  },
  "sentiment": {
-  "score": 36.6,
+  "score": 33.4,
   "label": "Fear",
   "components": {
    "fng": 13.0,
-   "momentum": 72.09309064981704,
-   "news_tone": 20.133333333333333,
-   "crowding": 60.62369
+   "momentum": 64.37352035849537,
+   "news_tone": 11.216666666666669,
+   "crowding": 61.7943545
   },
   "weights": {
    "fng": 0.35,
@@ -51,25 +51,25 @@
   "label": "Extreme Fear",
   "ts": 1798070400
  },
- "news_tone_24h": -1.792,
+ "news_tone_24h": -2.327,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2442546995.7909102,
-   "premium": -0.0002692742
+   "oi_usd": 2326644920.9135,
+   "premium": -0.0001410149
   },
   "ETH": {
-   "funding_h": 1.22117e-05,
-   "oi_usd": 1086200067.7949398,
-   "premium": -0.0003792668
+   "funding_h": 9.6627e-06,
+   "oi_usd": 1041402511.669921,
+   "premium": -0.0003862247
   },
   "SOL": {
-   "funding_h": 4.3943e-06,
-   "oi_usd": 296522182.67715013,
-   "premium": -0.0005048449
+   "funding_h": 1.01506e-05,
+   "oi_usd": 291278920.71519977,
+   "premium": -0.0005045608
   }
  },
- "items_24h": 96,
+ "items_24h": 87,
  "top_items": [
   {
    "id": "f5a0a5427d93ca7f",
@@ -104,20 +104,54 @@
    "score": 9437
   },
   {
-   "id": "6f4d102196596be4",
-   "ts": 1798064827,
-   "source": "truth",
+   "id": "4ce5dc42b62d71e9",
+   "ts": 1798140879,
+   "source": "government",
    "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: https://www.youtube.com/watch?v=OM8uxnfCqwo",
-   "url": "https://truthsocial.com/@realDonaldTrump/117837976506616897",
-   "domain": "truthsocial.com",
+   "kind": "official",
+   "title": "Presidential Message on Christmas",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "a4a8ae400cdc0a3c",
+   "ts": 1798133400,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "2b4b9f83bbbd6fb8",
+   "ts": 1798133400,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "aabb372a3098b33b",
+   "ts": 1798132727,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+   "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
     "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 7730
+   ]
   },
   {
    "id": "24200a5703ef89b3",
@@ -200,51 +234,13 @@
    "tags": [
     "macro"
    ]
-  },
-  {
-   "id": "80a7f9f5a37a7c1e",
-   "ts": 1798068306,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "7cbefd17a142188b",
-   "ts": 1798066028,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "a5d6763b7d622095",
-   "ts": 1798065479,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Congressional Bill H.R. 11270 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 12
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -256,11 +252,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 2
+   "n": 0
   },
   "White House": {
    "ok": true,
-   "n": 17
+   "n": 20
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -273,11 +269,11 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "European Central Bank": {
    "ok": true,
