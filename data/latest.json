@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-25T02:58:51Z",
- "generated_ts": 1798167531,
+ "generated_at": "2026-12-25T10:13:02Z",
+ "generated_ts": 1798193582,
  "prices": {
   "BTC": {
-   "p": 49339.6,
+   "p": 50366.4,
    "o": 49183.0,
-   "h": 49918.9,
-   "l": 46943.3,
-   "v": 6428.51631247
+   "h": 50488.0,
+   "l": 48018.0,
+   "v": 8172.5112716
   },
   "ETH": {
-   "p": 1562.65,
+   "p": 1597.43,
    "o": 1560.41,
    "h": 1602.62,
-   "l": 1524.3,
-   "v": 63699.23500079
+   "l": 1525.96,
+   "v": 64445.48161281
   },
   "SOL": {
-   "p": 61.35,
+   "p": 62.07,
    "o": 61.19,
-   "h": 62.19,
-   "l": 58.82,
-   "v": 491849.00994362
+   "h": 62.32,
+   "l": 59.56,
+   "v": 534801.27355093
   }
  },
  "change_7d": {
-  "BTC": 0.09631593022462964,
-  "ETH": 0.08309566394353954,
-  "SOL": 0.09481375868829087
+  "BTC": 0.1347797783221694,
+  "ETH": 0.1185896537221366,
+  "SOL": 0.12761316124341035
  },
  "sentiment": {
-  "score": 38.9,
+  "score": 44.4,
   "label": "Fear",
   "components": {
    "fng": 15.0,
-   "momentum": 74.07898255615741,
-   "news_tone": 27.43333333333333,
-   "crowding": 58.967612
+   "momentum": 83.69494458054234,
+   "crowding": 60.5918255
   },
   "weights": {
    "fng": 0.35,
@@ -51,25 +50,25 @@
   "label": "Extreme Fear",
   "ts": 1798156800
  },
- "news_tone_24h": -1.354,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2383961949.537,
-   "premium": -0.0003301466
+   "oi_usd": 2473988703.57036,
+   "premium": -2.38109e-05
   },
   "ETH": {
-   "funding_h": -4.312e-07,
-   "oi_usd": 1039932715.9140593,
-   "premium": -0.0003965411
+   "funding_h": 4.0187e-06,
+   "oi_usd": 1060590371.6951421,
+   "premium": -0.0004504448
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 297058516.11228,
-   "premium": -0.0004218585
+   "oi_usd": 298381350.57919985,
+   "premium": -0.000191611
   }
  },
- "items_24h": 39,
+ "items_24h": 37,
  "top_items": [
   {
    "id": "c788dec258fd02c0",
@@ -86,6 +85,34 @@
    ],
    "author": "Donald Trump",
    "score": 12837
+  },
+  {
+   "id": "3b8cb1dbdd84db71",
+   "ts": 1798185600,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "5888bc85c35713ae",
+   "ts": 1798182000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Liquidity Indicators in the JGB Markets (November)",
+   "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
   },
   {
    "id": "4ce5dc42b62d71e9",
@@ -164,72 +191,46 @@
    ]
   },
   {
-   "id": "a936c6afd8917d39",
-   "ts": 1798095600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-   "domain": "European Central Bank",
-   "org": "European Central Bank",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "d4dce312df122343",
-   "ts": 1798095600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-   "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "b0ba272e5b1a8d99",
-   "ts": 1798084020,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-   "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "cfba41fe14650883",
-   "ts": 1798163340,
+   "id": "9d1260268133d451",
+   "ts": 1798191745,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "6 of the biggest crypto security questions this year",
-   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "domain": "Cointelegraph",
    "org": "Cointelegraph",
    "tags": [
-    "crypto"
+    "crypto",
+    "BTC"
    ]
   },
   {
-   "id": "adb48437ac8c3a03",
-   "ts": 1798135263,
+   "id": "6821fee5fd54f641",
+   "ts": 1798191478,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "The Best AI Large Language Models of 2026",
-   "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-   "domain": "Decrypt",
-   "org": "Decrypt",
+   "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+   "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": []
+  },
+  {
+   "id": "ee9808a2de329a14",
+   "ts": 1798188247,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -273,15 +274,15 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "Bank of England": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 11
+   "n": 13
   },
   "BIS": {
    "ok": true,
@@ -319,7 +320,7 @@
   "Reddit r/Bitcoin": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 429: Too Many Requests"
+   "err": "HTTP Error 404: Not Found"
   }
  }
 }
