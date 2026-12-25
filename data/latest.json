@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-25T10:13:02Z",
- "generated_ts": 1798193582,
+ "generated_at": "2026-12-25T17:37:08Z",
+ "generated_ts": 1798220228,
  "prices": {
   "BTC": {
-   "p": 50366.4,
+   "p": 49382.2,
    "o": 49183.0,
-   "h": 50488.0,
-   "l": 48018.0,
-   "v": 8172.5112716
+   "h": 50937.2,
+   "l": 48172.3,
+   "v": 7646.33120525
   },
   "ETH": {
-   "p": 1597.43,
+   "p": 1569.71,
    "o": 1560.41,
-   "h": 1602.62,
+   "h": 1625.42,
    "l": 1525.96,
-   "v": 64445.48161281
+   "v": 54280.42338819
   },
   "SOL": {
-   "p": 62.07,
+   "p": 60.87,
    "o": 61.19,
-   "h": 62.32,
+   "h": 62.65,
    "l": 59.56,
-   "v": 534801.27355093
+   "v": 463402.12662429
   }
  },
  "change_7d": {
-  "BTC": 0.1347797783221694,
-  "ETH": 0.1185896537221366,
-  "SOL": 0.12761316124341035
+  "BTC": 0.08990198070343466,
+  "ETH": 0.052529715227677576,
+  "SOL": 0.0739176346356917
  },
  "sentiment": {
-  "score": 44.4,
+  "score": 41.6,
   "label": "Fear",
   "components": {
    "fng": 15.0,
-   "momentum": 83.69494458054234,
-   "crowding": 60.5918255
+   "momentum": 72.47549517585867,
+   "news_tone": 51.83333333333333,
+   "crowding": 52.337095
   },
   "weights": {
    "fng": 0.35,
@@ -50,26 +51,42 @@
   "label": "Extreme Fear",
   "ts": 1798156800
  },
- "news_tone_24h": null,
+ "news_tone_24h": 0.11,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2473988703.57036,
-   "premium": -2.38109e-05
+   "oi_usd": 2453370044.8453,
+   "premium": -0.00021659
   },
   "ETH": {
-   "funding_h": 4.0187e-06,
-   "oi_usd": 1060590371.6951421,
-   "premium": -0.0004504448
+   "funding_h": 1.4531e-06,
+   "oi_usd": 1032902758.4772303,
+   "premium": -0.0004712175
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 298381350.57919985,
-   "premium": -0.000191611
+   "funding_h": -7.5501e-06,
+   "oi_usd": 298631479.15344006,
+   "premium": -0.0005123287
   }
  },
- "items_24h": 37,
+ "items_24h": 26,
  "top_items": [
+  {
+   "id": "c5f98c8e5bf5d050",
+   "ts": 1798212325,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, whe",
+   "url": "https://truthsocial.com/@realDonaldTrump/117847642946250770",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 13480
+  },
   {
    "id": "c788dec258fd02c0",
    "ts": 1798157253,
@@ -85,6 +102,51 @@
    ],
    "author": "Donald Trump",
    "score": 12837
+  },
+  {
+   "id": "e27d98deecea99ed",
+   "ts": 1798196420,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+   "url": "https://truthsocial.com/@realDonaldTrump/117846600589294507",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 10657
+  },
+  {
+   "id": "03255fb8a6fadcce",
+   "ts": 1798218567,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "url": "https://truthsocial.com/@realDonaldTrump/117848052057978910",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 1633
+  },
+  {
+   "id": "06109a78c661d19d",
+   "ts": 1798203600,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
   },
   {
    "id": "3b8cb1dbdd84db71",
@@ -127,109 +189,59 @@
    "tags": []
   },
   {
-   "id": "a4a8ae400cdc0a3c",
-   "ts": 1798133400,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "2b4b9f83bbbd6fb8",
-   "ts": 1798133400,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "aabb372a3098b33b",
-   "ts": 1798132727,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
-   "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "24200a5703ef89b3",
-   "ts": 1798130700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests",
-   "url": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
-   "domain": "aol.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "ed1825026a796dcb",
-   "ts": 1798128000,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "JEPI Paid About $4 , 200 a Month on $500 , 000 in 2022 . The Last 12 Checks on Those Same Shares Averaged About $3 , 000",
-   "url": "https://247wallst.com/personal-finance/2026/12/24/jepi-paid-about-4200-a-month-on-500000-in-2022-the-last-12-checks-on-those-same-shares-averaged-about-3000/",
-   "domain": "247wallst.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "9d1260268133d451",
-   "ts": 1798191745,
+   "id": "699f780c12092dd5",
+   "ts": 1798218000,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "6821fee5fd54f641",
-   "ts": 1798191478,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-   "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+   "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
    "domain": "CoinDesk",
    "org": "CoinDesk",
-   "tags": []
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
   },
   {
-   "id": "ee9808a2de329a14",
-   "ts": 1798188247,
+   "id": "3a3a4bd45f795b1e",
+   "ts": 1798214698,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "domain": "Cointelegraph",
    "org": "Cointelegraph",
    "tags": [
     "crypto",
     "BTC"
+   ]
+  },
+  {
+   "id": "88156349021bcbc2",
+   "ts": 1798214464,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": []
+  },
+  {
+   "id": "8fd9af3fef4be9fb",
+   "ts": 1798210800,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+   "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto"
    ]
   }
  ],
@@ -253,7 +265,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 20
+   "n": 21
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -262,7 +274,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "CFTC": {
    "ok": true,
@@ -274,7 +286,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 5
+   "n": 4
   },
   "Bank of England": {
    "ok": true,
@@ -306,7 +318,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 36
+   "n": 32
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
@@ -320,7 +332,7 @@
   "Reddit r/Bitcoin": {
    "ok": false,
    "n": 0,
-   "err": "HTTP Error 404: Not Found"
+   "err": "HTTP Error 429: Too Many Requests"
   }
  }
 }
