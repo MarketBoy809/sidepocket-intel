@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-25T17:37:08Z",
- "generated_ts": 1798220228,
+ "generated_at": "2026-12-25T22:43:40Z",
+ "generated_ts": 1798238620,
  "prices": {
   "BTC": {
-   "p": 49382.2,
+   "p": 49850.0,
    "o": 49183.0,
-   "h": 50937.2,
-   "l": 48172.3,
-   "v": 7646.33120525
+   "h": 51340.0,
+   "l": 48824.4,
+   "v": 7599.14282517
   },
   "ETH": {
-   "p": 1569.71,
+   "p": 1590.62,
    "o": 1560.41,
    "h": 1625.42,
-   "l": 1525.96,
-   "v": 54280.42338819
+   "l": 1550.9,
+   "v": 46768.83597059
   },
   "SOL": {
-   "p": 60.87,
+   "p": 61.38,
    "o": 61.19,
    "h": 62.65,
-   "l": 59.56,
-   "v": 463402.12662429
+   "l": 60.57,
+   "v": 422282.81973146
   }
  },
  "change_7d": {
-  "BTC": 0.08990198070343466,
-  "ETH": 0.052529715227677576,
-  "SOL": 0.0739176346356917
+  "BTC": 0.08259753364569616,
+  "ETH": 0.0387919744355388,
+  "SOL": 0.052622527944969945
  },
  "sentiment": {
-  "score": 41.6,
+  "score": 42.9,
   "label": "Fear",
   "components": {
    "fng": 15.0,
-   "momentum": 72.47549517585867,
+   "momentum": 70.64938341142404,
    "news_tone": 51.83333333333333,
-   "crowding": 52.337095
+   "crowding": 61.855236500000004
   },
   "weights": {
    "fng": 0.35,
@@ -55,21 +55,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2453370044.8453,
-   "premium": -0.00021659
+   "oi_usd": 2454276544.216305,
+   "premium": -0.0001002366
   },
   "ETH": {
-   "funding_h": 1.4531e-06,
-   "oi_usd": 1032902758.4772303,
-   "premium": -0.0004712175
+   "funding_h": 7.4801e-06,
+   "oi_usd": 1044611582.1358801,
+   "premium": -0.0003770502
   },
   "SOL": {
-   "funding_h": -7.5501e-06,
-   "oi_usd": 298631479.15344006,
-   "premium": -0.0005123287
+   "funding_h": 1.25e-05,
+   "oi_usd": 299375882.1079599,
+   "premium": 1.62742e-05
   }
  },
- "items_24h": 26,
+ "items_24h": 27,
  "top_items": [
   {
    "id": "c5f98c8e5bf5d050",
@@ -137,6 +137,22 @@
    "score": 1633
   },
   {
+   "id": "1cffd7e4c24101d6",
+   "ts": 1798223366,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "RT @realDonaldTrumpMERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with re",
+   "url": "https://truthsocial.com/@realDonaldTrump/117848366522164562",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 7
+  },
+  {
    "id": "06109a78c661d19d",
    "ts": 1798203600,
    "source": "government",
@@ -177,16 +193,48 @@
    ]
   },
   {
-   "id": "4ce5dc42b62d71e9",
-   "ts": 1798140879,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Presidential Message on Christmas",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
+   "id": "625f928363d3e61e",
+   "ts": 1798235446,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
+    "ETH"
+   ]
+  },
+  {
+   "id": "79cfbace0a8ac285",
+   "ts": 1798221662,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "The 10 Most-Hyped Crypto Projects of 2026",
+   "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "8bef92f62ab31f86",
+   "ts": 1798221600,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
   },
   {
    "id": "699f780c12092dd5",
@@ -201,47 +249,6 @@
    "tags": [
     "crypto",
     "BTC"
-   ]
-  },
-  {
-   "id": "3a3a4bd45f795b1e",
-   "ts": 1798214698,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "88156349021bcbc2",
-   "ts": 1798214464,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": []
-  },
-  {
-   "id": "8fd9af3fef4be9fb",
-   "ts": 1798210800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-   "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto"
    ]
   }
  ],
@@ -265,7 +272,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 21
+   "n": 20
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -274,7 +281,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "CFTC": {
    "ok": true,
@@ -318,11 +325,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 32
+   "n": 30
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 24
+   "n": 25
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
