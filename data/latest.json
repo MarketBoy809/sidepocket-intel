@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-26T02:53:06Z",
- "generated_ts": 1798253586,
+ "generated_at": "2026-12-26T09:42:15Z",
+ "generated_ts": 1798278135,
  "prices": {
   "BTC": {
-   "p": 49548.1,
+   "p": 48952.1,
    "o": 49864.8,
    "h": 51340.0,
-   "l": 49105.0,
-   "v": 7610.04935679
+   "l": 48709.4,
+   "v": 7049.01361023
   },
   "ETH": {
-   "p": 1577.36,
+   "p": 1564.26,
    "o": 1587.97,
    "h": 1625.42,
-   "l": 1557.12,
-   "v": 49893.63095234
+   "l": 1551.26,
+   "v": 48472.50624713
   },
   "SOL": {
-   "p": 60.59,
+   "p": 59.94,
    "o": 61.33,
    "h": 62.65,
-   "l": 60.47,
-   "v": 410832.74505826
+   "l": 59.51,
+   "v": 364931.9670706
   }
  },
  "change_7d": {
-  "BTC": 0.06376229741135699,
-  "ETH": 0.0183727875113749,
-  "SOL": 0.02992602555480836
+  "BTC": 0.04482223453180048,
+  "ETH": -0.00038919691449784027,
+  "SOL": -0.005469915464942786
  },
  "sentiment": {
-  "score": 38.9,
+  "score": 35.2,
   "label": "Fear",
   "components": {
    "fng": 15.0,
-   "momentum": 65.94057435283925,
-   "crowding": 58.715543
+   "momentum": 61.20555863295012,
+   "news_tone": 24.983333333333334,
+   "crowding": 57.6338655
   },
   "weights": {
    "fng": 0.35,
@@ -50,25 +51,25 @@
   "label": "Extreme Fear",
   "ts": 1798243200
  },
- "news_tone_24h": null,
+ "news_tone_24h": -1.501,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.6708e-06,
-   "oi_usd": 2440704825.03372,
-   "premium": -0.0004859155
+   "funding_h": 1.25e-05,
+   "oi_usd": 2409067054.8937798,
+   "premium": -0.0005919334
   },
   "ETH": {
-   "funding_h": 9.7074e-06,
-   "oi_usd": 1030050372.7368004,
-   "premium": -0.0009497879
+   "funding_h": 8.7034e-06,
+   "oi_usd": 1025586580.9348199,
+   "premium": -0.0005111494
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 295233281.7560999,
-   "premium": 9.89528e-05
+   "funding_h": -2.887e-07,
+   "oi_usd": 287373214.0317601,
+   "premium": -0.0007469181
   }
  },
- "items_24h": 26,
+ "items_24h": 20,
  "top_items": [
   {
    "id": "c5f98c8e5bf5d050",
@@ -148,34 +149,6 @@
    "tags": []
   },
   {
-   "id": "3b8cb1dbdd84db71",
-   "ts": 1798185600,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "5888bc85c35713ae",
-   "ts": 1798182000,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Liquidity Indicators in the JGB Markets (November)",
-   "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
    "id": "bb47022a91150ff6",
    "ts": 1798250400,
    "source": "news",
@@ -248,6 +221,33 @@
     "crypto",
     "BTC"
    ]
+  },
+  {
+   "id": "3a3a4bd45f795b1e",
+   "ts": 1798214698,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
+   "id": "88156349021bcbc2",
+   "ts": 1798214464,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
