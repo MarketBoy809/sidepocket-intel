@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-26T16:13:39Z",
- "generated_ts": 1798301619,
+ "generated_at": "2026-12-26T20:45:38Z",
+ "generated_ts": 1798317938,
  "prices": {
   "BTC": {
-   "p": 49277.2,
+   "p": 49399.4,
    "o": 49864.8,
    "h": 51340.0,
    "l": 48627.7,
-   "v": 4441.89125858
+   "v": 4393.99032567
   },
   "ETH": {
-   "p": 1573.08,
+   "p": 1578.98,
    "o": 1587.97,
    "h": 1603.34,
    "l": 1551.26,
-   "v": 40006.16700864
+   "v": 39363.87045948
   },
   "SOL": {
-   "p": 59.91,
+   "p": 60.23,
    "o": 61.33,
    "h": 61.81,
    "l": 59.51,
-   "v": 238117.13609978
+   "v": 203863.41001093
   }
  },
  "change_7d": {
-  "BTC": 0.04493799213244666,
-  "ETH": 0.007392520433438484,
-  "SOL": -0.004976775049767821
+  "BTC": 0.054783533997807964,
+  "ETH": 0.023748104170177527,
+  "SOL": 0.007018716577540016
  },
  "sentiment": {
-  "score": 36.6,
+  "score": 31.8,
   "label": "Fear",
   "components": {
    "fng": 15.0,
-   "momentum": 61.23449803311166,
-   "crowding": 54.0997895
+   "momentum": 63.695883499451995,
+   "news_tone": 0.0,
+   "crowding": 60.4566295
   },
   "weights": {
    "fng": 0.35,
@@ -50,58 +51,67 @@
   "label": "Extreme Fear",
   "ts": 1798243200
  },
- "news_tone_24h": null,
+ "news_tone_24h": -4.723,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2465961845.868,
-   "premium": -0.0004054657
+   "oi_usd": 2505601460.124072,
+   "premium": -0.0003438303
   },
   "ETH": {
-   "funding_h": 5.8412e-06,
-   "oi_usd": 1033170281.9008808,
-   "premium": -0.0004890224
+   "funding_h": 9.5468e-06,
+   "oi_usd": 1046752950.0753603,
+   "premium": -0.0002910748
   },
   "SOL": {
-   "funding_h": -7.1089e-06,
-   "oi_usd": 295853416.06548,
-   "premium": -0.0006370149
+   "funding_h": 6.6015e-06,
+   "oi_usd": 295550809.07408,
+   "premium": -0.0003284944
   }
  },
- "items_24h": 10,
+ "items_24h": 8,
  "top_items": [
   {
-   "id": "03255fb8a6fadcce",
-   "ts": 1798218567,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer: https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "url": "https://truthsocial.com/@realDonaldTrump/117848052057978910",
-   "domain": "truthsocial.com",
+   "id": "fac48696a8aa854f",
+   "ts": 1798308000,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
    "tags": [
-    "macro",
+    "crypto",
     "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 1633
+   ]
   },
   {
-   "id": "1cffd7e4c24101d6",
-   "ts": 1798223366,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "RT @realDonaldTrumpMERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with re",
-   "url": "https://truthsocial.com/@realDonaldTrump/117848366522164562",
-   "domain": "truthsocial.com",
+   "id": "033767a3f6cac5fc",
+   "ts": 1798306200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+   "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 7
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
+   "id": "f33862726c58443c",
+   "ts": 1798304463,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+   "domain": "Decrypt",
+   "org": "Decrypt",
+   "tags": []
   },
   {
    "id": "0bca2d5df23aba61",
@@ -173,50 +183,6 @@
     "crypto",
     "ETH"
    ]
-  },
-  {
-   "id": "79cfbace0a8ac285",
-   "ts": 1798221662,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "The 10 Most-Hyped Crypto Projects of 2026",
-   "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "8bef92f62ab31f86",
-   "ts": 1798221600,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "699f780c12092dd5",
-   "ts": 1798218000,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-   "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
@@ -239,7 +205,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 18
+   "n": 17
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -292,7 +258,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 30
+   "n": 31
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
