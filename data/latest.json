@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-25T22:43:40Z",
- "generated_ts": 1798238620,
+ "generated_at": "2026-12-26T02:53:06Z",
+ "generated_ts": 1798253586,
  "prices": {
   "BTC": {
-   "p": 49850.0,
-   "o": 49183.0,
+   "p": 49548.1,
+   "o": 49864.8,
    "h": 51340.0,
-   "l": 48824.4,
-   "v": 7599.14282517
+   "l": 49105.0,
+   "v": 7610.04935679
   },
   "ETH": {
-   "p": 1590.62,
-   "o": 1560.41,
+   "p": 1577.36,
+   "o": 1587.97,
    "h": 1625.42,
-   "l": 1550.9,
-   "v": 46768.83597059
+   "l": 1557.12,
+   "v": 49893.63095234
   },
   "SOL": {
-   "p": 61.38,
-   "o": 61.19,
+   "p": 60.59,
+   "o": 61.33,
    "h": 62.65,
-   "l": 60.57,
-   "v": 422282.81973146
+   "l": 60.47,
+   "v": 410832.74505826
   }
  },
  "change_7d": {
-  "BTC": 0.08259753364569616,
-  "ETH": 0.0387919744355388,
-  "SOL": 0.052622527944969945
+  "BTC": 0.06376229741135699,
+  "ETH": 0.0183727875113749,
+  "SOL": 0.02992602555480836
  },
  "sentiment": {
-  "score": 42.9,
+  "score": 38.9,
   "label": "Fear",
   "components": {
    "fng": 15.0,
-   "momentum": 70.64938341142404,
-   "news_tone": 51.83333333333333,
-   "crowding": 61.855236500000004
+   "momentum": 65.94057435283925,
+   "crowding": 58.715543
   },
   "weights": {
    "fng": 0.35,
@@ -49,27 +48,27 @@
  "fear_greed": {
   "value": 15,
   "label": "Extreme Fear",
-  "ts": 1798156800
+  "ts": 1798243200
  },
- "news_tone_24h": 0.11,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2454276544.216305,
-   "premium": -0.0001002366
+   "funding_h": 1.6708e-06,
+   "oi_usd": 2440704825.03372,
+   "premium": -0.0004859155
   },
   "ETH": {
-   "funding_h": 7.4801e-06,
-   "oi_usd": 1044611582.1358801,
-   "premium": -0.0003770502
+   "funding_h": 9.7074e-06,
+   "oi_usd": 1030050372.7368004,
+   "premium": -0.0009497879
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 299375882.1079599,
-   "premium": 1.62742e-05
+   "oi_usd": 295233281.7560999,
+   "premium": 9.89528e-05
   }
  },
- "items_24h": 27,
+ "items_24h": 26,
  "top_items": [
   {
    "id": "c5f98c8e5bf5d050",
@@ -86,22 +85,6 @@
    ],
    "author": "Donald Trump",
    "score": 13480
-  },
-  {
-   "id": "c788dec258fd02c0",
-   "ts": 1798157253,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
-   "url": "https://truthsocial.com/@realDonaldTrump/117844033745177599",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 12837
   },
   {
    "id": "e27d98deecea99ed",
@@ -193,6 +176,21 @@
    ]
   },
   {
+   "id": "bb47022a91150ff6",
+   "ts": 1798250400,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
    "id": "625f928363d3e61e",
    "ts": 1798235446,
    "source": "news",
@@ -272,7 +270,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 20
+   "n": 18
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
