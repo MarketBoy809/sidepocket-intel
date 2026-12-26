@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-26T09:42:15Z",
- "generated_ts": 1798278135,
+ "generated_at": "2026-12-26T16:13:39Z",
+ "generated_ts": 1798301619,
  "prices": {
   "BTC": {
-   "p": 48952.1,
+   "p": 49277.2,
    "o": 49864.8,
    "h": 51340.0,
-   "l": 48709.4,
-   "v": 7049.01361023
+   "l": 48627.7,
+   "v": 4441.89125858
   },
   "ETH": {
-   "p": 1564.26,
+   "p": 1573.08,
    "o": 1587.97,
-   "h": 1625.42,
+   "h": 1603.34,
    "l": 1551.26,
-   "v": 48472.50624713
+   "v": 40006.16700864
   },
   "SOL": {
-   "p": 59.94,
+   "p": 59.91,
    "o": 61.33,
-   "h": 62.65,
+   "h": 61.81,
    "l": 59.51,
-   "v": 364931.9670706
+   "v": 238117.13609978
   }
  },
  "change_7d": {
-  "BTC": 0.04482223453180048,
-  "ETH": -0.00038919691449784027,
-  "SOL": -0.005469915464942786
+  "BTC": 0.04493799213244666,
+  "ETH": 0.007392520433438484,
+  "SOL": -0.004976775049767821
  },
  "sentiment": {
-  "score": 35.2,
+  "score": 36.6,
   "label": "Fear",
   "components": {
    "fng": 15.0,
-   "momentum": 61.20555863295012,
-   "news_tone": 24.983333333333334,
-   "crowding": 57.6338655
+   "momentum": 61.23449803311166,
+   "crowding": 54.0997895
   },
   "weights": {
    "fng": 0.35,
@@ -51,58 +50,26 @@
   "label": "Extreme Fear",
   "ts": 1798243200
  },
- "news_tone_24h": -1.501,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2409067054.8937798,
-   "premium": -0.0005919334
+   "oi_usd": 2465961845.868,
+   "premium": -0.0004054657
   },
   "ETH": {
-   "funding_h": 8.7034e-06,
-   "oi_usd": 1025586580.9348199,
-   "premium": -0.0005111494
+   "funding_h": 5.8412e-06,
+   "oi_usd": 1033170281.9008808,
+   "premium": -0.0004890224
   },
   "SOL": {
-   "funding_h": -2.887e-07,
-   "oi_usd": 287373214.0317601,
-   "premium": -0.0007469181
+   "funding_h": -7.1089e-06,
+   "oi_usd": 295853416.06548,
+   "premium": -0.0006370149
   }
  },
- "items_24h": 20,
+ "items_24h": 10,
  "top_items": [
-  {
-   "id": "c5f98c8e5bf5d050",
-   "ts": 1798212325,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, whe",
-   "url": "https://truthsocial.com/@realDonaldTrump/117847642946250770",
-   "domain": "truthsocial.com",
-   "tags": [
-    "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 13480
-  },
-  {
-   "id": "e27d98deecea99ed",
-   "ts": 1798196420,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
-   "url": "https://truthsocial.com/@realDonaldTrump/117846600589294507",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 10657
-  },
   {
    "id": "03255fb8a6fadcce",
    "ts": 1798218567,
@@ -137,16 +104,45 @@
    "score": 7
   },
   {
-   "id": "06109a78c661d19d",
-   "ts": 1798203600,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
-   "domain": "White House",
-   "org": "White House",
+   "id": "0bca2d5df23aba61",
+   "ts": 1798297263,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Every AI Tool You Need in 2027",
+   "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+   "domain": "Decrypt",
+   "org": "Decrypt",
    "tags": []
+  },
+  {
+   "id": "f4b5dc09309f2ab3",
+   "ts": 1798288200,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": [
+    "crypto",
+    "BTC"
+   ]
+  },
+  {
+   "id": "19d4c3de041115cc",
+   "ts": 1798286400,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto"
+   ]
   },
   {
    "id": "bb47022a91150ff6",
@@ -221,33 +217,6 @@
     "crypto",
     "BTC"
    ]
-  },
-  {
-   "id": "3a3a4bd45f795b1e",
-   "ts": 1798214698,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
-   "tags": [
-    "crypto",
-    "BTC"
-   ]
-  },
-  {
-   "id": "88156349021bcbc2",
-   "ts": 1798214464,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
