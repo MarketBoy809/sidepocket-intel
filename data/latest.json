@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-27T07:00:07Z",
- "generated_ts": 1798354807,
+ "generated_at": "2026-12-27T14:24:04Z",
+ "generated_ts": 1798381444,
  "prices": {
   "BTC": {
-   "p": 49293.3,
+   "p": 49715.6,
    "o": 49298.1,
-   "h": 49687.3,
-   "l": 48627.7,
-   "v": 2579.85466362
+   "h": 50162.3,
+   "l": 48908.4,
+   "v": 2790.02350552
   },
   "ETH": {
-   "p": 1581.22,
+   "p": 1590.13,
    "o": 1578.12,
-   "h": 1589.23,
-   "l": 1552.58,
-   "v": 22925.4742119
+   "h": 1602.47,
+   "l": 1566.01,
+   "v": 22992.57108604
   },
   "SOL": {
-   "p": 60.02,
+   "p": 60.3,
    "o": 59.92,
-   "h": 60.43,
+   "h": 60.67,
    "l": 59.38,
-   "v": 193490.9829695
+   "v": 224828.71947835
   }
  },
  "change_7d": {
-  "BTC": 0.05973434056853529,
-  "ETH": 0.02241792917046554,
-  "SOL": 0.009246805648957706
+  "BTC": 0.05357413855475207,
+  "ETH": 0.013843929526465877,
+  "SOL": -0.01877244531505058
  },
  "sentiment": {
-  "score": 38.9,
+  "score": 36.6,
   "label": "Fear",
   "components": {
    "fng": 16.0,
-   "momentum": 64.93358514213382,
-   "crowding": 57.431911
+   "momentum": 63.39353463868802,
+   "news_tone": 27.883333333333333,
+   "crowding": 57.8018385
   },
   "weights": {
    "fng": 0.35,
@@ -50,183 +51,179 @@
   "label": "Extreme Fear",
   "ts": 1798329600
  },
- "news_tone_24h": null,
+ "news_tone_24h": -1.327,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2513973488.33744,
-   "premium": -0.0003648525
+   "funding_h": 5.1702e-06,
+   "oi_usd": 2510517701.665605,
+   "premium": -0.0004623487
   },
   "ETH": {
-   "funding_h": -4.6386e-06,
-   "oi_usd": 1035583156.75812,
-   "premium": -0.0004296808
+   "funding_h": 3.7047e-06,
+   "oi_usd": 1034856315.5766501,
+   "premium": -0.0004713276
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 290484034.29228,
-   "premium": -0.0002829655
+   "oi_usd": 292158108.2112,
+   "premium": -0.0002949813
   }
  },
- "items_24h": 51,
+ "items_24h": 68,
  "top_items": [
   {
-   "id": "a77491cce463e91d",
-   "ts": 1798353900,
+   "id": "34baaa137e290ba7",
+   "ts": 1798373700,
    "source": "news",
-   "group": "news",
+   "group": "institution",
    "kind": "news",
-   "title": "SBI Yen Stablecoin JPYSC to Circulate on Ethereum Jan 6",
-   "url": "https://insidebitcoins.com/news/sbi-jpysc-ethereum-launch-january-6",
-   "domain": "insidebitcoins.com",
+   "title": "My Top 3 Dividend ETFs for 2027 for Investors Who Want Effortless Passive Income",
+   "url": "https://www.aol.com/articles/top-3-dividend-etfs-2027-100401000.html",
+   "domain": "aol.com",
    "tags": [
-    "crypto",
-    "ETH"
+    "institution"
    ]
   },
   {
-   "id": "0b65abbeec6edfa8",
-   "ts": 1798353900,
+   "id": "c3599bfe2f992c0a",
+   "ts": 1798380000,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "CBN restricts crypto payments to approved tokens",
-   "url": "https://insidebitcoins.com/news/nigeria-cbn-crypto-payment-rules-betting-exemption",
-   "domain": "insidebitcoins.com",
+   "title": "The West is building walls. Build your plan B first",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": []
+  },
+  {
+   "id": "633f5489900d61d3",
+   "ts": 1798379100,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "State AGs oppose fintech Dave national bank charter bid",
+   "url": "http://www.nepalnational.com/news/279525156/state-ags-oppose-fintech-dave-s-national-bank-charter-bid",
+   "domain": "nepalnational.com",
    "tags": [
     "crypto"
    ]
   },
   {
-   "id": "f3719102d6e576f4",
-   "ts": 1798349400,
+   "id": "a17337c7a3e82f76",
+   "ts": 1798379100,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "North Korean hackers used U . S . AI platforms to steal identities , documents and cryptocurrency ; more than 1 , 400 victims in scheme worth more …",
-   "url": "https://albeu.com/english/north-korean-hackers-used-u-s-ai-platforms-to-steal-identities-documents-and-cryptocurrency-more-than-1400-victims-in-scheme-worth-more/1155995/",
-   "domain": "albeu.com",
+   "title": "Canada wants a new cyber crime police force . Do we need it ?",
+   "url": "https://www.stcatharinesstandard.ca/news/canada/canada-wants-a-new-police-force-to-fight-ai-driven-financial-crimes-will-it-help-solve-our-dirty-money-problem/article_cb696dc3-3369-52d2-a3f6-b721a234e55c.html",
+   "domain": "stcatharinesstandard.ca",
    "tags": [
-    "crypto",
-    "geo"
+    "crypto"
    ]
   },
   {
-   "id": "70efe6b530a4da43",
-   "ts": 1798349400,
+   "id": "9dba0b481a609b95",
+   "ts": 1798378200,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "North Korean hackers used AI to steal $400M in crypto , WSJ reports",
-   "url": "http://www.jpost.com/international/article-919428",
-   "domain": "jpost.com",
+   "title": "State AGs oppose fintech Dave national bank charter bid",
+   "url": "http://www.memphissun.com/news/279525156/state-ags-oppose-fintech-dave-s-national-bank-charter-bid",
+   "domain": "memphissun.com",
    "tags": [
-    "crypto",
-    "geo"
+    "crypto"
    ]
   },
   {
-   "id": "9666f89f3df2ae2a",
-   "ts": 1798349400,
+   "id": "86d0ce84801e22f0",
+   "ts": 1798378200,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Ramit Sethi money red flags include Kiyosaki or Grant Cardone fans",
-   "url": "https://www.aol.com/articles/ramit-sethis-money-red-flags-003300000.html",
+   "title": "State AGs oppose fintech Dave national bank charter bid",
+   "url": "http://www.sandiegosun.com/news/279525156/state-ags-oppose-fintech-dave-s-national-bank-charter-bid",
+   "domain": "sandiegosun.com",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "8a11a7e5bd7c2b3b",
+   "ts": 1798377300,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "State AGs oppose fintech Dave national bank charter bid",
+   "url": "http://www.afghanistansun.com/news/279525156/state-ags-oppose-fintech-dave-s-national-bank-charter-bid",
+   "domain": "afghanistansun.com",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "ed7cabea4d04f61d",
+   "ts": 1798377300,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "State AGs oppose fintech Dave national bank charter bid",
+   "url": "http://www.oklahomacitysun.com/news/279525156/state-ags-oppose-fintech-dave-s-national-bank-charter-bid",
+   "domain": "oklahomacitysun.com",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "8114445b3fd1cb5a",
+   "ts": 1798377300,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Canada wants a new cyber crime police force . Do we need it ?",
+   "url": "https://www.niagarafallsreview.ca/news/canada/canada-wants-a-new-police-force-to-fight-ai-driven-financial-crimes-will-it-help-solve-our-dirty-money-problem/article_5a42303e-7866-559a-822c-429563b1f133.html",
+   "domain": "niagarafallsreview.ca",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "83beb1ba8978313b",
+   "ts": 1798373700,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "17 - year - old defense plant worker charged with espionage",
+   "url": "https://www.israelnationalnews.com/news/439652",
+   "domain": "israelnationalnews.com",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "710dac649ec22450",
+   "ts": 1798373700,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "The criminals sentenced to jail in Suffolk this week | East Anglian Daily Times",
+   "url": "https://www.eadt.co.uk/news/26847817.criminals-sentenced-jail-suffolk-week/",
+   "domain": "eadt.co.uk",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "e190db0f5cd21685",
+   "ts": 1798373700,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Tax Attorney : 4 Predictions for Your Taxes and Money in 2027",
+   "url": "https://www.aol.com/articles/tax-attorney-4-predictions-taxes-113029000.html",
    "domain": "aol.com",
    "tags": [
     "crypto"
-   ]
-  },
-  {
-   "id": "67c1466f9005e7ab",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
-   "url": "https://www.myjoyonline.com/gyampo-questions-why-electricity-consumers-must-pay-for-exchange-rate-risks/",
-   "domain": "myjoyonline.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "0d28e7ce50cb84e6",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "CAIR condemns myth of Gaza ceasefire after Israeli attacks kill 7 Palestinians",
-   "url": "https://aa.com.tr/en/americas/cair-condemns-myth-of-gaza-ceasefire-after-israeli-attacks-kill-7-palestinians/4172081",
-   "domain": "aa.com.tr",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "c8225b64677f49c2",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Russia and Ukraine launch mutual attacks post - ceasefire",
-   "url": "https://www.examiner.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
-   "domain": "examiner.com.au",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "12078a0ce8a65214",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Zelensky Warns of Potential Massive Russian Strikes Before New Year , Urges De - escalation",
-   "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909",
-   "domain": "gulfnews.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "d2dbb9c4c553f083",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Israel targets Hezbollah official in strike near Beirut",
-   "url": "https://www.examiner.com.au/story/9414179/israel-targets-hezbollah-official-in-strike-near-beirut/",
-   "domain": "examiner.com.au",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "fe96629863b109ec",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Russia and Ukraine launch mutual attacks post - ceasefire",
-   "url": "https://www.bendigoadvertiser.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
-   "domain": "bendigoadvertiser.com.au",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "0fb1c932824a3595",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Israel targets Hezbollah official in strike near Beirut",
-   "url": "https://www.bendigoadvertiser.com.au/story/9414179/israel-targets-hezbollah-official-in-strike-near-beirut/",
-   "domain": "bendigoadvertiser.com.au",
-   "tags": [
-    "geo"
    ]
   }
  ],
@@ -234,7 +231,7 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 5
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -246,7 +243,7 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 1
   },
   "White House": {
    "ok": true,
@@ -307,7 +304,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 24
+   "n": 22
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
