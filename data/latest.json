@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-26T20:45:38Z",
- "generated_ts": 1798317938,
+ "generated_at": "2026-12-27T00:33:24Z",
+ "generated_ts": 1798331604,
  "prices": {
   "BTC": {
-   "p": 49399.4,
-   "o": 49864.8,
-   "h": 51340.0,
+   "p": 49393.3,
+   "o": 49298.1,
+   "h": 50085.4,
    "l": 48627.7,
-   "v": 4393.99032567
+   "v": 3397.25695635
   },
   "ETH": {
-   "p": 1578.98,
-   "o": 1587.97,
-   "h": 1603.34,
+   "p": 1581.08,
+   "o": 1578.12,
+   "h": 1592.88,
    "l": 1551.26,
-   "v": 39363.87045948
+   "v": 30510.09967483
   },
   "SOL": {
-   "p": 60.23,
-   "o": 61.33,
-   "h": 61.81,
+   "p": 60.01,
+   "o": 59.92,
+   "h": 61.5,
    "l": 59.51,
-   "v": 203863.41001093
+   "v": 173884.29377889
   }
  },
  "change_7d": {
-  "BTC": 0.054783533997807964,
-  "ETH": 0.023748104170177527,
-  "SOL": 0.007018716577540016
+  "BTC": 0.04800841912123402,
+  "ETH": 0.009622028303093869,
+  "SOL": -0.005642217059409166
  },
  "sentiment": {
-  "score": 31.8,
+  "score": 35.0,
   "label": "Fear",
   "components": {
-   "fng": 15.0,
-   "momentum": 63.695883499451995,
-   "news_tone": 0.0,
-   "crowding": 60.4566295
+   "fng": 16.0,
+   "momentum": 62.00210478030851,
+   "news_tone": 30.316666666666663,
+   "crowding": 47.8479965
   },
   "weights": {
    "fng": 0.35,
@@ -47,141 +47,184 @@
   }
  },
  "fear_greed": {
-  "value": 15,
+  "value": 16,
   "label": "Extreme Fear",
-  "ts": 1798243200
+  "ts": 1798329600
  },
- "news_tone_24h": -4.723,
+ "news_tone_24h": -1.181,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2505601460.124072,
-   "premium": -0.0003438303
+   "oi_usd": 2551070503.34262,
+   "premium": -0.0002346454
   },
   "ETH": {
-   "funding_h": 9.5468e-06,
-   "oi_usd": 1046752950.0753603,
-   "premium": -0.0002910748
+   "funding_h": -1.0626e-06,
+   "oi_usd": 1040656865.0460001,
+   "premium": -0.0004297324
   },
   "SOL": {
-   "funding_h": 6.6015e-06,
-   "oi_usd": 295550809.07408,
-   "premium": -0.0003284944
+   "funding_h": -1.73333e-05,
+   "oi_usd": 300768656.04352003,
+   "premium": -0.0006325953
   }
  },
- "items_24h": 8,
+ "items_24h": 47,
  "top_items": [
   {
-   "id": "fac48696a8aa854f",
-   "ts": 1798308000,
+   "id": "67c1466f9005e7ab",
+   "ts": 1798327800,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
+   "url": "https://www.myjoyonline.com/gyampo-questions-why-electricity-consumers-must-pay-for-exchange-rate-risks/",
+   "domain": "myjoyonline.com",
    "tags": [
-    "crypto",
-    "regulation"
+    "geo"
    ]
   },
   {
-   "id": "033767a3f6cac5fc",
-   "ts": 1798306200,
+   "id": "0d28e7ce50cb84e6",
+   "ts": 1798327800,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-   "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
+   "title": "CAIR condemns myth of Gaza ceasefire after Israeli attacks kill 7 Palestinians",
+   "url": "https://aa.com.tr/en/americas/cair-condemns-myth-of-gaza-ceasefire-after-israeli-attacks-kill-7-palestinians/4172081",
+   "domain": "aa.com.tr",
    "tags": [
-    "crypto",
-    "BTC"
+    "geo"
    ]
   },
   {
-   "id": "f33862726c58443c",
-   "ts": 1798304463,
+   "id": "c8225b64677f49c2",
+   "ts": 1798327800,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-   "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": []
-  },
-  {
-   "id": "0bca2d5df23aba61",
-   "ts": 1798297263,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Every AI Tool You Need in 2027",
-   "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-   "domain": "Decrypt",
-   "org": "Decrypt",
-   "tags": []
-  },
-  {
-   "id": "f4b5dc09309f2ab3",
-   "ts": 1798288200,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
+   "title": "Russia and Ukraine launch mutual attacks post - ceasefire",
+   "url": "https://www.examiner.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+   "domain": "examiner.com.au",
    "tags": [
-    "crypto",
-    "BTC"
+    "geo"
    ]
   },
   {
-   "id": "19d4c3de041115cc",
-   "ts": 1798286400,
+   "id": "12078a0ce8a65214",
+   "ts": 1798327800,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Zelensky Warns of Potential Massive Russian Strikes Before New Year , Urges De - escalation",
+   "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909",
+   "domain": "gulfnews.com",
    "tags": [
-    "crypto"
+    "geo"
    ]
   },
   {
-   "id": "bb47022a91150ff6",
-   "ts": 1798250400,
+   "id": "d2dbb9c4c553f083",
+   "ts": 1798327800,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
+   "title": "Israel targets Hezbollah official in strike near Beirut",
+   "url": "https://www.examiner.com.au/story/9414179/israel-targets-hezbollah-official-in-strike-near-beirut/",
+   "domain": "examiner.com.au",
    "tags": [
-    "crypto",
-    "BTC"
+    "geo"
    ]
   },
   {
-   "id": "625f928363d3e61e",
-   "ts": 1798235446,
+   "id": "fe96629863b109ec",
+   "ts": 1798327800,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "domain": "Cointelegraph",
-   "org": "Cointelegraph",
+   "title": "Russia and Ukraine launch mutual attacks post - ceasefire",
+   "url": "https://www.bendigoadvertiser.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+   "domain": "bendigoadvertiser.com.au",
    "tags": [
-    "crypto",
-    "ETH"
+    "geo"
+   ]
+  },
+  {
+   "id": "0fb1c932824a3595",
+   "ts": 1798327800,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Israel targets Hezbollah official in strike near Beirut",
+   "url": "https://www.bendigoadvertiser.com.au/story/9414179/israel-targets-hezbollah-official-in-strike-near-beirut/",
+   "domain": "bendigoadvertiser.com.au",
+   "tags": [
+    "geo"
+   ]
+  },
+  {
+   "id": "386097e014acd314",
+   "ts": 1798327800,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "2 women killed , 24 people injured in Saudi Arabia by debris from intercepted Houthi missile",
+   "url": "https://aa.com.tr/en/world/2-women-killed-24-people-injured-in-saudi-arabia-by-debris-from-intercepted-houthi-missile/4171927",
+   "domain": "aa.com.tr",
+   "tags": [
+    "geo"
+   ]
+  },
+  {
+   "id": "f82515d38a798b52",
+   "ts": 1798327800,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Israeli fire kills at least 4 people in Gaza , and other Mideast news – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news-12/",
+   "domain": "ghanamma.com",
+   "tags": [
+    "geo"
+   ]
+  },
+  {
+   "id": "f47dafb3cfa6af1b",
+   "ts": 1798327800,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+   "url": "https://www.nbcnews.com/world/middle-east/idf-targets-hezbollah-official-rcna616520",
+   "domain": "nbcnews.com",
+   "tags": [
+    "geo"
+   ]
+  },
+  {
+   "id": "8d18bc1cf16c374e",
+   "ts": 1798327800,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Goldco Survey With Money . com Finds Well - Diversified Retirement Savers Nearly Three Times as Confident About Retirement",
+   "url": "http://www.dallassun.com/news/279526281/goldco-survey-with-moneycom-finds-well-diversified-retirement-savers-nearly-three-times-as-confident-about-retirement",
+   "domain": "dallassun.com",
+   "tags": [
+    "geo"
+   ]
+  },
+  {
+   "id": "00f6a73513a19cc2",
+   "ts": 1798327800,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Finland calls Russia top security threat , says direct talks with Putin needed",
+   "url": "https://aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110",
+   "domain": "aa.com.tr",
+   "tags": [
+    "geo"
    ]
   }
  ],
@@ -193,7 +236,7 @@
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 40
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -262,7 +305,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 25
+   "n": 24
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
