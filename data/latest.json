@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-27T00:33:24Z",
- "generated_ts": 1798331604,
+ "generated_at": "2026-12-27T07:00:07Z",
+ "generated_ts": 1798354807,
  "prices": {
   "BTC": {
-   "p": 49393.3,
+   "p": 49293.3,
    "o": 49298.1,
-   "h": 50085.4,
+   "h": 49687.3,
    "l": 48627.7,
-   "v": 3397.25695635
+   "v": 2579.85466362
   },
   "ETH": {
-   "p": 1581.08,
+   "p": 1581.22,
    "o": 1578.12,
-   "h": 1592.88,
-   "l": 1551.26,
-   "v": 30510.09967483
+   "h": 1589.23,
+   "l": 1552.58,
+   "v": 22925.4742119
   },
   "SOL": {
-   "p": 60.01,
+   "p": 60.02,
    "o": 59.92,
-   "h": 61.5,
-   "l": 59.51,
-   "v": 173884.29377889
+   "h": 60.43,
+   "l": 59.38,
+   "v": 193490.9829695
   }
  },
  "change_7d": {
-  "BTC": 0.04800841912123402,
-  "ETH": 0.009622028303093869,
-  "SOL": -0.005642217059409166
+  "BTC": 0.05973434056853529,
+  "ETH": 0.02241792917046554,
+  "SOL": 0.009246805648957706
  },
  "sentiment": {
-  "score": 35.0,
+  "score": 38.9,
   "label": "Fear",
   "components": {
    "fng": 16.0,
-   "momentum": 62.00210478030851,
-   "news_tone": 30.316666666666663,
-   "crowding": 47.8479965
+   "momentum": 64.93358514213382,
+   "crowding": 57.431911
   },
   "weights": {
    "fng": 0.35,
@@ -51,26 +50,94 @@
   "label": "Extreme Fear",
   "ts": 1798329600
  },
- "news_tone_24h": -1.181,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2551070503.34262,
-   "premium": -0.0002346454
+   "oi_usd": 2513973488.33744,
+   "premium": -0.0003648525
   },
   "ETH": {
-   "funding_h": -1.0626e-06,
-   "oi_usd": 1040656865.0460001,
-   "premium": -0.0004297324
+   "funding_h": -4.6386e-06,
+   "oi_usd": 1035583156.75812,
+   "premium": -0.0004296808
   },
   "SOL": {
-   "funding_h": -1.73333e-05,
-   "oi_usd": 300768656.04352003,
-   "premium": -0.0006325953
+   "funding_h": 1.25e-05,
+   "oi_usd": 290484034.29228,
+   "premium": -0.0002829655
   }
  },
- "items_24h": 47,
+ "items_24h": 51,
  "top_items": [
+  {
+   "id": "a77491cce463e91d",
+   "ts": 1798353900,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "SBI Yen Stablecoin JPYSC to Circulate on Ethereum Jan 6",
+   "url": "https://insidebitcoins.com/news/sbi-jpysc-ethereum-launch-january-6",
+   "domain": "insidebitcoins.com",
+   "tags": [
+    "crypto",
+    "ETH"
+   ]
+  },
+  {
+   "id": "0b65abbeec6edfa8",
+   "ts": 1798353900,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "CBN restricts crypto payments to approved tokens",
+   "url": "https://insidebitcoins.com/news/nigeria-cbn-crypto-payment-rules-betting-exemption",
+   "domain": "insidebitcoins.com",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "f3719102d6e576f4",
+   "ts": 1798349400,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "North Korean hackers used U . S . AI platforms to steal identities , documents and cryptocurrency ; more than 1 , 400 victims in scheme worth more …",
+   "url": "https://albeu.com/english/north-korean-hackers-used-u-s-ai-platforms-to-steal-identities-documents-and-cryptocurrency-more-than-1400-victims-in-scheme-worth-more/1155995/",
+   "domain": "albeu.com",
+   "tags": [
+    "crypto",
+    "geo"
+   ]
+  },
+  {
+   "id": "70efe6b530a4da43",
+   "ts": 1798349400,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "North Korean hackers used AI to steal $400M in crypto , WSJ reports",
+   "url": "http://www.jpost.com/international/article-919428",
+   "domain": "jpost.com",
+   "tags": [
+    "crypto",
+    "geo"
+   ]
+  },
+  {
+   "id": "9666f89f3df2ae2a",
+   "ts": 1798349400,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Ramit Sethi money red flags include Kiyosaki or Grant Cardone fans",
+   "url": "https://www.aol.com/articles/ramit-sethis-money-red-flags-003300000.html",
+   "domain": "aol.com",
+   "tags": [
+    "crypto"
+   ]
+  },
   {
    "id": "67c1466f9005e7ab",
    "ts": 1798327800,
@@ -161,82 +228,17 @@
    "tags": [
     "geo"
    ]
-  },
-  {
-   "id": "386097e014acd314",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "2 women killed , 24 people injured in Saudi Arabia by debris from intercepted Houthi missile",
-   "url": "https://aa.com.tr/en/world/2-women-killed-24-people-injured-in-saudi-arabia-by-debris-from-intercepted-houthi-missile/4171927",
-   "domain": "aa.com.tr",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "f82515d38a798b52",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Israeli fire kills at least 4 people in Gaza , and other Mideast news – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news-12/",
-   "domain": "ghanamma.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "f47dafb3cfa6af1b",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-   "url": "https://www.nbcnews.com/world/middle-east/idf-targets-hezbollah-official-rcna616520",
-   "domain": "nbcnews.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "8d18bc1cf16c374e",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Goldco Survey With Money . com Finds Well - Diversified Retirement Savers Nearly Three Times as Confident About Retirement",
-   "url": "http://www.dallassun.com/news/279526281/goldco-survey-with-moneycom-finds-well-diversified-retirement-savers-nearly-three-times-as-confident-about-retirement",
-   "domain": "dallassun.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "00f6a73513a19cc2",
-   "ts": 1798327800,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Finland calls Russia top security threat , says direct talks with Putin needed",
-   "url": "https://aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110",
-   "domain": "aa.com.tr",
-   "tags": [
-    "geo"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 5
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 40
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
