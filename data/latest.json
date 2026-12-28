@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-27T23:41:05Z",
- "generated_ts": 1798414865,
+ "generated_at": "2026-12-28T05:58:06Z",
+ "generated_ts": 1798437486,
  "prices": {
   "BTC": {
-   "p": 49168.6,
-   "o": 49298.1,
+   "p": 48337.7,
+   "o": 49244.1,
    "h": 50355.5,
-   "l": 48900.8,
-   "v": 3762.9285079
+   "l": 48175.2,
+   "v": 4113.29847481
   },
   "ETH": {
-   "p": 1574.0,
-   "o": 1578.12,
+   "p": 1553.91,
+   "o": 1577.92,
    "h": 1616.59,
-   "l": 1566.16,
-   "v": 31605.80549353
+   "l": 1550.66,
+   "v": 34293.18958257
   },
   "SOL": {
-   "p": 59.64,
-   "o": 59.92,
+   "p": 59.02,
+   "o": 59.76,
    "h": 61.29,
-   "l": 59.18,
-   "v": 298086.06517382
+   "l": 58.84,
+   "v": 302523.43791304
   }
  },
  "change_7d": {
-  "BTC": 0.07832951077491365,
-  "ETH": 0.040560220414589294,
-  "SOL": 0.02454824411864993
+  "BTC": 0.05804736045595598,
+  "ETH": 0.031792213989369475,
+  "SOL": -0.0006753334458888933
  },
  "sentiment": {
-  "score": 37.4,
+  "score": 36.3,
   "label": "Fear",
   "components": {
-   "fng": 16.0,
-   "momentum": 69.58237769372842,
-   "crowding": 44.37973
+   "fng": 13.0,
+   "momentum": 64.511840113989,
+   "crowding": 52.849263
   },
   "weights": {
    "fng": 0.35,
@@ -46,29 +46,29 @@
   }
  },
  "fear_greed": {
-  "value": 16,
+  "value": 13,
   "label": "Extreme Fear",
-  "ts": 1798329600
+  "ts": 1798416000
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 8.7251e-06,
-   "oi_usd": 2510394890.2285,
-   "premium": -0.0004267859
+   "funding_h": 1.25e-05,
+   "oi_usd": 2439778521.41192,
+   "premium": -0.000260435
   },
   "ETH": {
-   "funding_h": -6.8018e-06,
-   "oi_usd": 1023745619.7647998,
-   "premium": -0.000571356
+   "funding_h": 9.5405e-06,
+   "oi_usd": 1010595368.9340001,
+   "premium": -0.0003856785
   },
   "SOL": {
-   "funding_h": -1.73213e-05,
-   "oi_usd": 297162796.06248003,
-   "premium": -0.0005530417
+   "funding_h": -1.42343e-05,
+   "oi_usd": 289011014.65835994,
+   "premium": -0.000534935
   }
  },
- "items_24h": 138,
+ "items_24h": 187,
  "top_items": [
   {
    "id": "b3da88213ec0469c",
@@ -138,6 +138,20 @@
    "score": 7128
   },
   {
+   "id": "f06b19d609f955e1",
+   "ts": 1798415400,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
    "id": "34baaa137e290ba7",
    "ts": 1798373700,
    "source": "news",
@@ -151,93 +165,80 @@
    ]
   },
   {
-   "id": "edc84c18a744207b",
-   "ts": 1798413300,
+   "id": "638ca3a894bebdd1",
+   "ts": 1798435888,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "UN Urges Ratification Of Cybercrime Treaty As Threat Grows",
-   "url": "https://www.scoop.co.nz/stories/WO2612/S00246/un-urges-ratification-of-cybercrime-treaty-as-threat-grows.htm",
-   "domain": "scoop.co.nz",
-   "tags": [
-    "crypto"
-   ]
+   "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+   "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
+   "tags": []
   },
   {
-   "id": "9a625c6e2910f542",
-   "ts": 1798413300,
+   "id": "2b9059cfe7ae8de0",
+   "ts": 1798434900,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Yearender : Iran through 2026 -- weathering war and sanctions",
-   "url": "http://www.pakistantelegraph.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
-   "domain": "pakistantelegraph.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "9c483fc13c61b697",
-   "ts": 1798413300,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Strong dollar , year - end demand may keep rupee under pressure at 92 - 94 per USD : UBI",
-   "url": "http://www.caribbeanherald.com/news/279524237/strong-dollar-year-end-demand-may-keep-rupee-under-pressure-at-92-94-per-usd-ubi",
-   "domain": "caribbeanherald.com",
+   "title": "Gold drops over 1 % as Fed rate - hike bets , firm dollar weigh",
+   "url": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
+   "domain": "myjoyonline.com",
    "tags": [
     "macro",
     "geo"
    ]
   },
   {
-   "id": "bf8ad46f0ac48da3",
-   "ts": 1798413300,
+   "id": "939004ec0996b7f9",
+   "ts": 1798434900,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Middle East News : Israel steps up air raids on Lebanon",
-   "url": "https://www.gdnonline.com:443/Details/1417035",
-   "domain": "gdnonline.com",
+   "title": "Gold , silver prices today 28 December , Monday : Check 24K , 22K gold rates , 999 silver in Delhi , Mumbai , Chennai",
+   "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-december-monday-check-24k-22k-gold-rates-999-silver-in-delhi-mumbai-chennai-11798430063537.html",
+   "domain": "livemint.com",
    "tags": [
     "geo"
    ]
   },
   {
-   "id": "64be4768a54bac24",
-   "ts": 1798413300,
+   "id": "31c5c5d9343395ba",
+   "ts": 1798434900,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Finland confirms missile that violated its airspace was Russian Kh - 101 cruise missile",
-   "url": "https://aa.com.tr/en/europe/finland-confirms-missile-that-violated-its-airspace-was-russian-kh-101-cruise-missile/4172767",
-   "domain": "aa.com.tr",
+   "title": "Gold , Silver , Small Caps , REITs : Which investments beat inflation in 2026 ? Only 2 made the cut",
+   "url": "https://www.livemint.com/money/gold-silver-small-caps-reits-which-investments-beat-inflation-in-2026-only-2-made-the-cut-11798368559731.html",
+   "domain": "livemint.com",
+   "tags": [
+    "macro",
+    "geo"
+   ]
+  },
+  {
+   "id": "ec2cc2b758d184b6",
+   "ts": 1798434900,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Quick Overview : 301 Tariffs Unlikely to Affect Asia - Pacific Growth Projections – Thailand Business News",
+   "url": "https://www.thailand-business-news.com/united-states/345225-quick-overview-301-tariffs-unlikely-to-affect-asia-pacific-growth-projections",
+   "domain": "thailand-business-news.com",
    "tags": [
     "geo"
    ]
   },
   {
-   "id": "208e0ccbbf1ea6f1",
-   "ts": 1798413300,
+   "id": "e63019c646833147",
+   "ts": 1798434900,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Trump claims Cuba is expanding its drone , missile arsenal",
-   "url": "https://aa.com.tr/en/americas/trump-claims-cuba-is-expanding-its-drone-missile-arsenal/4172776",
-   "domain": "aa.com.tr",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "7ffc046beaf081e7",
-   "ts": 1798413300,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Ukraine strikes inside Russia using its own ballistic missile for first time , Zelensky says - LocalNews8 . com",
-   "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
-   "domain": "localnews8.com",
+   "title": "Latest Dispatches",
+   "url": "https://newsroomamerica.com/?before=133756",
+   "domain": "newsroomamerica.com",
    "tags": [
     "geo"
    ]
@@ -247,7 +248,7 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 5
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -263,7 +264,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 16
+   "n": 15
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -284,7 +285,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "Bank of England": {
    "ok": true,
@@ -292,7 +293,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 13
+   "n": 11
   },
   "BIS": {
    "ok": true,
@@ -320,7 +321,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 23
+   "n": 18
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
