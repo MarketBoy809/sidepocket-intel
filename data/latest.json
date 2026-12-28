@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-28T05:58:06Z",
- "generated_ts": 1798437486,
+ "generated_at": "2026-12-28T16:16:45Z",
+ "generated_ts": 1798474605,
  "prices": {
   "BTC": {
-   "p": 48337.7,
+   "p": 48432.0,
    "o": 49244.1,
    "h": 50355.5,
-   "l": 48175.2,
-   "v": 4113.29847481
+   "l": 47647.3,
+   "v": 4821.04132622
   },
   "ETH": {
-   "p": 1553.91,
+   "p": 1537.87,
    "o": 1577.92,
    "h": 1616.59,
-   "l": 1550.66,
-   "v": 34293.18958257
+   "l": 1520.53,
+   "v": 42017.34331971
   },
   "SOL": {
-   "p": 59.02,
+   "p": 58.79,
    "o": 59.76,
    "h": 61.29,
-   "l": 58.84,
-   "v": 302523.43791304
+   "l": 58.01,
+   "v": 313454.74932661
   }
  },
  "change_7d": {
-  "BTC": 0.05804736045595598,
-  "ETH": 0.031792213989369475,
-  "SOL": -0.0006753334458888933
+  "BTC": 0.0746428019095468,
+  "ETH": 0.04035353262338506,
+  "SOL": 0.01905751905751908
  },
  "sentiment": {
-  "score": 36.3,
+  "score": 34.9,
   "label": "Fear",
   "components": {
    "fng": 13.0,
-   "momentum": 64.511840113989,
-   "crowding": 52.849263
+   "momentum": 68.6607004773867,
+   "news_tone": 17.216666666666665,
+   "crowding": 58.607868
   },
   "weights": {
    "fng": 0.35,
@@ -50,26 +51,42 @@
   "label": "Extreme Fear",
   "ts": 1798416000
  },
- "news_tone_24h": null,
+ "news_tone_24h": -1.967,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2439778521.41192,
-   "premium": -0.000260435
+   "funding_h": 6.952e-06,
+   "oi_usd": 2444203360.1545997,
+   "premium": -0.0006394521
   },
   "ETH": {
-   "funding_h": 9.5405e-06,
-   "oi_usd": 1010595368.9340001,
-   "premium": -0.0003856785
+   "funding_h": 4.3301e-06,
+   "oi_usd": 1023211675.2250401,
+   "premium": -0.0004547226
   },
   "SOL": {
-   "funding_h": -1.42343e-05,
-   "oi_usd": 289011014.65835994,
-   "premium": -0.000534935
+   "funding_h": 1.23011e-05,
+   "oi_usd": 286947030.4703199,
+   "premium": -0.0007252445
   }
  },
- "items_24h": 187,
+ "items_24h": 193,
  "top_items": [
+  {
+   "id": "2e4136725877d005",
+   "ts": 1798441683,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroye",
+   "url": "https://truthsocial.com/@realDonaldTrump/117862674195337436",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 47434
+  },
   {
    "id": "b3da88213ec0469c",
    "ts": 1798390945,
@@ -86,6 +103,38 @@
    ],
    "author": "Donald Trump",
    "score": 28285
+  },
+  {
+   "id": "fc04934a300dfb1f",
+   "ts": 1798435849,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: https://www.newsmax.com/finance/streettalk/white-house-donald-trump-economy/2026/11/30/id/1277931/",
+   "url": "https://truthsocial.com/@realDonaldTrump/117862291840347436",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 12376
+  },
+  {
+   "id": "9f19be324eca6412",
+   "ts": 1798435823,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Trump Hits 17 Major Accomplishments in 2026: https://www.newsmax.com/newsfront/donald-trump-congress-economy/2026/12/25/id/1280734/",
+   "url": "https://truthsocial.com/@realDonaldTrump/117862290112322521",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 12205
   },
   {
    "id": "ea842a9efe7d16af",
@@ -138,109 +187,72 @@
    "score": 7128
   },
   {
-   "id": "f06b19d609f955e1",
-   "ts": 1798415400,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "34baaa137e290ba7",
-   "ts": 1798373700,
+   "id": "5b8c64f303dcb86d",
+   "ts": 1798473600,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "My Top 3 Dividend ETFs for 2027 for Investors Who Want Effortless Passive Income",
-   "url": "https://www.aol.com/articles/top-3-dividend-etfs-2027-100401000.html",
+   "title": "Strategy Pauses Bitcoin Purchases Amid $243M STRC Buyback",
+   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
+   "domain": "cointelegraph.com",
+   "tags": [
+    "crypto",
+    "BTC",
+    "institution"
+   ]
+  },
+  {
+   "id": "b24420ce949b208c",
+   "ts": 1798472700,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Bitcoin Faces a Historic Mining Shift as Difficulty Heads for First Annual Decline Since 2009",
+   "url": "https://www.ibtimes.co.uk/bitcoin-mining-difficulty-first-annual-decline-since-2009-1841392",
+   "domain": "ibtimes.co.uk",
+   "tags": [
+    "crypto",
+    "BTC",
+    "institution"
+   ]
+  },
+  {
+   "id": "63605f05415e1949",
+   "ts": 1798472700,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027",
+   "url": "https://www.aol.com/articles/2-etfs-offer-very-different-151313000.html",
    "domain": "aol.com",
    "tags": [
     "institution"
    ]
   },
   {
-   "id": "638ca3a894bebdd1",
-   "ts": 1798435888,
+   "id": "8d083e94e7d32ff7",
+   "ts": 1798471800,
    "source": "news",
-   "group": "news",
+   "group": "institution",
    "kind": "news",
-   "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-   "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-   "domain": "CoinDesk",
-   "org": "CoinDesk",
-   "tags": []
-  },
-  {
-   "id": "2b9059cfe7ae8de0",
-   "ts": 1798434900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Gold drops over 1 % as Fed rate - hike bets , firm dollar weigh",
-   "url": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
-   "domain": "myjoyonline.com",
+   "title": "Thinking of Buying VOO in 2027 ? Here Are 5 Questions to Ask First .",
+   "url": "https://www.fool.com/investing/2026/12/28/thinking-of-buying-voo-in-2027-here-are-5-questions-to-ask-first/?source=iedfolrf0000001",
+   "domain": "fool.com",
    "tags": [
-    "macro",
-    "geo"
+    "institution"
    ]
   },
   {
-   "id": "939004ec0996b7f9",
-   "ts": 1798434900,
+   "id": "d2cb920304100ace",
+   "ts": 1798471800,
    "source": "news",
-   "group": "news",
+   "group": "institution",
    "kind": "news",
-   "title": "Gold , silver prices today 28 December , Monday : Check 24K , 22K gold rates , 999 silver in Delhi , Mumbai , Chennai",
-   "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-december-monday-check-24k-22k-gold-rates-999-silver-in-delhi-mumbai-chennai-11798430063537.html",
-   "domain": "livemint.com",
+   "title": "History Says the Market Could Face Turmoil in 2027 . 2 Strategies Can Turn Adversity Into Opportunity .",
+   "url": "https://www.fool.com/investing/2026/12/28/history-says-the-market-could-face-turmoil-in-2027-2-strategies-that-can-turn-adversity-into-opportunity/?source=iedfolrf0000001",
+   "domain": "fool.com",
    "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "31c5c5d9343395ba",
-   "ts": 1798434900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Gold , Silver , Small Caps , REITs : Which investments beat inflation in 2026 ? Only 2 made the cut",
-   "url": "https://www.livemint.com/money/gold-silver-small-caps-reits-which-investments-beat-inflation-in-2026-only-2-made-the-cut-11798368559731.html",
-   "domain": "livemint.com",
-   "tags": [
-    "macro",
-    "geo"
-   ]
-  },
-  {
-   "id": "ec2cc2b758d184b6",
-   "ts": 1798434900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Quick Overview : 301 Tariffs Unlikely to Affect Asia - Pacific Growth Projections – Thailand Business News",
-   "url": "https://www.thailand-business-news.com/united-states/345225-quick-overview-301-tariffs-unlikely-to-affect-asia-pacific-growth-projections",
-   "domain": "thailand-business-news.com",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "e63019c646833147",
-   "ts": 1798434900,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Latest Dispatches",
-   "url": "https://newsroomamerica.com/?before=133756",
-   "domain": "newsroomamerica.com",
-   "tags": [
-    "geo"
+    "institution"
    ]
   }
  ],
@@ -248,11 +260,11 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 5
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 40
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -260,7 +272,7 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 8
   },
   "White House": {
    "ok": true,
@@ -285,11 +297,11 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 3
+   "n": 1
   },
   "Bank of England": {
    "ok": true,
-   "n": 3
+   "n": 2
   },
   "Bank of Japan": {
    "ok": true,
@@ -317,11 +329,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 32
+   "n": 28
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 18
+   "n": 20
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
