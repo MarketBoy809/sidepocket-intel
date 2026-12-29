@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-29T08:06:24Z",
- "generated_ts": 1798531584,
+ "generated_at": "2026-12-29T16:28:28Z",
+ "generated_ts": 1798561708,
  "prices": {
   "BTC": {
-   "p": 48437.7,
+   "p": 48116.7,
    "o": 48968.4,
    "h": 49247.9,
-   "l": 47901.3,
-   "v": 3457.54624042
+   "l": 47855.7,
+   "v": 2875.40922939
   },
   "ETH": {
-   "p": 1551.39,
+   "p": 1542.03,
    "o": 1573.09,
    "h": 1585.64,
-   "l": 1526.8,
-   "v": 31820.6277102
+   "l": 1532.4,
+   "v": 26205.57934672
   },
   "SOL": {
-   "p": 59.58,
+   "p": 59.56,
    "o": 60.06,
    "h": 60.4,
-   "l": 58.32,
-   "v": 273758.8177523
+   "l": 58.49,
+   "v": 257516.21317127
   }
  },
  "change_7d": {
-  "BTC": 0.07888356270846308,
-  "ETH": 0.07118737509475584,
-  "SOL": 0.04599719101123591
+  "BTC": 0.059647314984279554,
+  "ETH": 0.04672916214456269,
+  "SOL": 0.03438693990969093
  },
  "sentiment": {
-  "score": 36.8,
+  "score": 36.9,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 69.72089067711578,
-   "crowding": 50.818257
+   "momentum": 64.91182874606989,
+   "news_tone": 34.88333333333333,
+   "crowding": 59.459632
   },
   "weights": {
    "fng": 0.35,
@@ -50,25 +51,25 @@
   "label": "Extreme Fear",
   "ts": 1798502400
  },
- "news_tone_24h": null,
+ "news_tone_24h": -0.907,
  "derivatives": {
   "BTC": {
-   "funding_h": -2.609e-06,
-   "oi_usd": 2517130700.510652,
-   "premium": -0.0006578147
+   "funding_h": 1.25e-05,
+   "oi_usd": 2636349224.824037,
+   "premium": -0.0002387651
   },
   "ETH": {
-   "funding_h": 5.7853e-06,
-   "oi_usd": 1021866406.3125,
-   "premium": -0.0004506825
+   "funding_h": 1.00518e-05,
+   "oi_usd": 1040600961.9317602,
+   "premium": -0.0004859244
   },
   "SOL": {
-   "funding_h": -9.345e-07,
-   "oi_usd": 291378861.637938,
-   "premium": -0.000573333
+   "funding_h": 3.365e-06,
+   "oi_usd": 292849841.9976,
+   "premium": -0.0005872188
   }
  },
- "items_24h": 110,
+ "items_24h": 150,
  "top_items": [
   {
    "id": "d87923008664db5f",
@@ -87,6 +88,148 @@
    "score": 42880
   },
   {
+   "id": "174f222f41c32d14",
+   "ts": 1798554091,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete ",
+   "url": "https://truthsocial.com/@realDonaldTrump/117870040941951467",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 19404
+  },
+  {
+   "id": "25c26cc1fc1552d9",
+   "ts": 1798554450,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disuni",
+   "url": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
+   "domain": "truthsocial.com",
+   "tags": [
+    "macro",
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 11437
+  },
+  {
+   "id": "bf33d5e8ea67e97e",
+   "ts": 1798560000,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Sub - Fund Name Change | Company Announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-etfs-ireland-icav--bbil/sub-fund-name-change-/9947161",
+   "domain": "investegate.co.uk",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "e992e689b084afc8",
+   "ts": 1798559100,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "If I Could Only Buy and Hold 1 ETF in 2027 , It Would Be This",
+   "url": "https://www.fool.com/investing/2026/12/29/if-i-could-only-buy-and-hold-1-etf-in-2027-it-would-be-this/?source=iedfolrf0000001",
+   "domain": "fool.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "0d264ef7508a0a2a",
+   "ts": 1798559100,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "If I Could Only Buy and Hold 1 ETF in 2027 , It Would Be This",
+   "url": "https://www.aol.com/articles/could-only-buy-hold-1-150501000.html",
+   "domain": "aol.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "c7d65fc3d320209f",
+   "ts": 1798559100,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "The Price of Gold Today , Dec . 29 , 2026 and the Best Places to Buy",
+   "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-29-2026/",
+   "domain": "cnbc.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "2f1fa69240243ecf",
+   "ts": 1798558200,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "If I Could Only Buy and Hold 1 ETF in 2027 , It Would Be This",
+   "url": "https://www.fool.com/investing/2026/12/29/if-i-could-only-buy-and-hold-1-etf-in-2027-it-would-be-this/",
+   "domain": "fool.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "4bea29c4b4e62042",
+   "ts": 1798555500,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5 . 10 % Ahead Of Year Final Coupon Auction",
+   "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+   "domain": "zerohedge.com",
+   "tags": [
+    "macro",
+    "institution"
+   ]
+  },
+  {
+   "id": "0358fae2785e8d5f",
+   "ts": 1798552800,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Wall Street Sees a Fifth Straight Up Year for the S & P 500 . The Last Fifth Year Was 2007",
+   "url": "https://247wallst.com/investing/2026/12/29/wall-street-sees-a-fifth-straight-up-year-for-the-sp-500-the-last-fifth-year-was-2007/",
+   "domain": "247wallst.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "889263e63d9231f3",
+   "ts": 1798537946,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Minutes of the Standards Advisory Panel - November 2026",
+   "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+   "domain": "Bank of England",
+   "org": "Bank of England",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
    "id": "bc1b00cb948df8f2",
    "ts": 1798501800,
    "source": "central_bank",
@@ -98,146 +241,6 @@
    "org": "Bank of Japan",
    "tags": [
     "macro"
-   ]
-  },
-  {
-   "id": "781bb34cd5188054",
-   "ts": 1798500899,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Presidential Message on National Pledge of Allegiance Day",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "76b69e2699411ce6",
-   "ts": 1798500600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Crypto Market Today , Dec . 28 : Bitcoin and Ethereum Slide as U . S . Strikes on Cuba Heighten Geopolitical Tensions Further",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "crypto",
-    "geo",
-    "BTC",
-    "ETH",
-    "institution"
-   ]
-  },
-  {
-   "id": "3ecb25e9c3e140bc",
-   "ts": 1798500600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Stock Market Today , Dec . 28 : Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "344fcf4a3d97c81d",
-   "ts": 1798499700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Stock Market Today , Dec . 28 : Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "559ce92eb10b64c3",
-   "ts": 1798484073,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "7569622c1cd5c504",
-   "ts": 1798478357,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "d3e746791e3cc14a",
-   "ts": 1798478287,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Congressional Bills H.R. 8481 and H.R. 9237 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "bd757c955b910cda",
-   "ts": 1798477074,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Signs Kayleigh’s Law",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "75104d71a147998f",
-   "ts": 1798477072,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Signs the Major Richard Star Take Care of America’s Veterans Act into Law",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "5b8c64f303dcb86d",
-   "ts": 1798473600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Strategy Pauses Bitcoin Purchases Amid $243M STRC Buyback",
-   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
-   "domain": "cointelegraph.com",
-   "tags": [
-    "crypto",
-    "BTC",
-    "institution"
    ]
   }
  ],
@@ -257,7 +260,7 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 7
   },
   "White House": {
    "ok": true,
@@ -274,7 +277,7 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "Federal Reserve": {
    "ok": true,
@@ -314,11 +317,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 32
+   "n": 29
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 19
+   "n": 21
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,

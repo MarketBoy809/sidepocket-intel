@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T16:22:39Z",
- "generated_ts": 1798474959,
- "items_analysed": 21176,
+ "generated_at": "2026-12-29T16:33:39Z",
+ "generated_ts": 1798562019,
+ "items_analysed": 21324,
  "insights": [
   "BTC: 28 sharp dips in the stored history; buying at the trigger got +1.5% back within 14 days in 89.3% of cases (median 5 h), 82.1% within 24 h. Typical extra drop after the trigger: -0.5%.",
   "BTC dips during fear: recovered 92.0% of the time (n=25).",
@@ -11,14 +11,14 @@
   "SOL: 121 sharp dips in the stored history; buying at the trigger got +1.5% back within 14 days in 94.2% of cases (median 3.5 h), 84.3% within 24 h. Typical extra drop after the trigger: -0.3%.",
   "SOL dips during fear: recovered 94.5% of the time (n=73).",
   "SOL dips during greed: recovered 96.7% of the time (n=30).",
-  "Precursor: combo 'CoinDesk · war/strike' was followed by a BTC dip within 6h 9.1% of the time vs 1.0% by chance (lift 9.48x, n=22, held in both halves of the data).",
+  "Precursor: combo 'CoinDesk · war/strike' was followed by a BTC dip within 6h 8.7% of the time vs 1.0% by chance (lift 9.07x, n=23, held in both halves of the data).",
   "Precursor: combo 'Cointelegraph · bill/law' was followed by a BTC dip within 6h 5.4% of the time vs 1.0% by chance (lift 5.64x, n=37, held in both halves of the data).",
   "Precursor: combo 'Donald Trump (Truth Social) · inflation/CPI' was followed by a BTC dip within 6h 4.1% of the time vs 1.0% by chance (lift 4.29x, n=73, held in both halves of the data).",
-  "Precursor: combo 'Donald Trump (Truth Social) · china' was followed by a BTC dip within 6h 3.8% of the time vs 1.0% by chance (lift 3.91x, n=80, held in both halves of the data).",
-  "After Donald Trump (Truth Social) items (n=4721): BTC median move 0.01% in 4h, big (2%+) moves 5.0% of the time.",
-  "After Cointelegraph items (n=1492): BTC median move -0.05% in 4h, big (2%+) moves 10.7% of the time.",
-  "After CoinDesk items (n=1379): BTC median move -0.11% in 4h, big (2%+) moves 11.1% of the time.",
-  "After Decrypt items (n=1084): BTC median move -0.06% in 4h, big (2%+) moves 10.2% of the time.",
-  "Today's market state most resembles 2022-05-31, 2022-01-31, 2026-03-03; 30 days after those days BTC's median move was -1.1% (up in 40.0% of them)."
+  "Precursor: combo 'Donald Trump (Truth Social) · china' was followed by a BTC dip within 6h 3.7% of the time vs 1.0% by chance (lift 3.86x, n=81, held in both halves of the data).",
+  "After Donald Trump (Truth Social) items (n=4727): BTC median move 0.0% in 4h, big (2%+) moves 5.0% of the time.",
+  "After Cointelegraph items (n=1506): BTC median move -0.05% in 4h, big (2%+) moves 10.6% of the time.",
+  "After CoinDesk items (n=1387): BTC median move -0.11% in 4h, big (2%+) moves 11.0% of the time.",
+  "After Decrypt items (n=1087): BTC median move -0.06% in 4h, big (2%+) moves 10.2% of the time.",
+  "Today's market state most resembles 2022-05-30, 2026-03-02, 2026-06-13; 30 days after those days BTC's median move was -2.6% (up in 30.0% of them)."
  ]
 }
