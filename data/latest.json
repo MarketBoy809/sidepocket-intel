@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-29T16:28:28Z",
- "generated_ts": 1798561708,
+ "generated_at": "2026-12-29T22:40:03Z",
+ "generated_ts": 1798584003,
  "prices": {
   "BTC": {
-   "p": 48116.7,
+   "p": 47997.4,
    "o": 48968.4,
    "h": 49247.9,
-   "l": 47855.7,
-   "v": 2875.40922939
+   "l": 47684.0,
+   "v": 3161.78561378
   },
   "ETH": {
-   "p": 1542.03,
+   "p": 1534.07,
    "o": 1573.09,
    "h": 1585.64,
-   "l": 1532.4,
-   "v": 26205.57934672
+   "l": 1522.76,
+   "v": 25513.67593997
   },
   "SOL": {
-   "p": 59.56,
+   "p": 59.25,
    "o": 60.06,
    "h": 60.4,
-   "l": 58.49,
-   "v": 257516.21317127
+   "l": 58.63,
+   "v": 269371.75430348
   }
  },
  "change_7d": {
-  "BTC": 0.059647314984279554,
-  "ETH": 0.04672916214456269,
-  "SOL": 0.03438693990969093
+  "BTC": 0.002206722458590552,
+  "ETH": -0.006554815044430726,
+  "SOL": -0.02977748691099477
  },
  "sentiment": {
-  "score": 36.9,
+  "score": 33.9,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 64.91182874606989,
-   "news_tone": 34.88333333333333,
-   "crowding": 59.459632
+   "momentum": 50.55168061464764,
+   "news_tone": 33.45,
+   "crowding": 63.2740645
   },
   "weights": {
    "fng": 0.35,
@@ -51,42 +51,26 @@
   "label": "Extreme Fear",
   "ts": 1798502400
  },
- "news_tone_24h": -0.907,
+ "news_tone_24h": -0.993,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2636349224.824037,
-   "premium": -0.0002387651
+   "oi_usd": 2659530331.91758,
+   "premium": -7.49307e-05
   },
   "ETH": {
-   "funding_h": 1.00518e-05,
-   "oi_usd": 1040600961.9317602,
-   "premium": -0.0004859244
+   "funding_h": 1.13673e-05,
+   "oi_usd": 1023542124.00744,
+   "premium": -0.0004363201
   },
   "SOL": {
-   "funding_h": 3.365e-06,
-   "oi_usd": 292849841.9976,
-   "premium": -0.0005872188
+   "funding_h": 1.25e-05,
+   "oi_usd": 289627543.5528,
+   "premium": 0.0
   }
  },
- "items_24h": 150,
+ "items_24h": 234,
  "top_items": [
-  {
-   "id": "d87923008664db5f",
-   "ts": 1798482225,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about som",
-   "url": "https://truthsocial.com/@realDonaldTrump/117865331131693890",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 42880
-  },
   {
    "id": "174f222f41c32d14",
    "ts": 1798554091,
@@ -119,6 +103,108 @@
    ],
    "author": "Donald Trump",
    "score": 11437
+  },
+  {
+   "id": "a16cac4bd03e8305",
+   "ts": 1798584095,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "White House Christmas 2026: Volunteer Decorators and Performers",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "e4ed21d81c6c1de2",
+   "ts": 1798581600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "The World Biggest Bitcoin ETF Has Given Up All Its Gains . Is It Time to Buy , or Is the Quantum Risk Too Great ?",
+   "url": "https://www.fool.com/investing/2026/12/29/the-world-s-biggest-bitcoin-etf-has-given-up-all-its-gains-is-it-time-to-buy-or-is-the-quantum-risk-too-great/?source=iedfolrf0000001",
+   "domain": "fool.com",
+   "tags": [
+    "crypto",
+    "BTC",
+    "institution"
+   ]
+  },
+  {
+   "id": "d234e34b30675b28",
+   "ts": 1798581600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Judge temporarily halts stock perpetuals , finding Trump CFTC likely overstepped",
+   "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+   "domain": "finance.yahoo.com",
+   "tags": [
+    "regulation",
+    "institution"
+   ]
+  },
+  {
+   "id": "8aaf382a04121a94",
+   "ts": 1798579800,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Saylor Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin",
+   "url": "https://247wallst.com/investing/2026/12/29/saylors-strategy-spent-10-times-more-buying-back-preferred-stock-than-buying-bitcoin/",
+   "domain": "247wallst.com",
+   "tags": [
+    "crypto",
+    "institution",
+    "BTC"
+   ]
+  },
+  {
+   "id": "6dbea5b1a0e558e4",
+   "ts": 1798578000,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "The World Biggest Bitcoin ETF Has Given Up All Its Gains . Is It Time to Buy , or Is the Quantum Risk Too Great ?",
+   "url": "https://www.aol.com/articles/world-biggest-bitcoin-etf-given-202002000.html",
+   "domain": "aol.com",
+   "tags": [
+    "crypto",
+    "BTC",
+    "institution"
+   ]
+  },
+  {
+   "id": "e94e2af9cdba73f0",
+   "ts": 1798570800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "domain": "Federal Reserve",
+   "org": "Federal Reserve",
+   "tags": [
+    "regulation",
+    "macro"
+   ]
+  },
+  {
+   "id": "a0e77f42b6aa397c",
+   "ts": 1798562024,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
+   "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "geo"
+   ]
   },
   {
    "id": "bf33d5e8ea67e97e",
@@ -160,95 +246,13 @@
     "crypto",
     "institution"
    ]
-  },
-  {
-   "id": "c7d65fc3d320209f",
-   "ts": 1798559100,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The Price of Gold Today , Dec . 29 , 2026 and the Best Places to Buy",
-   "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-29-2026/",
-   "domain": "cnbc.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "2f1fa69240243ecf",
-   "ts": 1798558200,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "If I Could Only Buy and Hold 1 ETF in 2027 , It Would Be This",
-   "url": "https://www.fool.com/investing/2026/12/29/if-i-could-only-buy-and-hold-1-etf-in-2027-it-would-be-this/",
-   "domain": "fool.com",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
-  },
-  {
-   "id": "4bea29c4b4e62042",
-   "ts": 1798555500,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5 . 10 % Ahead Of Year Final Coupon Auction",
-   "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
-   "domain": "zerohedge.com",
-   "tags": [
-    "macro",
-    "institution"
-   ]
-  },
-  {
-   "id": "0358fae2785e8d5f",
-   "ts": 1798552800,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Wall Street Sees a Fifth Straight Up Year for the S & P 500 . The Last Fifth Year Was 2007",
-   "url": "https://247wallst.com/investing/2026/12/29/wall-street-sees-a-fifth-straight-up-year-for-the-sp-500-the-last-fifth-year-was-2007/",
-   "domain": "247wallst.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "889263e63d9231f3",
-   "ts": 1798537946,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Minutes of the Standards Advisory Panel - November 2026",
-   "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
-   "domain": "Bank of England",
-   "org": "Bank of England",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "bc1b00cb948df8f2",
-   "ts": 1798501800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
-   "domain": "Bank of Japan",
-   "org": "Bank of Japan",
-   "tags": [
-    "macro"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 42
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -260,11 +264,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 7
+   "n": 4
   },
   "White House": {
    "ok": true,
-   "n": 17
+   "n": 19
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -277,11 +281,11 @@
   },
   "CFTC": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 0
+   "n": 1
   },
   "European Central Bank": {
    "ok": true,
@@ -292,8 +296,9 @@
    "n": 2
   },
   "Bank of Japan": {
-   "ok": true,
-   "n": 9
+   "ok": false,
+   "n": 0,
+   "err": "not well-formed (invalid token): line 10, column 69"
   },
   "BIS": {
    "ok": true,
@@ -317,11 +322,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 29
+   "n": 34
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 21
+   "n": 19
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
