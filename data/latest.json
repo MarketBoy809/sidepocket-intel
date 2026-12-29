@@ -1,42 +1,41 @@
 {
- "generated_at": "2026-12-28T16:16:45Z",
- "generated_ts": 1798474605,
+ "generated_at": "2026-12-29T00:57:05Z",
+ "generated_ts": 1798505825,
  "prices": {
   "BTC": {
-   "p": 48432.0,
-   "o": 49244.1,
-   "h": 50355.5,
+   "p": 48893.7,
+   "o": 48968.4,
+   "h": 49425.5,
    "l": 47647.3,
-   "v": 4821.04132622
+   "v": 4178.72150231
   },
   "ETH": {
-   "p": 1537.87,
-   "o": 1577.92,
-   "h": 1616.59,
+   "p": 1568.42,
+   "o": 1573.09,
+   "h": 1582.45,
    "l": 1520.53,
-   "v": 42017.34331971
+   "v": 35875.60381843
   },
   "SOL": {
-   "p": 58.79,
-   "o": 59.76,
-   "h": 61.29,
+   "p": 59.71,
+   "o": 60.06,
+   "h": 60.18,
    "l": 58.01,
-   "v": 313454.74932661
+   "v": 304030.30871551
   }
  },
  "change_7d": {
-  "BTC": 0.0746428019095468,
-  "ETH": 0.04035353262338506,
-  "SOL": 0.01905751905751908
+  "BTC": 0.08819741492519664,
+  "ETH": 0.05861528210581586,
+  "SOL": 0.03570196619523974
  },
  "sentiment": {
-  "score": 34.9,
+  "score": 40.0,
   "label": "Fear",
   "components": {
-   "fng": 13.0,
-   "momentum": 68.6607004773867,
-   "news_tone": 17.216666666666665,
-   "crowding": 58.607868
+   "fng": 12.0,
+   "momentum": 72.04935373129916,
+   "crowding": 62.385472
   },
   "weights": {
    "fng": 0.35,
@@ -47,29 +46,29 @@
   }
  },
  "fear_greed": {
-  "value": 13,
+  "value": 12,
   "label": "Extreme Fear",
-  "ts": 1798416000
+  "ts": 1798502400
  },
- "news_tone_24h": -1.967,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 6.952e-06,
-   "oi_usd": 2444203360.1545997,
-   "premium": -0.0006394521
+   "funding_h": 1.25e-05,
+   "oi_usd": 2572344663.0699997,
+   "premium": -0.0002471754
   },
   "ETH": {
-   "funding_h": 4.3301e-06,
-   "oi_usd": 1023211675.2250401,
-   "premium": -0.0004547226
+   "funding_h": 1.25e-05,
+   "oi_usd": 1075147323.7819998,
+   "premium": -0.0003247353
   },
   "SOL": {
-   "funding_h": 1.23011e-05,
-   "oi_usd": 286947030.4703199,
-   "premium": -0.0007252445
+   "funding_h": 8.9328e-06,
+   "oi_usd": 290455765.19419986,
+   "premium": -0.0004013848
   }
  },
- "items_24h": 193,
+ "items_24h": 121,
  "top_items": [
   {
    "id": "2e4136725877d005",
@@ -88,21 +87,20 @@
    "score": 47434
   },
   {
-   "id": "b3da88213ec0469c",
-   "ts": 1798390945,
+   "id": "d87923008664db5f",
+   "ts": 1798482225,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and r",
-   "url": "https://truthsocial.com/@realDonaldTrump/117859348987577600",
+   "title": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about som",
+   "url": "https://truthsocial.com/@realDonaldTrump/117865331131693890",
    "domain": "truthsocial.com",
    "tags": [
-    "macro",
-    "regulation"
+    "geo"
    ],
    "author": "Donald Trump",
-   "score": 28285
+   "score": 42880
   },
   {
    "id": "fc04934a300dfb1f",
@@ -137,122 +135,114 @@
    "score": 12205
   },
   {
-   "id": "ea842a9efe7d16af",
-   "ts": 1798406773,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who cal",
-   "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
-   "domain": "truthsocial.com",
+   "id": "bc1b00cb948df8f2",
+   "ts": 1798501800,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
    "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "781bb34cd5188054",
+   "ts": 1798500899,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Presidential Message on National Pledge of Allegiance Day",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "76b69e2699411ce6",
+   "ts": 1798500600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Crypto Market Today , Dec . 28 : Bitcoin and Ethereum Slide as U . S . Strikes on Cuba Heighten Geopolitical Tensions Further",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/?source=iedfolrf0000001",
+   "domain": "fool.com",
+   "tags": [
+    "crypto",
     "geo",
+    "BTC",
+    "ETH",
+    "institution"
+   ]
+  },
+  {
+   "id": "3ecb25e9c3e140bc",
+   "ts": 1798500600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Stock Market Today , Dec . 28 : Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?source=iedfolrf0000001",
+   "domain": "fool.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "344fcf4a3d97c81d",
+   "ts": 1798499700,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Stock Market Today , Dec . 28 : Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
+   "domain": "fool.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "559ce92eb10b64c3",
+   "ts": 1798484073,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "geo"
+   ]
+  },
+  {
+   "id": "7569622c1cd5c504",
+   "ts": 1798478357,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
     "regulation"
-   ],
-   "author": "Donald Trump",
-   "score": 9273
+   ]
   },
   {
-   "id": "c52b63f8dbafd34f",
-   "ts": 1798406758,
-   "source": "truth",
+   "id": "d3e746791e3cc14a",
+   "ts": 1798478287,
+   "source": "government",
    "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowe",
-   "url": "https://truthsocial.com/@realDonaldTrump/117860385300539003",
-   "domain": "truthsocial.com",
+   "kind": "official",
+   "title": "Congressional Bills H.R. 8481 and H.R. 9237 Signed into Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
+   "domain": "White House",
+   "org": "White House",
    "tags": [
-    "macro",
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 8239
-  },
-  {
-   "id": "baad6b861ada2ab9",
-   "ts": 1798395661,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "Iran says that their Nuclear Activity is \"stronger than before.\" What is that all about? President DJT",
-   "url": "https://truthsocial.com/@realDonaldTrump/117859658060474633",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 7128
-  },
-  {
-   "id": "5b8c64f303dcb86d",
-   "ts": 1798473600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Strategy Pauses Bitcoin Purchases Amid $243M STRC Buyback",
-   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
-   "domain": "cointelegraph.com",
-   "tags": [
-    "crypto",
-    "BTC",
-    "institution"
-   ]
-  },
-  {
-   "id": "b24420ce949b208c",
-   "ts": 1798472700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Bitcoin Faces a Historic Mining Shift as Difficulty Heads for First Annual Decline Since 2009",
-   "url": "https://www.ibtimes.co.uk/bitcoin-mining-difficulty-first-annual-decline-since-2009-1841392",
-   "domain": "ibtimes.co.uk",
-   "tags": [
-    "crypto",
-    "BTC",
-    "institution"
-   ]
-  },
-  {
-   "id": "63605f05415e1949",
-   "ts": 1798472700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027",
-   "url": "https://www.aol.com/articles/2-etfs-offer-very-different-151313000.html",
-   "domain": "aol.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "8d083e94e7d32ff7",
-   "ts": 1798471800,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Thinking of Buying VOO in 2027 ? Here Are 5 Questions to Ask First .",
-   "url": "https://www.fool.com/investing/2026/12/28/thinking-of-buying-voo-in-2027-here-are-5-questions-to-ask-first/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "d2cb920304100ace",
-   "ts": 1798471800,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "History Says the Market Could Face Turmoil in 2027 . 2 Strategies Can Turn Adversity Into Opportunity .",
-   "url": "https://www.fool.com/investing/2026/12/28/history-says-the-market-could-face-turmoil-in-2027-2-strategies-that-can-turn-adversity-into-opportunity/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
+    "regulation"
    ]
   }
  ],
@@ -260,7 +250,7 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 18
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -272,11 +262,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 8
+   "n": 3
   },
   "White House": {
    "ok": true,
-   "n": 15
+   "n": 17
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -285,7 +275,7 @@
   },
   "SEC": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "CFTC": {
    "ok": true,
@@ -293,7 +283,7 @@
   },
   "Federal Reserve": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "European Central Bank": {
    "ok": true,
@@ -305,7 +295,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "BIS": {
    "ok": true,
@@ -329,11 +319,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 28
+   "n": 32
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 20
+   "n": 19
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
