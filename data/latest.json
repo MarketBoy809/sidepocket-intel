@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-29T22:40:03Z",
- "generated_ts": 1798584003,
+ "generated_at": "2026-12-30T03:26:16Z",
+ "generated_ts": 1798601176,
  "prices": {
   "BTC": {
-   "p": 47997.4,
-   "o": 48968.4,
+   "p": 48200.4,
+   "o": 48023.0,
    "h": 49247.9,
    "l": 47684.0,
-   "v": 3161.78561378
+   "v": 2729.56671099
   },
   "ETH": {
-   "p": 1534.07,
-   "o": 1573.09,
+   "p": 1545.58,
+   "o": 1536.19,
    "h": 1585.64,
    "l": 1522.76,
-   "v": 25513.67593997
+   "v": 24308.70832313
   },
   "SOL": {
-   "p": 59.25,
-   "o": 60.06,
+   "p": 59.35,
+   "o": 59.3,
    "h": 60.4,
    "l": 58.63,
-   "v": 269371.75430348
+   "v": 269753.87274887
   }
  },
  "change_7d": {
-  "BTC": 0.002206722458590552,
-  "ETH": -0.006554815044430726,
-  "SOL": -0.02977748691099477
+  "BTC": 0.016353929084310357,
+  "ETH": 0.011273787298155997,
+  "SOL": 0.008320597724571268
  },
  "sentiment": {
-  "score": 33.9,
+  "score": 33.7,
   "label": "Fear",
   "components": {
-   "fng": 12.0,
-   "momentum": 50.55168061464764,
-   "news_tone": 33.45,
-   "crowding": 63.2740645
+   "fng": 10.0,
+   "momentum": 54.08848227107759,
+   "news_tone": 35.6,
+   "crowding": 59.885514
   },
   "weights": {
    "fng": 0.35,
@@ -47,29 +47,29 @@
   }
  },
  "fear_greed": {
-  "value": 12,
+  "value": 10,
   "label": "Extreme Fear",
-  "ts": 1798502400
+  "ts": 1798588800
  },
- "news_tone_24h": -0.993,
+ "news_tone_24h": -0.864,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2659530331.91758,
-   "premium": -7.49307e-05
+   "oi_usd": 2674910777.6707997,
+   "premium": -0.000221763
   },
   "ETH": {
-   "funding_h": 1.13673e-05,
-   "oi_usd": 1023542124.00744,
-   "premium": -0.0004363201
+   "funding_h": 2.0836e-06,
+   "oi_usd": 1015831449.7191,
+   "premium": -0.0004265633
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 289627543.5528,
-   "premium": 0.0
+   "oi_usd": 288265469.718,
+   "premium": -0.000122882
   }
  },
- "items_24h": 234,
+ "items_24h": 343,
  "top_items": [
   {
    "id": "174f222f41c32d14",
@@ -105,6 +105,134 @@
    "score": 11437
   },
   {
+   "id": "a523ee08c24efaa8",
+   "ts": 1798596000,
+   "source": "central_bank",
+   "group": "central_bank",
+   "kind": "official",
+   "title": "Payment and Settlement Statistics (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+   "domain": "Bank of Japan",
+   "org": "Bank of Japan",
+   "tags": [
+    "macro"
+   ]
+  },
+  {
+   "id": "7c1071d871aeff1f",
+   "ts": 1798592400,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "What happens to bitcoin if Satoshi $53 billion stash finally moves ?",
+   "url": "https://investinglive.com/education/what-happens-to-bitcoin-if-satoshi-s-53-billion-stash-finally-moves/",
+   "domain": "investinglive.com",
+   "tags": [
+    "crypto",
+    "BTC",
+    "institution"
+   ]
+  },
+  {
+   "id": "7f81bad390fdc212",
+   "ts": 1798592400,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "investingLive Americas FX news wrap 29 Dec : It a Wrap : US stocks slip as the 10 - year yield extends above 5 %. Gold and Bitcoin tumble",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+   "domain": "investinglive.com",
+   "tags": [
+    "crypto",
+    "macro",
+    "BTC",
+    "institution"
+   ]
+  },
+  {
+   "id": "69b1e1427f18b46e",
+   "ts": 1798592400,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Stock perps halted at Coinbase and Kalshi : what US traders need to know",
+   "url": "https://investinglive.com/education/stock-perps-halted-at-coinbase-and-kalshi-what-us-traders-need-to-know/",
+   "domain": "investinglive.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "64ebc72ed8fedc6c",
+   "ts": 1798592400,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "We dug , we pestered , we published : our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "domain": "techcrunch.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "4a0304f6d1286083",
+   "ts": 1798591500,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "21Shares to Close Nine US Crypto ETFs in January",
+   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+   "domain": "cointelegraph.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "74671778ac54453e",
+   "ts": 1798591500,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "XRP Took a Legislative Punch and Climbed Back Up , But What Comes Next for Crypto Most Watched Payment Coin ?",
+   "url": "https://www.foreignpolicyjournal.com/2026/12/29/xrp-took-a-legislative-punch-and-climbed-back-up-but-what-comes-next-for-cryptos-most-watched-payment-coin/",
+   "domain": "foreignpolicyjournal.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "16f9832f7dacecf0",
+   "ts": 1798591500,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Why Strategy Bitcoin Exposure per Share Fell 5 %",
+   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
+   "domain": "cointelegraph.com",
+   "tags": [
+    "crypto",
+    "BTC",
+    "institution"
+   ]
+  },
+  {
+   "id": "95df42a612da73f8",
+   "ts": 1798590600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Wednesday big stock stories : What likely to move the market",
+   "url": "https://www.cnbc.com/2026/12/29/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "domain": "cnbc.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
    "id": "a16cac4bd03e8305",
    "ts": 1798584095,
    "source": "government",
@@ -117,142 +245,13 @@
    "tags": [
     "regulation"
    ]
-  },
-  {
-   "id": "e4ed21d81c6c1de2",
-   "ts": 1798581600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The World Biggest Bitcoin ETF Has Given Up All Its Gains . Is It Time to Buy , or Is the Quantum Risk Too Great ?",
-   "url": "https://www.fool.com/investing/2026/12/29/the-world-s-biggest-bitcoin-etf-has-given-up-all-its-gains-is-it-time-to-buy-or-is-the-quantum-risk-too-great/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "crypto",
-    "BTC",
-    "institution"
-   ]
-  },
-  {
-   "id": "d234e34b30675b28",
-   "ts": 1798581600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Judge temporarily halts stock perpetuals , finding Trump CFTC likely overstepped",
-   "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
-   "domain": "finance.yahoo.com",
-   "tags": [
-    "regulation",
-    "institution"
-   ]
-  },
-  {
-   "id": "8aaf382a04121a94",
-   "ts": 1798579800,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Saylor Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin",
-   "url": "https://247wallst.com/investing/2026/12/29/saylors-strategy-spent-10-times-more-buying-back-preferred-stock-than-buying-bitcoin/",
-   "domain": "247wallst.com",
-   "tags": [
-    "crypto",
-    "institution",
-    "BTC"
-   ]
-  },
-  {
-   "id": "6dbea5b1a0e558e4",
-   "ts": 1798578000,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The World Biggest Bitcoin ETF Has Given Up All Its Gains . Is It Time to Buy , or Is the Quantum Risk Too Great ?",
-   "url": "https://www.aol.com/articles/world-biggest-bitcoin-etf-given-202002000.html",
-   "domain": "aol.com",
-   "tags": [
-    "crypto",
-    "BTC",
-    "institution"
-   ]
-  },
-  {
-   "id": "e94e2af9cdba73f0",
-   "ts": 1798570800,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-   "domain": "Federal Reserve",
-   "org": "Federal Reserve",
-   "tags": [
-    "regulation",
-    "macro"
-   ]
-  },
-  {
-   "id": "a0e77f42b6aa397c",
-   "ts": 1798562024,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
-   "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "bf33d5e8ea67e97e",
-   "ts": 1798560000,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Sub - Fund Name Change | Company Announcement",
-   "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-etfs-ireland-icav--bbil/sub-fund-name-change-/9947161",
-   "domain": "investegate.co.uk",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "e992e689b084afc8",
-   "ts": 1798559100,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "If I Could Only Buy and Hold 1 ETF in 2027 , It Would Be This",
-   "url": "https://www.fool.com/investing/2026/12/29/if-i-could-only-buy-and-hold-1-etf-in-2027-it-would-be-this/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
-  },
-  {
-   "id": "0d264ef7508a0a2a",
-   "ts": 1798559100,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "If I Could Only Buy and Hold 1 ETF in 2027 , It Would Be This",
-   "url": "https://www.aol.com/articles/could-only-buy-hold-1-150501000.html",
-   "domain": "aol.com",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 42
+   "n": 39
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -264,11 +263,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 4
+   "n": 8
   },
   "White House": {
    "ok": true,
-   "n": 19
+   "n": 17
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -296,9 +295,8 @@
    "n": 2
   },
   "Bank of Japan": {
-   "ok": false,
-   "n": 0,
-   "err": "not well-formed (invalid token): line 10, column 69"
+   "ok": true,
+   "n": 7
   },
   "BIS": {
    "ok": true,
@@ -326,7 +324,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 19
+   "n": 18
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
