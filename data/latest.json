@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-30T03:26:16Z",
- "generated_ts": 1798601176,
+ "generated_at": "2026-12-30T11:44:37Z",
+ "generated_ts": 1798631077,
  "prices": {
   "BTC": {
-   "p": 48200.4,
+   "p": 48820.2,
    "o": 48023.0,
-   "h": 49247.9,
-   "l": 47684.0,
-   "v": 2729.56671099
+   "h": 48949.3,
+   "l": 47626.5,
+   "v": 2912.8279212
   },
   "ETH": {
-   "p": 1545.58,
+   "p": 1583.65,
    "o": 1536.19,
-   "h": 1585.64,
+   "h": 1589.5,
    "l": 1522.76,
-   "v": 24308.70832313
+   "v": 27067.0761007
   },
   "SOL": {
-   "p": 59.35,
+   "p": 60.52,
    "o": 59.3,
-   "h": 60.4,
+   "h": 60.86,
    "l": 58.63,
-   "v": 269753.87274887
+   "v": 269451.88454978
   }
  },
  "change_7d": {
-  "BTC": 0.016353929084310357,
-  "ETH": 0.011273787298155997,
-  "SOL": 0.008320597724571268
+  "BTC": 0.03483778577788301,
+  "ETH": 0.042162033705862634,
+  "SOL": 0.026687064422913485
  },
  "sentiment": {
   "score": 33.7,
   "label": "Fear",
   "components": {
    "fng": 10.0,
-   "momentum": 54.08848227107759,
-   "news_tone": 35.6,
-   "crowding": 59.885514
+   "momentum": 58.70944644447076,
+   "news_tone": 25.45,
+   "crowding": 63.6875
   },
   "weights": {
    "fng": 0.35,
@@ -51,25 +51,25 @@
   "label": "Extreme Fear",
   "ts": 1798588800
  },
- "news_tone_24h": -0.864,
+ "news_tone_24h": -1.473,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2674910777.6707997,
-   "premium": -0.000221763
+   "oi_usd": 2656516735.0,
+   "premium": -0.0003662936
   },
   "ETH": {
-   "funding_h": 2.0836e-06,
-   "oi_usd": 1015831449.7191,
-   "premium": -0.0004265633
+   "funding_h": 1.25e-05,
+   "oi_usd": 1046120242.6957208,
+   "premium": -0.0003154176
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 288265469.718,
-   "premium": -0.000122882
+   "oi_usd": 292238810.04104006,
+   "premium": -5.28255e-05
   }
  },
- "items_24h": 343,
+ "items_24h": 346,
  "top_items": [
   {
    "id": "174f222f41c32d14",
@@ -251,7 +251,7 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 39
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -263,11 +263,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 8
+   "n": 0
   },
   "White House": {
    "ok": true,
-   "n": 17
+   "n": 19
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -320,7 +320,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 34
+   "n": 33
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
