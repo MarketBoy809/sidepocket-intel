@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-31T00:58:39Z",
- "generated_ts": 1798678719,
+ "generated_at": "2026-12-31T07:52:24Z",
+ "generated_ts": 1798703544,
  "prices": {
   "BTC": {
-   "p": 50983.6,
+   "p": 51251.1,
    "o": 49947.5,
-   "h": 51000.0,
-   "l": 47626.5,
-   "v": 5616.30290332
+   "h": 51674.0,
+   "l": 48140.1,
+   "v": 6738.50165676
   },
   "ETH": {
-   "p": 1635.6,
+   "p": 1647.25,
    "o": 1594.56,
-   "h": 1639.01,
-   "l": 1532.57,
-   "v": 43598.6115782
+   "h": 1657.78,
+   "l": 1547.21,
+   "v": 49629.48602878
   },
   "SOL": {
-   "p": 61.47,
+   "p": 61.14,
    "o": 60.35,
-   "h": 61.49,
+   "h": 62.04,
    "l": 58.41,
-   "v": 372282.57539181
+   "v": 388431.42668972
   }
  },
  "change_7d": {
-  "BTC": 0.06268087998919215,
-  "ETH": 0.04598055551911001,
-  "SOL": 0.019773533885414935
+  "BTC": 0.0703858710654411,
+  "ETH": 0.06625636893001978,
+  "SOL": 0.02487394957983188
  },
  "sentiment": {
-  "score": 41.9,
+  "score": 42.5,
   "label": "Fear",
   "components": {
    "fng": 19.0,
-   "momentum": 65.67021999729803,
+   "momentum": 67.59646776636028,
    "crowding": 63.6875
   },
   "weights": {
@@ -54,21 +54,21 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2816802784.4427,
-   "premium": -1.9594e-05
+   "oi_usd": 2752590927.2415843,
+   "premium": -0.0002221512
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 1076279668.98426,
-   "premium": -0.0002931155
+   "oi_usd": 1105677876.8889,
+   "premium": -0.0004123761
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 295686623.65779996,
-   "premium": 0.0
+   "oi_usd": 292234707.128,
+   "premium": -0.0001633453
   }
  },
- "items_24h": 274,
+ "items_24h": 256,
  "top_items": [
   {
    "id": "fbaefd606105a299",
@@ -85,6 +85,109 @@
    ],
    "author": "Donald Trump",
    "score": 29415
+  },
+  {
+   "id": "00300557661a3ecc",
+   "ts": 1798698600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Nvidia Stock Is Down About 25 % This Year , but Vanguard Tech ETF Is Up About 15 %. Here My Pick .",
+   "url": "https://www.fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick/?source=iedfolrf0000001",
+   "domain": "fool.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "2dccaede583d93dc",
+   "ts": 1798698600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Schwab Dividend ETF Is Beating the S & P 500 by Its Widest Annual Margin Ever . Here Which One I Expect to Win in 2027 .",
+   "url": "https://www.fool.com/investing/2026/12/31/schwab-s-dividend-etf-is-beating-the-s-and-p-500-by-its-widest-annual-margin-ever-here-s-which-one-i-expect-to-win-in-2027/?source=iedfolrf0000001",
+   "domain": "fool.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "03227d24607fb92a",
+   "ts": 1798698600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Gold prices set for biggest slump since 2013 : Gold loan borrowers face margin calls ; could you lose pledged jewellery ?",
+   "url": "https://www.livemint.com/economy/gold-prices-set-for-biggest-slump-since-2013-gold-loan-borrowers-face-margin-calls-could-you-lose-pledged-jewellery-11798688633593.html",
+   "domain": "livemint.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "3faceac67f32f12d",
+   "ts": 1798686993,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "8244a599c86f3032",
+   "ts": 1798684967,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "88449e7b4e2228a7",
+   "ts": 1798684741,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "a11f6c02bfbf28f5",
+   "ts": 1798684596,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "6555709e7b348f1c",
+   "ts": 1798683335,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
   },
   {
    "id": "92ea7bcd0d9edcc1",
@@ -127,127 +230,13 @@
     "crypto",
     "institution"
    ]
-  },
-  {
-   "id": "2764df3d4082284d",
-   "ts": 1798676100,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "stratfordbeaconherald.com",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
-  },
-  {
-   "id": "a867fd4278442b7b",
-   "ts": 1798675200,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Crypto Market Today , Dec . 30 : Bitcoin Holds Above $48 , 000 as the Fed Signals More Pain Ahead",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "crypto",
-    "macro",
-    "BTC",
-    "institution"
-   ]
-  },
-  {
-   "id": "ce0e2563810f2f4d",
-   "ts": 1798675200,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The Fed Hiked Rates Again , and History Says Stocks Often Wobble . Here What the Smartest Investors Are Doing Right Now .",
-   "url": "https://www.fool.com/investing/2026/12/30/the-fed-hiked-rates-again-and-history-says-stocks-often-wobble-heres-what-the-smartest-investors-are-doing-right-now/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "macro",
-    "institution"
-   ]
-  },
-  {
-   "id": "1a472f1ff0166c3c",
-   "ts": 1798673400,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://www.simcoereformer.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "simcoereformer.ca",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
-  },
-  {
-   "id": "b473bb5521aed660",
-   "ts": 1798673400,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://www.intelligencer.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "intelligencer.ca",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
-  },
-  {
-   "id": "18cd643ab7cacbfe",
-   "ts": 1798673400,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://www.intelligencer.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "intelligencer.ca",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
-  },
-  {
-   "id": "3c86d4c3082975c0",
-   "ts": 1798673400,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://www.simcoereformer.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "simcoereformer.ca",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
-  },
-  {
-   "id": "c80c63376319dbef",
-   "ts": 1798672500,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://theprovince.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "theprovince.com",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 17
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -259,11 +248,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 16
+   "n": 3
   },
   "White House": {
    "ok": true,
-   "n": 15
+   "n": 22
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -284,7 +273,7 @@
   },
   "European Central Bank": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "Bank of England": {
    "ok": true,
@@ -292,7 +281,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "BIS": {
    "ok": true,
