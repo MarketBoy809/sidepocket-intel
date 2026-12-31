@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-30T19:23:50Z",
- "generated_ts": 1798658630,
+ "generated_at": "2026-12-31T00:58:39Z",
+ "generated_ts": 1798678719,
  "prices": {
   "BTC": {
-   "p": 48210.1,
-   "o": 48023.0,
-   "h": 49183.1,
+   "p": 50983.6,
+   "o": 49947.5,
+   "h": 51000.0,
    "l": 47626.5,
-   "v": 3220.18106955
+   "v": 5616.30290332
   },
   "ETH": {
-   "p": 1554.0,
-   "o": 1536.19,
-   "h": 1597.23,
-   "l": 1522.76,
-   "v": 29714.42169162
+   "p": 1635.6,
+   "o": 1594.56,
+   "h": 1639.01,
+   "l": 1532.57,
+   "v": 43598.6115782
   },
   "SOL": {
-   "p": 58.57,
-   "o": 59.3,
-   "h": 60.86,
-   "l": 58.43,
-   "v": 283219.92681561
+   "p": 61.47,
+   "o": 60.35,
+   "h": 61.49,
+   "l": 58.41,
+   "v": 372282.57539181
   }
  },
  "change_7d": {
-  "BTC": 0.030238810346847615,
-  "ETH": 0.031489023542266785,
-  "SOL": -0.0139542703429724
+  "BTC": 0.06268087998919215,
+  "ETH": 0.04598055551911001,
+  "SOL": 0.019773533885414935
  },
  "sentiment": {
-  "score": 35.1,
+  "score": 41.9,
   "label": "Fear",
   "components": {
-   "fng": 10.0,
-   "momentum": 57.55970258671191,
+   "fng": 19.0,
+   "momentum": 65.67021999729803,
    "crowding": 63.6875
   },
   "weights": {
@@ -46,29 +46,29 @@
   }
  },
  "fear_greed": {
-  "value": 10,
+  "value": 19,
   "label": "Extreme Fear",
-  "ts": 1798588800
+  "ts": 1798675200
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2615034216.382805,
-   "premium": -0.0002133906
+   "oi_usd": 2816802784.4427,
+   "premium": -1.9594e-05
   },
   "ETH": {
    "funding_h": 1.25e-05,
-   "oi_usd": 977530228.0716797,
-   "premium": -0.0005142049
+   "oi_usd": 1076279668.98426,
+   "premium": -0.0002931155
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 287205758.2189799,
-   "premium": -0.0002898798
+   "oi_usd": 295686623.65779996,
+   "premium": 0.0
   }
  },
- "items_24h": 351,
+ "items_24h": 274,
  "top_items": [
   {
    "id": "fbaefd606105a299",
@@ -87,152 +87,158 @@
    "score": 29415
   },
   {
-   "id": "ca244a623be8e4a4",
-   "ts": 1798657200,
+   "id": "92ea7bcd0d9edcc1",
+   "ts": 1798676100,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Bitcoin is headed for its first back - to - back losing years ever : The depths of despair",
-   "url": "https://www.aol.com/articles/bitcoin-headed-first-back-back-182345000.html",
-   "domain": "aol.com",
+   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://edmontonsun.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "edmontonsun.com",
    "tags": [
     "crypto",
-    "BTC",
     "institution"
    ]
   },
   {
-   "id": "8655541140e0dc0e",
-   "ts": 1798657200,
-   "source": "central_bank",
-   "group": "central_bank",
-   "kind": "official",
-   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-   "domain": "Federal Reserve",
-   "org": "Federal Reserve",
-   "tags": [
-    "macro"
-   ]
-  },
-  {
-   "id": "930d5ca1c2303160",
-   "ts": 1798653600,
+   "id": "f47b476981df0a3f",
+   "ts": 1798676100,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality ?",
-   "url": "https://www.aol.com/articles/major-bitcoin-price-predictions-2026-170006000.html",
-   "domain": "aol.com",
+   "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://edmontonsun.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "edmontonsun.com",
    "tags": [
     "crypto",
-    "BTC",
     "institution"
    ]
   },
   {
-   "id": "67e9d06cb0958fbe",
-   "ts": 1798653600,
+   "id": "259a870ff755c5a7",
+   "ts": 1798676100,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "45 Years of History Shows : It Almost Never Too Late to Buy SPY -- if You Can Do This One Thing",
-   "url": "https://www.fool.com/investing/2026/12/30/45-years-of-history-shows-it-s-almost-never-too-late-to-buy-spy-if-you-can-do-this-one-thing/",
+   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "stratfordbeaconherald.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "2764df3d4082284d",
+   "ts": 1798676100,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "stratfordbeaconherald.com",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "a867fd4278442b7b",
+   "ts": 1798675200,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Crypto Market Today , Dec . 30 : Bitcoin Holds Above $48 , 000 as the Fed Signals More Pain Ahead",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/?source=iedfolrf0000001",
    "domain": "fool.com",
    "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "647fba944ebd1345",
-   "ts": 1798653600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "If a Bear Market Is Coming in 2027 , This Was Warren Buffett Best Investing Advice",
-   "url": "https://www.fool.com/investing/2026/12/30/if-a-bear-market-is-coming-in-2027-this-was-warren-buffetts-best-investing-advice/",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "840890ddbf6f65ee",
-   "ts": 1798653600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "8 Best Gold IRA Companies of January 2027",
-   "url": "https://www.aol.com/articles/8-best-gold-ira-companies-135632000.html",
-   "domain": "aol.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "1911f148837ffef3",
-   "ts": 1798652700,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality ?",
-   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/30/which-major-bitcoin-price-predictions-for-2026-came-closest-to-reality/",
-   "domain": "247wallst.com",
-   "tags": [
     "crypto",
+    "macro",
     "BTC",
     "institution"
    ]
   },
   {
-   "id": "4c4f70cd1d8b93f8",
-   "ts": 1798651800,
+   "id": "ce0e2563810f2f4d",
+   "ts": 1798675200,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "If a Bear Market Is Coming in 2027 , This Was Warren Buffett Best Investing Advice",
-   "url": "https://www.aol.com/articles/bear-market-coming-2027-warren-165002000.html",
-   "domain": "aol.com",
+   "title": "The Fed Hiked Rates Again , and History Says Stocks Often Wobble . Here What the Smartest Investors Are Doing Right Now .",
+   "url": "https://www.fool.com/investing/2026/12/30/the-fed-hiked-rates-again-and-history-says-stocks-often-wobble-heres-what-the-smartest-investors-are-doing-right-now/?source=iedfolrf0000001",
+   "domain": "fool.com",
    "tags": [
+    "macro",
     "institution"
    ]
   },
   {
-   "id": "1cafc070b7d8fd55",
-   "ts": 1798650000,
+   "id": "1a472f1ff0166c3c",
+   "ts": 1798673400,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Fidelity Bank Ghana concludes record IPO year in Africa – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/30/fidelity-bank-ghana-concludes-record-ipo-year-in-africa-4/",
-   "domain": "ghanamma.com",
+   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://www.simcoereformer.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "simcoereformer.ca",
    "tags": [
+    "crypto",
     "institution"
    ]
   },
   {
-   "id": "19435053130d4e7f",
-   "ts": 1798649100,
+   "id": "b473bb5521aed660",
+   "ts": 1798673400,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "ISM - MSBV - CA - iShares - AMEND - 30 - 12 - 2026 | Company Announcement",
-   "url": "https://www.investegate.co.uk/announcement/rns/morgan-stanley-b-v---71lf/ism-msbv-ca-ishares-amend-30-12-2026/9949021",
-   "domain": "investegate.co.uk",
+   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://www.intelligencer.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "intelligencer.ca",
    "tags": [
+    "crypto",
     "institution"
    ]
   },
   {
-   "id": "819ebfbaff5e3c75",
-   "ts": 1798649100,
+   "id": "18cd643ab7cacbfe",
+   "ts": 1798673400,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Fidelity Bank Ghana concludes record IPO year in Africa",
-   "url": "https://www.myjoyonline.com/fidelity-bank-ghana-concludes-record-ipo-year-in-africa/",
-   "domain": "myjoyonline.com",
+   "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://www.intelligencer.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "intelligencer.ca",
    "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "3c86d4c3082975c0",
+   "ts": 1798673400,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://www.simcoereformer.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "simcoereformer.ca",
+   "tags": [
+    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "c80c63376319dbef",
+   "ts": 1798672500,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+   "url": "https://theprovince.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+   "domain": "theprovince.com",
+   "tags": [
+    "crypto",
     "institution"
    ]
   }
@@ -253,11 +259,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 13
+   "n": 16
   },
   "White House": {
    "ok": true,
-   "n": 19
+   "n": 15
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -286,7 +292,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "BIS": {
    "ok": true,
@@ -310,11 +316,11 @@
   },
   "Decrypt": {
    "ok": true,
-   "n": 34
+   "n": 33
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 19
+   "n": 16
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
