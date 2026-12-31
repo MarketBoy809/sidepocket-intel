@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-31T07:52:24Z",
- "generated_ts": 1798703544,
+ "generated_at": "2026-12-31T16:16:41Z",
+ "generated_ts": 1798733801,
  "prices": {
   "BTC": {
-   "p": 51251.1,
+   "p": 49405.7,
    "o": 49947.5,
    "h": 51674.0,
    "l": 48140.1,
-   "v": 6738.50165676
+   "v": 7685.971357
   },
   "ETH": {
-   "p": 1647.25,
+   "p": 1597.41,
    "o": 1594.56,
    "h": 1657.78,
    "l": 1547.21,
-   "v": 49629.48602878
+   "v": 53915.27881716
   },
   "SOL": {
-   "p": 61.14,
+   "p": 59.5,
    "o": 60.35,
-   "h": 62.04,
+   "h": 62.99,
    "l": 58.41,
-   "v": 388431.42668972
+   "v": 511822.44329525
   }
  },
  "change_7d": {
-  "BTC": 0.0703858710654411,
-  "ETH": 0.06625636893001978,
-  "SOL": 0.02487394957983188
+  "BTC": 0.004726047508915823,
+  "ETH": 0.019301493900119242,
+  "SOL": -0.024620903309962465
  },
  "sentiment": {
-  "score": 42.5,
+  "score": 37.0,
   "label": "Fear",
   "components": {
    "fng": 19.0,
-   "momentum": 67.59646776636028,
-   "crowding": 63.6875
+   "momentum": 51.18151187722896,
+   "crowding": 60.192260000000005
   },
   "weights": {
    "fng": 0.35,
@@ -54,87 +54,124 @@
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2752590927.2415843,
-   "premium": -0.0002221512
+   "oi_usd": 2857695101.28,
+   "premium": 0.0001010571
   },
   "ETH": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 1105677876.8889,
-   "premium": -0.0004123761
+   "funding_h": 2.924e-06,
+   "oi_usd": 1021909990.7407999,
+   "premium": -0.000437418
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 292234707.128,
-   "premium": -0.0001633453
+   "oi_usd": 287796968.30106,
+   "premium": -0.0004061616
   }
  },
- "items_24h": 256,
+ "items_24h": 220,
  "top_items": [
   {
-   "id": "fbaefd606105a299",
-   "ts": 1798638593,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, ",
-   "url": "https://truthsocial.com/@realDonaldTrump/117875578860643972",
-   "domain": "truthsocial.com",
-   "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 29415
-  },
-  {
-   "id": "00300557661a3ecc",
-   "ts": 1798698600,
+   "id": "d02d1428fbec2eb5",
+   "ts": 1798732800,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Nvidia Stock Is Down About 25 % This Year , but Vanguard Tech ETF Is Up About 15 %. Here My Pick .",
-   "url": "https://www.fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick/?source=iedfolrf0000001",
-   "domain": "fool.com",
+   "title": "Bank Blockchain Spending May Not Increase Bitcoin Demand , Kirkley Says",
+   "url": "https://econotimes.com/Bank-Blockchain-Spending-May-Not-Increase-Bitcoin-Demand-Kirkley-Says-1791158",
+   "domain": "econotimes.com",
    "tags": [
     "crypto",
+    "BTC",
     "institution"
    ]
   },
   {
-   "id": "2dccaede583d93dc",
-   "ts": 1798698600,
+   "id": "62656cc99057e6d6",
+   "ts": 1798731900,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Schwab Dividend ETF Is Beating the S & P 500 by Its Widest Annual Margin Ever . Here Which One I Expect to Win in 2027 .",
-   "url": "https://www.fool.com/investing/2026/12/31/schwab-s-dividend-etf-is-beating-the-s-and-p-500-by-its-widest-annual-margin-ever-here-s-which-one-i-expect-to-win-in-2027/?source=iedfolrf0000001",
+   "title": "JPMorgan Asset Management ( Canada ) Inc . Exchange Traded Funds 2026 Final Annual Reinvested Capital Gain Distributions",
+   "url": "https://www.nugget.ca/press-releases/globe-newswire/jpmorgan-asset-management-canada-inc-exchange-traded-funds-2026-final-annual-reinvested-capital-gain-distributions/",
+   "domain": "nugget.ca",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "8a2f4e08c59222ca",
+   "ts": 1798731900,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "JPMorgan Asset Management ( Canada ) Inc . Exchange Traded Funds 2026 Final Annual Reinvested Capital Gain Distributions",
+   "url": "https://www.northernnews.ca/press-releases/globe-newswire/jpmorgan-asset-management-canada-inc-exchange-traded-funds-2026-final-annual-reinvested-capital-gain-distributions/",
+   "domain": "northernnews.ca",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "6187b965b1d1b7e7",
+   "ts": 1798731900,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "JPMorgan Asset Management ( Canada ) Inc . Exchange Traded Funds 2026 Final Annual Reinvested Capital Gain Distributions",
+   "url": "https://www.saultstar.com/press-releases/globe-newswire/jpmorgan-asset-management-canada-inc-exchange-traded-funds-2026-final-annual-reinvested-capital-gain-distributions/",
+   "domain": "saultstar.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "255d11cd97dea14e",
+   "ts": 1798731000,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "JPMorgan Asset Management ( Canada ) Inc . Exchange Traded Funds 2026 Final Annual Reinvested Capital Gain Distributions",
+   "url": "https://www.chathamdailynews.ca/press-releases/globe-newswire/jpmorgan-asset-management-canada-inc-exchange-traded-funds-2026-final-annual-reinvested-capital-gain-distributions/",
+   "domain": "chathamdailynews.ca",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "9c327c742a3bdece",
+   "ts": 1798731000,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Futures Slide , Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat , Metal Tariffs",
+   "url": "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs",
+   "domain": "zerohedge.com",
+   "tags": [
+    "geo",
+    "institution"
+   ]
+  },
+  {
+   "id": "94b79c3cdb91138b",
+   "ts": 1798730100,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "The S & P 500 Isnt as Passive as Most Investors Think . Here What Happens Behind the Scenes .",
+   "url": "https://www.fool.com/investing/2026/12/31/sp-500-isnt-as-passive-as-most-investors-think-what-happens-behind-scenes/",
    "domain": "fool.com",
    "tags": [
-    "crypto",
     "institution"
    ]
   },
   {
-   "id": "03227d24607fb92a",
-   "ts": 1798698600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Gold prices set for biggest slump since 2013 : Gold loan borrowers face margin calls ; could you lose pledged jewellery ?",
-   "url": "https://www.livemint.com/economy/gold-prices-set-for-biggest-slump-since-2013-gold-loan-borrowers-face-margin-calls-could-you-lose-pledged-jewellery-11798688633593.html",
-   "domain": "livemint.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "3faceac67f32f12d",
-   "ts": 1798686993,
+   "id": "da7736d049676e92",
+   "ts": 1798729250,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+   "title": "President Trump Signed 7 Congressional Bills Into Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
    "domain": "White House",
    "org": "White House",
    "tags": [
@@ -142,92 +179,54 @@
    ]
   },
   {
-   "id": "8244a599c86f3032",
-   "ts": 1798684967,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "88449e7b4e2228a7",
-   "ts": 1798684741,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "a11f6c02bfbf28f5",
-   "ts": 1798684596,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "6555709e7b348f1c",
-   "ts": 1798683335,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "92ea7bcd0d9edcc1",
-   "ts": 1798676100,
+   "id": "c452ae5e2f023afa",
+   "ts": 1798728300,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://edmontonsun.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "edmontonsun.com",
+   "title": "2027 Geopolitical Risks for Investors | Wars , hacks and the AI race top investor 2027 geopolitical risk watchlist",
+   "url": "https://www.thedailystar.net/business/news/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-4374501",
+   "domain": "thedailystar.net",
    "tags": [
-    "crypto",
     "institution"
    ]
   },
   {
-   "id": "f47b476981df0a3f",
-   "ts": 1798676100,
+   "id": "d3c482f311c296fd",
+   "ts": 1798726500,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://edmontonsun.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "edmontonsun.com",
+   "title": "Investing $1 , 000 Per Month in 3 ETFs ( SPY , VGT , and SCHD ) Could Grow to $1 Million in 21 Years . Here the Math .",
+   "url": "https://www.fool.com/investing/2026/12/31/investing-usd1-000-per-month-in-3-etfs-spy-vgt-and-schd-could-grow-to-usd1-million-in-21-years-here-s-the-math/?source=iedfolrf0000001",
+   "domain": "fool.com",
    "tags": [
-    "crypto",
     "institution"
    ]
   },
   {
-   "id": "259a870ff755c5a7",
-   "ts": 1798676100,
+   "id": "81313d9f71ccb906",
+   "ts": 1798726500,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-   "url": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-   "domain": "stratfordbeaconherald.com",
+   "title": "Uncle Sam Now Spends More on Interest Than on National Defense",
+   "url": "https://www.fool.com/investing/2026/12/31/uncle-sam-now-spends-more-on-interest-than-on-national-defense/?source=iedfolrf0000001",
+   "domain": "fool.com",
    "tags": [
-    "crypto",
+    "institution"
+   ]
+  },
+  {
+   "id": "f156634508a31fb8",
+   "ts": 1798726500,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "The S & P 500 Isnt as Passive as Most Investors Think . Here What Happens Behind the Scenes .",
+   "url": "https://www.fool.com/investing/2026/12/31/sp-500-isnt-as-passive-as-most-investors-think-what-happens-behind-scenes/?source=iedfolrf0000001",
+   "domain": "fool.com",
+   "tags": [
     "institution"
    ]
   }
@@ -236,11 +235,11 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 17
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 40
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -248,11 +247,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 3
+   "n": 12
   },
   "White House": {
    "ok": true,
-   "n": 22
+   "n": 23
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
