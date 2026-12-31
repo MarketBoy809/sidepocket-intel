@@ -1,41 +1,42 @@
 {
- "generated_at": "2026-12-31T16:16:41Z",
- "generated_ts": 1798733801,
+ "generated_at": "2026-12-31T22:36:22Z",
+ "generated_ts": 1798756582,
  "prices": {
   "BTC": {
-   "p": 49405.7,
+   "p": 49480.9,
    "o": 49947.5,
    "h": 51674.0,
-   "l": 48140.1,
-   "v": 7685.971357
+   "l": 48767.7,
+   "v": 7883.18449672
   },
   "ETH": {
-   "p": 1597.41,
+   "p": 1603.86,
    "o": 1594.56,
    "h": 1657.78,
-   "l": 1547.21,
-   "v": 53915.27881716
+   "l": 1573.46,
+   "v": 65170.10644744
   },
   "SOL": {
-   "p": 59.5,
+   "p": 60.21,
    "o": 60.35,
    "h": 62.99,
-   "l": 58.41,
-   "v": 511822.44329525
+   "l": 58.97,
+   "v": 465733.48787379
   }
  },
  "change_7d": {
-  "BTC": 0.004726047508915823,
-  "ETH": 0.019301493900119242,
-  "SOL": -0.024620903309962465
+  "BTC": 0.016126438625212063,
+  "ETH": 0.030058669974929557,
+  "SOL": -0.007458975634012858
  },
  "sentiment": {
-  "score": 37.0,
+  "score": 34.7,
   "label": "Fear",
   "components": {
    "fng": 19.0,
-   "momentum": 51.18151187722896,
-   "crowding": 60.192260000000005
+   "momentum": 54.03160965630302,
+   "news_tone": 17.216666666666665,
+   "crowding": 62.760765
   },
   "weights": {
    "fng": 0.35,
@@ -50,183 +51,180 @@
   "label": "Extreme Fear",
   "ts": 1798675200
  },
- "news_tone_24h": null,
+ "news_tone_24h": -1.967,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2857695101.28,
-   "premium": 0.0001010571
+   "oi_usd": 2910894984.8243203,
+   "premium": -6.0529e-05
   },
   "ETH": {
-   "funding_h": 2.924e-06,
-   "oi_usd": 1021909990.7407999,
-   "premium": -0.000437418
+   "funding_h": 9.961e-06,
+   "oi_usd": 1009066595.7228006,
+   "premium": -0.0004358384
   },
   "SOL": {
    "funding_h": 1.25e-05,
-   "oi_usd": 287796968.30106,
-   "premium": -0.0004061616
+   "oi_usd": 295761046.5790601,
+   "premium": -0.0003366222
   }
  },
- "items_24h": 220,
+ "items_24h": 162,
  "top_items": [
   {
-   "id": "d02d1428fbec2eb5",
-   "ts": 1798732800,
+   "id": "a8286099a8f5b0e6",
+   "ts": 1798744764,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don't I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such ",
+   "url": "https://truthsocial.com/@realDonaldTrump/117882536901441330",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 23569
+  },
+  {
+   "id": "ee6156323748bb1a",
+   "ts": 1798755300,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "Bank Blockchain Spending May Not Increase Bitcoin Demand , Kirkley Says",
-   "url": "https://econotimes.com/Bank-Blockchain-Spending-May-Not-Increase-Bitcoin-Demand-Kirkley-Says-1791158",
-   "domain": "econotimes.com",
+   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
+   "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
+   "domain": "owensoundsuntimes.com",
    "tags": [
-    "crypto",
-    "BTC",
     "institution"
    ]
   },
   {
-   "id": "62656cc99057e6d6",
-   "ts": 1798731900,
+   "id": "f87e548b401c332e",
+   "ts": 1798752600,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "JPMorgan Asset Management ( Canada ) Inc . Exchange Traded Funds 2026 Final Annual Reinvested Capital Gain Distributions",
-   "url": "https://www.nugget.ca/press-releases/globe-newswire/jpmorgan-asset-management-canada-inc-exchange-traded-funds-2026-final-annual-reinvested-capital-gain-distributions/",
-   "domain": "nugget.ca",
+   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
+   "url": "https://www.standard-freeholder.com/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
+   "domain": "standard-freeholder.com",
    "tags": [
     "institution"
    ]
   },
   {
-   "id": "8a2f4e08c59222ca",
-   "ts": 1798731900,
+   "id": "fb01cce95951ddd2",
+   "ts": 1798752600,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "JPMorgan Asset Management ( Canada ) Inc . Exchange Traded Funds 2026 Final Annual Reinvested Capital Gain Distributions",
-   "url": "https://www.northernnews.ca/press-releases/globe-newswire/jpmorgan-asset-management-canada-inc-exchange-traded-funds-2026-final-annual-reinvested-capital-gain-distributions/",
+   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
+   "url": "https://www.theobserver.ca/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
+   "domain": "theobserver.ca",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "9a0c14b7619fd3cc",
+   "ts": 1798752600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
+   "url": "https://www.recorder.ca/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
+   "domain": "recorder.ca",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "778d82b824d69a9c",
+   "ts": 1798752349,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "e8281a9f47251f43",
+   "ts": 1798752151,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
+   "id": "3a4bbbed4fca5af4",
+   "ts": 1798750800,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "The 20 Largest Banks in the U . S .",
+   "url": "https://www.cnbc.com/select/largest-banks-in-the-us/",
+   "domain": "cnbc.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "b4c68d5d2905b8d6",
+   "ts": 1798748100,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
+   "url": "https://www.northernnews.ca/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
    "domain": "northernnews.ca",
    "tags": [
     "institution"
    ]
   },
   {
-   "id": "6187b965b1d1b7e7",
-   "ts": 1798731900,
+   "id": "bca05922a7c51aca",
+   "ts": 1798748100,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "JPMorgan Asset Management ( Canada ) Inc . Exchange Traded Funds 2026 Final Annual Reinvested Capital Gain Distributions",
-   "url": "https://www.saultstar.com/press-releases/globe-newswire/jpmorgan-asset-management-canada-inc-exchange-traded-funds-2026-final-annual-reinvested-capital-gain-distributions/",
+   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
+   "url": "https://www.saultstar.com/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
    "domain": "saultstar.com",
    "tags": [
     "institution"
    ]
   },
   {
-   "id": "255d11cd97dea14e",
-   "ts": 1798731000,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "JPMorgan Asset Management ( Canada ) Inc . Exchange Traded Funds 2026 Final Annual Reinvested Capital Gain Distributions",
-   "url": "https://www.chathamdailynews.ca/press-releases/globe-newswire/jpmorgan-asset-management-canada-inc-exchange-traded-funds-2026-final-annual-reinvested-capital-gain-distributions/",
-   "domain": "chathamdailynews.ca",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "9c327c742a3bdece",
-   "ts": 1798731000,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Futures Slide , Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat , Metal Tariffs",
-   "url": "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs",
-   "domain": "zerohedge.com",
-   "tags": [
-    "geo",
-    "institution"
-   ]
-  },
-  {
-   "id": "94b79c3cdb91138b",
-   "ts": 1798730100,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The S & P 500 Isnt as Passive as Most Investors Think . Here What Happens Behind the Scenes .",
-   "url": "https://www.fool.com/investing/2026/12/31/sp-500-isnt-as-passive-as-most-investors-think-what-happens-behind-scenes/",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "da7736d049676e92",
-   "ts": 1798729250,
+   "id": "5c681e3369cb1328",
+   "ts": 1798747231,
    "source": "government",
    "group": "government",
    "kind": "official",
-   "title": "President Trump Signed 7 Congressional Bills Into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+   "title": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
+   "url": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
    "domain": "White House",
    "org": "White House",
-   "tags": [
-    "regulation"
-   ]
+   "tags": []
   },
   {
-   "id": "c452ae5e2f023afa",
-   "ts": 1798728300,
+   "id": "b77476e27b2f53d4",
+   "ts": 1798746300,
    "source": "news",
    "group": "institution",
    "kind": "news",
-   "title": "2027 Geopolitical Risks for Investors | Wars , hacks and the AI race top investor 2027 geopolitical risk watchlist",
-   "url": "https://www.thedailystar.net/business/news/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-4374501",
-   "domain": "thedailystar.net",
+   "title": "Fundstrat Granny Shots US Large Cap ETF ( GRNY ) Stock Price , News & Analysis",
+   "url": "https://247wallst.com/companies/grny/",
+   "domain": "247wallst.com",
    "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "d3c482f311c296fd",
-   "ts": 1798726500,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Investing $1 , 000 Per Month in 3 ETFs ( SPY , VGT , and SCHD ) Could Grow to $1 Million in 21 Years . Here the Math .",
-   "url": "https://www.fool.com/investing/2026/12/31/investing-usd1-000-per-month-in-3-etfs-spy-vgt-and-schd-could-grow-to-usd1-million-in-21-years-here-s-the-math/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "81313d9f71ccb906",
-   "ts": 1798726500,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Uncle Sam Now Spends More on Interest Than on National Defense",
-   "url": "https://www.fool.com/investing/2026/12/31/uncle-sam-now-spends-more-on-interest-than-on-national-defense/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "f156634508a31fb8",
-   "ts": 1798726500,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The S & P 500 Isnt as Passive as Most Investors Think . Here What Happens Behind the Scenes .",
-   "url": "https://www.fool.com/investing/2026/12/31/sp-500-isnt-as-passive-as-most-investors-think-what-happens-behind-scenes/?source=iedfolrf0000001",
-   "domain": "fool.com",
-   "tags": [
+    "crypto",
     "institution"
    ]
   }
@@ -251,7 +249,7 @@
   },
   "White House": {
    "ok": true,
-   "n": 23
+   "n": 22
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -308,7 +306,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 16
+   "n": 17
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
