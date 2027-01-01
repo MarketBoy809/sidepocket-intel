@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-31T22:36:22Z",
- "generated_ts": 1798756582,
+ "generated_at": "2027-01-01T03:43:00Z",
+ "generated_ts": 1798774980,
  "prices": {
   "BTC": {
-   "p": 49480.9,
-   "o": 49947.5,
-   "h": 51674.0,
+   "p": 49190.9,
+   "o": 49331.0,
+   "h": 51398.3,
    "l": 48767.7,
-   "v": 7883.18449672
+   "v": 7677.43571979
   },
   "ETH": {
-   "p": 1603.86,
-   "o": 1594.56,
-   "h": 1657.78,
+   "p": 1589.36,
+   "o": 1597.49,
+   "h": 1653.71,
    "l": 1573.46,
-   "v": 65170.10644744
+   "v": 46997.40665477
   },
   "SOL": {
-   "p": 60.21,
-   "o": 60.35,
+   "p": 59.95,
+   "o": 59.73,
    "h": 62.99,
    "l": 58.97,
-   "v": 465733.48787379
+   "v": 428319.92078354
   }
  },
  "change_7d": {
-  "BTC": 0.016126438625212063,
-  "ETH": 0.030058669974929557,
-  "SOL": -0.007458975634012858
+  "BTC": -0.001370745934683285,
+  "ETH": 0.019438845698563592,
+  "SOL": -0.02005870841487275
  },
  "sentiment": {
-  "score": 34.7,
+  "score": 30.8,
   "label": "Fear",
   "components": {
    "fng": 19.0,
-   "momentum": 54.03160965630302,
-   "news_tone": 17.216666666666665,
-   "crowding": 62.760765
+   "momentum": 49.657313516329175,
+   "news_tone": 7.116666666666667,
+   "crowding": 56.9241595
   },
   "weights": {
    "fng": 0.35,
@@ -49,28 +49,44 @@
  "fear_greed": {
   "value": 19,
   "label": "Extreme Fear",
-  "ts": 1798675200
+  "ts": 1798761600
  },
- "news_tone_24h": -1.967,
+ "news_tone_24h": -2.573,
  "derivatives": {
   "BTC": {
    "funding_h": 1.25e-05,
-   "oi_usd": 2910894984.8243203,
-   "premium": -6.0529e-05
+   "oi_usd": 2727630244.6038003,
+   "premium": -0.0003451917
   },
   "ETH": {
-   "funding_h": 9.961e-06,
-   "oi_usd": 1009066595.7228006,
-   "premium": -0.0004358384
+   "funding_h": -4.7896e-06,
+   "oi_usd": 996969380.49408,
+   "premium": -0.0005090146
   },
   "SOL": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 295761046.5790601,
-   "premium": -0.0003366222
+   "funding_h": 1.12599e-05,
+   "oi_usd": 299457899.9563199,
+   "premium": -0.0004498126
   }
  },
- "items_24h": 162,
+ "items_24h": 181,
  "top_items": [
+  {
+   "id": "51321fbb2acdf097",
+   "ts": 1798760862,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with",
+   "url": "https://truthsocial.com/@realDonaldTrump/117883591863130778",
+   "domain": "truthsocial.com",
+   "tags": [
+    "regulation"
+   ],
+   "author": "Donald Trump",
+   "score": 25648
+  },
   {
    "id": "a8286099a8f5b0e6",
    "ts": 1798744764,
@@ -98,6 +114,34 @@
    "domain": "owensoundsuntimes.com",
    "tags": [
     "institution"
+   ]
+  },
+  {
+   "id": "37a2d74514c75626",
+   "ts": 1798754424,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "45e2161f7e588eec",
+   "ts": 1798752993,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "geo"
    ]
   },
   {
@@ -140,6 +184,18 @@
    ]
   },
   {
+   "id": "a4af8564ed58d627",
+   "ts": 1798752600,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": []
+  },
+  {
    "id": "778d82b824d69a9c",
    "ts": 1798752349,
    "source": "government",
@@ -175,65 +231,13 @@
    "tags": [
     "institution"
    ]
-  },
-  {
-   "id": "b4c68d5d2905b8d6",
-   "ts": 1798748100,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
-   "url": "https://www.northernnews.ca/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
-   "domain": "northernnews.ca",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "bca05922a7c51aca",
-   "ts": 1798748100,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
-   "url": "https://www.saultstar.com/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
-   "domain": "saultstar.com",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "5c681e3369cb1328",
-   "ts": 1798747231,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
-   "url": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "b77476e27b2f53d4",
-   "ts": 1798746300,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Fundstrat Granny Shots US Large Cap ETF ( GRNY ) Stock Price , News & Analysis",
-   "url": "https://247wallst.com/companies/grny/",
-   "domain": "247wallst.com",
-   "tags": [
-    "crypto",
-    "institution"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 36
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -245,11 +249,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 12
+   "n": 0
   },
   "White House": {
    "ok": true,
-   "n": 22
+   "n": 25
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
