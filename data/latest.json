@@ -1,41 +1,41 @@
 {
- "generated_at": "2027-01-01T12:33:46Z",
- "generated_ts": 1798806826,
+ "generated_at": "2027-01-01T20:47:19Z",
+ "generated_ts": 1798836439,
  "prices": {
   "BTC": {
-   "p": 49355.9,
+   "p": 48847.4,
    "o": 49331.0,
-   "h": 51165.9,
-   "l": 48767.7,
-   "v": 6727.68285757
+   "h": 49667.2,
+   "l": 48345.5,
+   "v": 5962.32085669
   },
   "ETH": {
-   "p": 1612.81,
+   "p": 1604.51,
    "o": 1597.49,
-   "h": 1650.0,
-   "l": 1573.46,
-   "v": 41036.54513301
+   "h": 1627.51,
+   "l": 1580.8,
+   "v": 24399.00831674
   },
   "SOL": {
-   "p": 60.66,
+   "p": 60.39,
    "o": 59.73,
-   "h": 62.99,
-   "l": 58.97,
-   "v": 370581.19797772
+   "h": 61.23,
+   "l": 59.17,
+   "v": 257285.89285602
   }
  },
  "change_7d": {
-  "BTC": -0.01805471551142076,
-  "ETH": 0.001677800217492649,
-  "SOL": -0.02790250160359208
+  "BTC": -0.008069657549421266,
+  "ETH": 0.021227851957150864,
+  "SOL": -0.0042643923240937845
  },
  "sentiment": {
-  "score": 35.3,
+  "score": 34.2,
   "label": "Fear",
   "components": {
    "fng": 19.0,
-   "momentum": 45.48632112214481,
-   "crowding": 59.577490499999996
+   "momentum": 47.982585612644684,
+   "crowding": 51.1108045
   },
   "weights": {
    "fng": 0.35,
@@ -53,22 +53,22 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 7.1665e-06,
-   "oi_usd": 2737248405.08956,
-   "premium": -0.0004269518
+   "funding_h": 9.9826e-06,
+   "oi_usd": 2724267771.553805,
+   "premium": -0.0004620864
   },
   "ETH": {
-   "funding_h": 7.4891e-06,
-   "oi_usd": 1013950717.4336596,
-   "premium": -0.0004459115
+   "funding_h": -6.8941e-06,
+   "oi_usd": 1025685509.7827,
+   "premium": -0.0006473539
   },
   "SOL": {
-   "funding_h": 1.15841e-05,
-   "oi_usd": 302255109.10968393,
-   "premium": -0.0002387814
+   "funding_h": -4.52e-08,
+   "oi_usd": 300753750.3468,
+   "premium": -0.0006234837
   }
  },
- "items_24h": 187,
+ "items_24h": 217,
  "top_items": [
   {
    "id": "51321fbb2acdf097",
@@ -87,20 +87,56 @@
    "score": 25648
   },
   {
-   "id": "a8286099a8f5b0e6",
-   "ts": 1798744764,
-   "source": "truth",
-   "group": "government",
-   "kind": "post",
-   "org": "Donald Trump (Truth Social)",
-   "title": "The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don't I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such ",
-   "url": "https://truthsocial.com/@realDonaldTrump/117882536901441330",
-   "domain": "truthsocial.com",
+   "id": "3a870a7a0605c0f3",
+   "ts": 1798831800,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Worried That the Market Is Overvalued ? History Says This Is the Smartest Long - Term Move .",
+   "url": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/",
+   "domain": "fool.com",
    "tags": [
-    "geo"
-   ],
-   "author": "Donald Trump",
-   "score": 23569
+    "institution"
+   ]
+  },
+  {
+   "id": "0fe17c20909d12bd",
+   "ts": 1798831800,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Is Now the Right Time to Invest in the S & P 500 ? Here Are 3 Questions to Find Out .",
+   "url": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+   "domain": "fool.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "20cc4c8c5d6502f8",
+   "ts": 1798829100,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "A $1 Million IRA in Realty Income , a Fidelity Dividend Fund and Goldman GPIQ , Plus Social Security , Pays About $7 , 570 a Month . After Federal Tax and Medicare , $6 , 660 Is Left",
+   "url": "https://www.aol.com/articles/1-million-ira-realty-income-181156000.html",
+   "domain": "aol.com",
+   "tags": [
+    "institution"
+   ]
+  },
+  {
+   "id": "b3dad094e72e85b3",
+   "ts": 1798826400,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Wall Street Sees 84 % Upside in ServiceNow , One of 2026 Worst Stocks",
+   "url": "https://www.aol.com/articles/wall-street-sees-84-upside-165718000.html",
+   "domain": "aol.com",
+   "tags": [
+    "institution"
+   ]
   },
   {
    "id": "b13d4a888ac02ca2",
@@ -196,54 +232,17 @@
    "tags": [
     "institution"
    ]
-  },
-  {
-   "id": "9a0c14b7619fd3cc",
-   "ts": 1798752600,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
-   "url": "https://www.recorder.ca/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
-   "domain": "recorder.ca",
-   "tags": [
-    "institution"
-   ]
-  },
-  {
-   "id": "a4af8564ed58d627",
-   "ts": 1798752600,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "778d82b824d69a9c",
-   "ts": 1798752349,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 14
+   "n": 25
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 40
+   "n": 0
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -251,11 +250,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 2
+   "n": 4
   },
   "White House": {
    "ok": true,
-   "n": 25
+   "n": 24
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -312,7 +311,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 16
+   "n": 13
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
