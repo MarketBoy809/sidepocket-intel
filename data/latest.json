@@ -1,42 +1,41 @@
 {
- "generated_at": "2027-01-01T03:43:00Z",
- "generated_ts": 1798774980,
+ "generated_at": "2027-01-01T12:33:46Z",
+ "generated_ts": 1798806826,
  "prices": {
   "BTC": {
-   "p": 49190.9,
+   "p": 49355.9,
    "o": 49331.0,
-   "h": 51398.3,
+   "h": 51165.9,
    "l": 48767.7,
-   "v": 7677.43571979
+   "v": 6727.68285757
   },
   "ETH": {
-   "p": 1589.36,
+   "p": 1612.81,
    "o": 1597.49,
-   "h": 1653.71,
+   "h": 1650.0,
    "l": 1573.46,
-   "v": 46997.40665477
+   "v": 41036.54513301
   },
   "SOL": {
-   "p": 59.95,
+   "p": 60.66,
    "o": 59.73,
    "h": 62.99,
    "l": 58.97,
-   "v": 428319.92078354
+   "v": 370581.19797772
   }
  },
  "change_7d": {
-  "BTC": -0.001370745934683285,
-  "ETH": 0.019438845698563592,
-  "SOL": -0.02005870841487275
+  "BTC": -0.01805471551142076,
+  "ETH": 0.001677800217492649,
+  "SOL": -0.02790250160359208
  },
  "sentiment": {
-  "score": 30.8,
+  "score": 35.3,
   "label": "Fear",
   "components": {
    "fng": 19.0,
-   "momentum": 49.657313516329175,
-   "news_tone": 7.116666666666667,
-   "crowding": 56.9241595
+   "momentum": 45.48632112214481,
+   "crowding": 59.577490499999996
   },
   "weights": {
    "fng": 0.35,
@@ -51,25 +50,25 @@
   "label": "Extreme Fear",
   "ts": 1798761600
  },
- "news_tone_24h": -2.573,
+ "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 1.25e-05,
-   "oi_usd": 2727630244.6038003,
-   "premium": -0.0003451917
+   "funding_h": 7.1665e-06,
+   "oi_usd": 2737248405.08956,
+   "premium": -0.0004269518
   },
   "ETH": {
-   "funding_h": -4.7896e-06,
-   "oi_usd": 996969380.49408,
-   "premium": -0.0005090146
+   "funding_h": 7.4891e-06,
+   "oi_usd": 1013950717.4336596,
+   "premium": -0.0004459115
   },
   "SOL": {
-   "funding_h": 1.12599e-05,
-   "oi_usd": 299457899.9563199,
-   "premium": -0.0004498126
+   "funding_h": 1.15841e-05,
+   "oi_usd": 302255109.10968393,
+   "premium": -0.0002387814
   }
  },
- "items_24h": 181,
+ "items_24h": 187,
  "top_items": [
   {
    "id": "51321fbb2acdf097",
@@ -102,6 +101,34 @@
    ],
    "author": "Donald Trump",
    "score": 23569
+  },
+  {
+   "id": "b13d4a888ac02ca2",
+   "ts": 1798798500,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Most U . S . Stocks Have Lost to Treasury Bills Since 1926 . Here Whether I Think Picking 25 of Them Beats 1 Index Fund .",
+   "url": "https://www.fool.com/investing/2027/01/01/most-u-s-stocks-have-lost-to-treasury-bills-since-1926-here-s-whether-i-think-picking-25-of-them-beats-1-index-fund/",
+   "domain": "fool.com",
+   "tags": [
+    "macro",
+    "institution"
+   ]
+  },
+  {
+   "id": "480fecb702da984c",
+   "ts": 1798797600,
+   "source": "news",
+   "group": "institution",
+   "kind": "news",
+   "title": "Most U . S . Stocks Have Lost to Treasury Bills Since 1926 . Here Whether I Think Picking 25 of Them Beats 1 Index Fund .",
+   "url": "https://www.aol.com/articles/most-u-stocks-lost-treasury-082702000.html",
+   "domain": "aol.com",
+   "tags": [
+    "macro",
+    "institution"
+   ]
   },
   {
    "id": "ee6156323748bb1a",
@@ -206,42 +233,17 @@
    "domain": "White House",
    "org": "White House",
    "tags": []
-  },
-  {
-   "id": "e8281a9f47251f43",
-   "ts": 1798752151,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": []
-  },
-  {
-   "id": "3a4bbbed4fca5af4",
-   "ts": 1798750800,
-   "source": "news",
-   "group": "institution",
-   "kind": "news",
-   "title": "The 20 Largest Banks in the U . S .",
-   "url": "https://www.cnbc.com/select/largest-banks-in-the-us/",
-   "domain": "cnbc.com",
-   "tags": [
-    "institution"
-   ]
   }
  ],
  "briefing_ts": 1790465772,
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 36
+   "n": 14
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 40
   },
   "News: governments (GDELT)": {
    "ok": true,
@@ -249,7 +251,7 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 0
+   "n": 2
   },
   "White House": {
    "ok": true,
@@ -282,7 +284,7 @@
   },
   "Bank of Japan": {
    "ok": true,
-   "n": 5
+   "n": 3
   },
   "BIS": {
    "ok": true,
@@ -310,7 +312,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
