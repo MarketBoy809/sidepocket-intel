@@ -1,41 +1,41 @@
 {
- "generated_at": "2027-01-02T01:54:57Z",
- "generated_ts": 1798854897,
+ "generated_at": "2027-01-02T08:59:21Z",
+ "generated_ts": 1798880361,
  "prices": {
   "BTC": {
-   "p": 47095.3,
+   "p": 46895.6,
    "o": 47321.1,
    "h": 49597.2,
    "l": 46342.5,
-   "v": 5698.98755101
+   "v": 5443.57184525
   },
   "ETH": {
-   "p": 1545.74,
+   "p": 1522.01,
    "o": 1548.6,
    "h": 1627.51,
-   "l": 1523.69,
-   "v": 37606.74066902
+   "l": 1511.29,
+   "v": 42975.9372418
   },
   "SOL": {
-   "p": 58.07,
+   "p": 57.46,
    "o": 58.58,
    "h": 61.23,
-   "l": 57.15,
-   "v": 333411.19564459
+   "l": 57.09,
+   "v": 359779.82640172
   }
  },
  "change_7d": {
-  "BTC": -0.062335285101503005,
-  "ETH": -0.03399290659510267,
-  "SOL": -0.06113108859104286
+  "BTC": -0.049912364360951166,
+  "ETH": -0.02912410623084788,
+  "SOL": -0.04476365458493402
  },
  "sentiment": {
-  "score": 25.9,
+  "score": 26.7,
   "label": "Fear",
   "components": {
    "fng": 12.0,
-   "momentum": 34.416178724624245,
-   "crowding": 46.881659
+   "momentum": 37.52190890976221,
+   "crowding": 46.760552
   },
   "weights": {
    "fng": 0.35,
@@ -53,22 +53,22 @@
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": -6.694e-07,
-   "oi_usd": 2488020729.344465,
-   "premium": -0.0005831151
+   "funding_h": 1.25e-05,
+   "oi_usd": 2530132552.512248,
+   "premium": -0.0003939984
   },
   "ETH": {
-   "funding_h": 1.2326e-06,
-   "oi_usd": 948147141.6687601,
-   "premium": -0.0005429724
+   "funding_h": -1.40136e-05,
+   "oi_usd": 948772898.2086612,
+   "premium": -0.0006167858
   },
   "SOL": {
-   "funding_h": -9.1066e-06,
-   "oi_usd": 282373462.3824999,
-   "premium": -0.0006020159
+   "funding_h": -7.3616e-06,
+   "oi_usd": 281340107.1862919,
+   "premium": -0.0005214217
   }
  },
- "items_24h": 195,
+ "items_24h": 176,
  "top_items": [
   {
    "id": "f8dafa634d1e1511",
@@ -198,45 +198,47 @@
    ]
   },
   {
-   "id": "c1af9535a18c28fe",
-   "ts": 1798854300,
+   "id": "cbaa246a2219951c",
+   "ts": 1798879860,
    "source": "news",
    "group": "news",
    "kind": "news",
-   "title": "Has Ethereum Historically Outperformed Bitcoin When Recoveries Begin ?",
-   "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/has-ethereum-historically-outperformed-bitcoin-when-recoveries-begin/",
-   "domain": "247wallst.com",
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "b56771119c13bb07",
+   "ts": 1798875060,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "China proposes AI law requiring companies to keep systems under control",
+   "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "domain": "Cointelegraph",
+   "org": "Cointelegraph",
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "702a25342c0dc531",
+   "ts": 1798856708,
+   "source": "news",
+   "group": "news",
+   "kind": "news",
+   "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+   "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+   "domain": "CoinDesk",
+   "org": "CoinDesk",
    "tags": [
     "crypto",
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "id": "60b9ed3a77d85927",
-   "ts": 1798854300,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "What Could 50 , 000 Dogecoin Be Worth by 2032 ?",
-   "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/what-could-50000-dogecoin-be-worth-by-2032/",
-   "domain": "247wallst.com",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "05618abcbf66bc6e",
-   "ts": 1798854300,
-   "source": "news",
-   "group": "news",
-   "kind": "news",
-   "title": "Saylor Reckless Strategy | Daily Reckoning",
-   "url": "https://dailyreckoning.com/post/saylors-reckless-strategy",
-   "domain": "dailyreckoning.com",
-   "tags": [
-    "institution",
-    "crypto"
+    "geo",
+    "BTC"
    ]
   }
  ],
@@ -244,7 +246,7 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 18
+   "n": 0
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
