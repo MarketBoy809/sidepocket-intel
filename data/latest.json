@@ -1,41 +1,41 @@
 {
- "generated_at": "2027-01-01T20:47:19Z",
- "generated_ts": 1798836439,
+ "generated_at": "2027-01-02T01:54:57Z",
+ "generated_ts": 1798854897,
  "prices": {
   "BTC": {
-   "p": 48847.4,
-   "o": 49331.0,
-   "h": 49667.2,
-   "l": 48345.5,
-   "v": 5962.32085669
+   "p": 47095.3,
+   "o": 47321.1,
+   "h": 49597.2,
+   "l": 46342.5,
+   "v": 5698.98755101
   },
   "ETH": {
-   "p": 1604.51,
-   "o": 1597.49,
+   "p": 1545.74,
+   "o": 1548.6,
    "h": 1627.51,
-   "l": 1580.8,
-   "v": 24399.00831674
+   "l": 1523.69,
+   "v": 37606.74066902
   },
   "SOL": {
-   "p": 60.39,
-   "o": 59.73,
+   "p": 58.07,
+   "o": 58.58,
    "h": 61.23,
-   "l": 59.17,
-   "v": 257285.89285602
+   "l": 57.15,
+   "v": 333411.19564459
   }
  },
  "change_7d": {
-  "BTC": -0.008069657549421266,
-  "ETH": 0.021227851957150864,
-  "SOL": -0.0042643923240937845
+  "BTC": -0.062335285101503005,
+  "ETH": -0.03399290659510267,
+  "SOL": -0.06113108859104286
  },
  "sentiment": {
-  "score": 34.2,
+  "score": 25.9,
   "label": "Fear",
   "components": {
-   "fng": 19.0,
-   "momentum": 47.982585612644684,
-   "crowding": 51.1108045
+   "fng": 12.0,
+   "momentum": 34.416178724624245,
+   "crowding": 46.881659
   },
   "weights": {
    "fng": 0.35,
@@ -46,45 +46,62 @@
   }
  },
  "fear_greed": {
-  "value": 19,
+  "value": 12,
   "label": "Extreme Fear",
-  "ts": 1798761600
+  "ts": 1798848000
  },
  "news_tone_24h": null,
  "derivatives": {
   "BTC": {
-   "funding_h": 9.9826e-06,
-   "oi_usd": 2724267771.553805,
-   "premium": -0.0004620864
+   "funding_h": -6.694e-07,
+   "oi_usd": 2488020729.344465,
+   "premium": -0.0005831151
   },
   "ETH": {
-   "funding_h": -6.8941e-06,
-   "oi_usd": 1025685509.7827,
-   "premium": -0.0006473539
+   "funding_h": 1.2326e-06,
+   "oi_usd": 948147141.6687601,
+   "premium": -0.0005429724
   },
   "SOL": {
-   "funding_h": -4.52e-08,
-   "oi_usd": 300753750.3468,
-   "premium": -0.0006234837
+   "funding_h": -9.1066e-06,
+   "oi_usd": 282373462.3824999,
+   "premium": -0.0006020159
   }
  },
- "items_24h": 217,
+ "items_24h": 195,
  "top_items": [
   {
-   "id": "51321fbb2acdf097",
-   "ts": 1798760862,
+   "id": "f8dafa634d1e1511",
+   "ts": 1798845428,
    "source": "truth",
    "group": "government",
    "kind": "post",
    "org": "Donald Trump (Truth Social)",
-   "title": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with",
-   "url": "https://truthsocial.com/@realDonaldTrump/117883591863130778",
+   "title": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICAThis evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been don",
+   "url": "https://truthsocial.com/@realDonaldTrump/117889134011222781",
    "domain": "truthsocial.com",
    "tags": [
+    "geo",
     "regulation"
    ],
    "author": "Donald Trump",
-   "score": 25648
+   "score": 51307
+  },
+  {
+   "id": "b1936bb93251790e",
+   "ts": 1798853034,
+   "source": "truth",
+   "group": "government",
+   "kind": "post",
+   "org": "Donald Trump (Truth Social)",
+   "title": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and documen",
+   "url": "https://truthsocial.com/@realDonaldTrump/117889632457081462",
+   "domain": "truthsocial.com",
+   "tags": [
+    "geo"
+   ],
+   "author": "Donald Trump",
+   "score": 9103
   },
   {
    "id": "3a870a7a0605c0f3",
@@ -139,6 +156,20 @@
    ]
   },
   {
+   "id": "18bee8af3ad1146d",
+   "ts": 1798825667,
+   "source": "government",
+   "group": "government",
+   "kind": "official",
+   "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+   "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+   "domain": "White House",
+   "org": "White House",
+   "tags": [
+    "geo"
+   ]
+  },
+  {
    "id": "b13d4a888ac02ca2",
    "ts": 1798798500,
    "source": "news",
@@ -167,70 +198,45 @@
    ]
   },
   {
-   "id": "ee6156323748bb1a",
-   "ts": 1798755300,
+   "id": "c1af9535a18c28fe",
+   "ts": 1798854300,
    "source": "news",
-   "group": "institution",
+   "group": "news",
    "kind": "news",
-   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
-   "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
-   "domain": "owensoundsuntimes.com",
+   "title": "Has Ethereum Historically Outperformed Bitcoin When Recoveries Begin ?",
+   "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/has-ethereum-historically-outperformed-bitcoin-when-recoveries-begin/",
+   "domain": "247wallst.com",
    "tags": [
-    "institution"
+    "crypto",
+    "BTC",
+    "ETH"
    ]
   },
   {
-   "id": "37a2d74514c75626",
-   "ts": 1798754424,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "regulation"
-   ]
-  },
-  {
-   "id": "45e2161f7e588eec",
-   "ts": 1798752993,
-   "source": "government",
-   "group": "government",
-   "kind": "official",
-   "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
-   "domain": "White House",
-   "org": "White House",
-   "tags": [
-    "geo"
-   ]
-  },
-  {
-   "id": "f87e548b401c332e",
-   "ts": 1798752600,
+   "id": "60b9ed3a77d85927",
+   "ts": 1798854300,
    "source": "news",
-   "group": "institution",
+   "group": "news",
    "kind": "news",
-   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
-   "url": "https://www.standard-freeholder.com/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
-   "domain": "standard-freeholder.com",
+   "title": "What Could 50 , 000 Dogecoin Be Worth by 2032 ?",
+   "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/what-could-50000-dogecoin-be-worth-by-2032/",
+   "domain": "247wallst.com",
    "tags": [
-    "institution"
+    "crypto"
    ]
   },
   {
-   "id": "fb01cce95951ddd2",
-   "ts": 1798752600,
+   "id": "05618abcbf66bc6e",
+   "ts": 1798854300,
    "source": "news",
-   "group": "institution",
+   "group": "news",
    "kind": "news",
-   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
-   "url": "https://www.theobserver.ca/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
-   "domain": "theobserver.ca",
+   "title": "Saylor Reckless Strategy | Daily Reckoning",
+   "url": "https://dailyreckoning.com/post/saylors-reckless-strategy",
+   "domain": "dailyreckoning.com",
    "tags": [
-    "institution"
+    "institution",
+    "crypto"
    ]
   }
  ],
@@ -238,7 +244,7 @@
  "source_health": {
   "News: crypto (GDELT)": {
    "ok": true,
-   "n": 25
+   "n": 18
   },
   "News: world & geopolitics (GDELT)": {
    "ok": true,
@@ -250,11 +256,11 @@
   },
   "News: institutional money (GDELT)": {
    "ok": true,
-   "n": 4
+   "n": 0
   },
   "White House": {
    "ok": true,
-   "n": 24
+   "n": 25
   },
   "US Labor Statistics (CPI/jobs)": {
    "ok": false,
@@ -311,7 +317,7 @@
   },
   "Donald Trump (Truth Social)": {
    "ok": true,
-   "n": 13
+   "n": 15
   },
   "Reddit r/CryptoCurrency": {
    "ok": false,
